@@ -25,25 +25,25 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "90.8k",
+      "stars": "91k",
       "prs": 7
     },
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "120.3k",
+      "stars": "120.5k",
       "prs": 3
     },
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "76.2k",
+      "stars": "76.4k",
       "prs": 4
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "152.4k"
+      "stars": "152.8k"
     },
     {
       "repo": "Homebrew/brew",
@@ -54,7 +54,7 @@
     {
       "repo": "super-productivity/super-productivity",
       "url": "https://github.com/super-productivity/super-productivity",
-      "stars": "24.1k",
+      "stars": "24.2k",
       "prs": 32
     }
   ],
@@ -74,25 +74,25 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "90.8k",
+      "stars": "91k",
       "prs": 7
     },
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "120.3k",
+      "stars": "120.5k",
       "prs": 3
     },
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "76.2k",
+      "stars": "76.4k",
       "prs": 4
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "152.4k"
+      "stars": "152.8k"
     },
     {
       "repo": "Homebrew/brew",
@@ -103,7 +103,7 @@
     {
       "repo": "super-productivity/super-productivity",
       "url": "https://github.com/super-productivity/super-productivity",
-      "stars": "24.1k",
+      "stars": "24.2k",
       "prs": 32
     },
     {
@@ -143,7 +143,7 @@
     {
       "repo": "grafana/grafana",
       "url": "https://github.com/grafana/grafana",
-      "stars": "78.2k"
+      "stars": "78.3k"
     },
     {
       "repo": "schollz/croc",
@@ -154,7 +154,7 @@
     {
       "repo": "longbridge/gpui-kit",
       "url": "https://github.com/longbridge/gpui-kit",
-      "stars": "21.5k",
+      "stars": "21.6k",
       "prs": 9
     },
     {
@@ -184,7 +184,7 @@
     {
       "repo": "oxc-project/oxc",
       "url": "https://github.com/oxc-project/oxc",
-      "stars": "23.6k",
+      "stars": "23.7k",
       "prs": 5
     },
     {
@@ -218,7 +218,7 @@
     {
       "repo": "THU-MAIC/OpenMAIC",
       "url": "https://github.com/THU-MAIC/OpenMAIC",
-      "stars": "44.9k"
+      "stars": "45k"
     },
     {
       "repo": "owncast/owncast",
@@ -234,12 +234,12 @@
     {
       "repo": "nushell/nushell",
       "url": "https://github.com/nushell/nushell",
-      "stars": "41.1k"
+      "stars": "41.2k"
     },
     {
       "repo": "akitaonrails/ai-memory",
       "url": "https://github.com/akitaonrails/ai-memory",
-      "stars": "16.5k",
+      "stars": "16.6k",
       "prs": 6
     },
     {
@@ -250,7 +250,7 @@
     {
       "repo": "vorssaint/vorssaint-utils",
       "url": "https://github.com/vorssaint/vorssaint-utils",
-      "stars": "36.8k"
+      "stars": "36.9k"
     },
     {
       "repo": "adobe/react-spectrum",
@@ -340,12 +340,12 @@
     {
       "repo": "kopia/kopia",
       "url": "https://github.com/kopia/kopia",
-      "stars": "14.8k"
+      "stars": "14.9k"
     },
     {
       "repo": "fathah/hermes-desktop",
       "url": "https://github.com/fathah/hermes-desktop",
-      "stars": "14.6k"
+      "stars": "14.7k"
     },
     {
       "repo": "sindresorhus/eslint-plugin-unicorn",
@@ -414,7 +414,7 @@
     {
       "repo": "adbar/trafilatura",
       "url": "https://github.com/adbar/trafilatura",
-      "stars": "7.2k"
+      "stars": "7.3k"
     },
     {
       "repo": "Andyyyy64/whichllm",
@@ -477,7 +477,7 @@
     {
       "repo": "Tracekit",
       "url": "https://github.com/Cygnux-Labs/Tracekit",
-      "stars": "929",
+      "stars": "931",
       "prs": 13
     },
     {
@@ -571,7 +571,7 @@
     {
       "repo": "cve-lite-cli",
       "url": "https://github.com/OWASP/cve-lite-cli",
-      "stars": "806"
+      "stars": "808"
     },
     {
       "repo": "WikiEduDashboard",
@@ -590,20 +590,20 @@
       "stars": "739"
     },
     {
+      "repo": "dex",
+      "url": "https://github.com/exmergo/dex",
+      "stars": "158",
+      "prs": 21
+    },
+    {
       "repo": "default",
       "url": "https://github.com/hacs/default",
       "stars": "670"
     },
     {
-      "repo": "dex",
-      "url": "https://github.com/exmergo/dex",
-      "stars": "145",
-      "prs": 21
-    },
-    {
       "repo": "agent-threat-rules",
       "url": "https://github.com/Agent-Threat-Rule/agent-threat-rules",
-      "stars": "444",
+      "stars": "445",
       "prs": 2
     },
     {
