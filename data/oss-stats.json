@@ -5,9 +5,9 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 472,
-    "repos": "119+",
-    "languages": 10
+    "prsMerged": 473,
+    "repos": "120+",
+    "languages": 11
   },
   "contributions": [
     {
@@ -25,19 +25,19 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "91k",
+      "stars": "91.1k",
       "prs": 7
     },
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "120.5k",
+      "stars": "120.6k",
       "prs": 3
     },
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "76.4k",
+      "stars": "76.5k",
       "prs": 4
     },
     {
@@ -74,19 +74,19 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "91k",
+      "stars": "91.1k",
       "prs": 7
     },
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "120.5k",
+      "stars": "120.6k",
       "prs": 3
     },
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "76.4k",
+      "stars": "76.5k",
       "prs": 4
     },
     {
@@ -121,7 +121,7 @@
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars": "59.7k",
+      "stars": "59.8k",
       "prs": 3
     },
     {
@@ -218,7 +218,7 @@
     {
       "repo": "THU-MAIC/OpenMAIC",
       "url": "https://github.com/THU-MAIC/OpenMAIC",
-      "stars": "45k"
+      "stars": "45.1k"
     },
     {
       "repo": "owncast/owncast",
@@ -289,7 +289,7 @@
     {
       "repo": "biomejs/biome",
       "url": "https://github.com/biomejs/biome",
-      "stars": "26.2k"
+      "stars": "26.3k"
     },
     {
       "repo": "semantica-agi/semantica",
@@ -477,7 +477,7 @@
     {
       "repo": "Tracekit",
       "url": "https://github.com/Cygnux-Labs/Tracekit",
-      "stars": "931",
+      "stars": "960",
       "prs": 13
     },
     {
@@ -551,6 +551,11 @@
       "url": "https://github.com/clickswave/crossfyre-toolchain",
       "stars": "264",
       "prs": 14
+    },
+    {
+      "repo": "live-plugin",
+      "url": "https://github.com/dkandalov/live-plugin",
+      "stars": "952"
     },
     {
       "repo": "openboxes",
