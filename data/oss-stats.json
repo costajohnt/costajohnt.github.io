@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 474,
+    "prsMerged": 475,
     "repos": "120+",
     "languages": 11
   },
@@ -31,19 +31,19 @@
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "120.6k",
+      "stars": "120.7k",
       "prs": 3
     },
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "76.5k",
+      "stars": "76.6k",
       "prs": 4
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "152.9k"
+      "stars": "153k"
     },
     {
       "repo": "Homebrew/brew",
@@ -80,19 +80,19 @@
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "120.6k",
+      "stars": "120.7k",
       "prs": 3
     },
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "76.5k",
+      "stars": "76.6k",
       "prs": 4
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "152.9k"
+      "stars": "153k"
     },
     {
       "repo": "Homebrew/brew",
@@ -121,13 +121,13 @@
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars": "59.8k",
+      "stars": "59.9k",
       "prs": 3
     },
     {
       "repo": "punkpeye/awesome-mcp-servers",
       "url": "https://github.com/punkpeye/awesome-mcp-servers",
-      "stars": "98.6k"
+      "stars": "98.7k"
     },
     {
       "repo": "uutils/coreutils",
@@ -154,7 +154,7 @@
     {
       "repo": "longbridge/gpui-kit",
       "url": "https://github.com/longbridge/gpui-kit",
-      "stars": "21.6k",
+      "stars": "21.7k",
       "prs": 9
     },
     {
@@ -166,7 +166,7 @@
     {
       "repo": "actualbudget/actual",
       "url": "https://github.com/actualbudget/actual",
-      "stars": "30.5k",
+      "stars": "30.6k",
       "prs": 4
     },
     {
@@ -278,7 +278,7 @@
     {
       "repo": "Automattic/harper",
       "url": "https://github.com/Automattic/harper",
-      "stars": "18k",
+      "stars": "18.1k",
       "prs": 3
     },
     {
@@ -477,7 +477,7 @@
     {
       "repo": "Tracekit",
       "url": "https://github.com/Cygnux-Labs/Tracekit",
-      "stars": "977",
+      "stars": "980",
       "prs": 13
     },
     {
@@ -520,7 +520,7 @@
     {
       "repo": "activist",
       "url": "https://github.com/activist-org/activist",
-      "stars": "773",
+      "stars": "774",
       "prs": 4
     },
     {
@@ -543,7 +543,7 @@
     {
       "repo": "human-essentials",
       "url": "https://github.com/rubyforgood/human-essentials",
-      "stars": "601",
+      "stars": "602",
       "prs": 4
     },
     {
@@ -560,7 +560,7 @@
     {
       "repo": "openboxes",
       "url": "https://github.com/openboxes/openboxes",
-      "stars": "938"
+      "stars": "939"
     },
     {
       "repo": "meshery.io",
@@ -639,15 +639,15 @@
       "stars": "512"
     },
     {
+      "repo": "zanadir",
+      "url": "https://github.com/MustacheCase/zanadir",
+      "stars": "189",
+      "prs": 6
+    },
+    {
       "repo": "community-plugins",
       "url": "https://github.com/backstage/community-plugins",
       "stars": "432"
-    },
-    {
-      "repo": "zanadir",
-      "url": "https://github.com/MustacheCase/zanadir",
-      "stars": "188",
-      "prs": 5
     },
     {
       "repo": "Gradle-License-Report",
