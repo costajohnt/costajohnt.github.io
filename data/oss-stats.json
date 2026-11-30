@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 476,
+    "prsMerged": 477,
     "repos": "120+",
     "languages": 11
   },
@@ -25,7 +25,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "91.3k",
+      "stars": "91.4k",
       "prs": 7
     },
     {
@@ -74,7 +74,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "91.3k",
+      "stars": "91.4k",
       "prs": 7
     },
     {
@@ -535,6 +535,12 @@
       "prs": 12
     },
     {
+      "repo": "openboxes",
+      "url": "https://github.com/openboxes/openboxes",
+      "stars": "938",
+      "prs": 2
+    },
+    {
       "repo": "jupytergis",
       "url": "https://github.com/geojupyter/jupytergis",
       "stars": "529",
@@ -556,11 +562,6 @@
       "repo": "live-plugin",
       "url": "https://github.com/dkandalov/live-plugin",
       "stars": "952"
-    },
-    {
-      "repo": "openboxes",
-      "url": "https://github.com/openboxes/openboxes",
-      "stars": "938"
     },
     {
       "repo": "meshery.io",
@@ -597,7 +598,7 @@
     {
       "repo": "dex",
       "url": "https://github.com/exmergo/dex",
-      "stars": "159",
+      "stars": "160",
       "prs": 21
     },
     {
@@ -620,7 +621,7 @@
     {
       "repo": "8thwall",
       "url": "https://github.com/8thwall/8thwall",
-      "stars": "526"
+      "stars": "527"
     },
     {
       "repo": "developers.home-assistant",
