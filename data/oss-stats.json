@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 478,
+    "prsMerged": 479,
     "repos": "121+",
     "languages": 11
   },
@@ -25,13 +25,13 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "91.6k",
+      "stars": "91.7k",
       "prs": 7
     },
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "121.1k",
+      "stars": "121.2k",
       "prs": 3
     },
     {
@@ -74,13 +74,13 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "91.6k",
+      "stars": "91.7k",
       "prs": 7
     },
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "121.1k",
+      "stars": "121.2k",
       "prs": 3
     },
     {
@@ -310,6 +310,12 @@
       "prs": 2
     },
     {
+      "repo": "spinnaker/spinnaker",
+      "url": "https://github.com/spinnaker/spinnaker",
+      "stars": "9.8k",
+      "prs": 4
+    },
+    {
       "repo": "home-assistant/home-assistant.io",
       "url": "https://github.com/home-assistant/home-assistant.io",
       "stars": "10.3k",
@@ -319,12 +325,6 @@
       "repo": "coder/coder",
       "url": "https://github.com/coder/coder",
       "stars": "17.5k"
-    },
-    {
-      "repo": "spinnaker/spinnaker",
-      "url": "https://github.com/spinnaker/spinnaker",
-      "stars": "9.8k",
-      "prs": 3
     },
     {
       "repo": "xonsh/xonsh",
