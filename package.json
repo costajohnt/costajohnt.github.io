@@ -9,6 +9,6 @@
     "test": "node scripts/embed-data.test.mjs && node scripts/pipeline.test.mjs"
   },
   "dependencies": {
-    "marked": "^18.1.2"
+    "marked": "^18.3.0"
   }
 }
