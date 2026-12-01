@@ -5,15 +5,15 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 477,
-    "repos": "120+",
+    "prsMerged": 478,
+    "repos": "121+",
     "languages": 11
   },
   "contributions": [
     {
       "repo": "vadimdemedes/ink",
       "url": "https://github.com/vadimdemedes/ink",
-      "stars": "40.3k",
+      "stars": "40.4k",
       "prs": 93
     },
     {
@@ -25,25 +25,25 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "91.5k",
+      "stars": "91.6k",
       "prs": 7
     },
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "121k",
+      "stars": "121.1k",
       "prs": 3
     },
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "76.9k",
+      "stars": "77k",
       "prs": 4
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "153.2k"
+      "stars": "153.3k"
     },
     {
       "repo": "Homebrew/brew",
@@ -54,7 +54,7 @@
     {
       "repo": "super-productivity/super-productivity",
       "url": "https://github.com/super-productivity/super-productivity",
-      "stars": "24.2k",
+      "stars": "24.3k",
       "prs": 32
     }
   ],
@@ -62,7 +62,7 @@
     {
       "repo": "vadimdemedes/ink",
       "url": "https://github.com/vadimdemedes/ink",
-      "stars": "40.3k",
+      "stars": "40.4k",
       "prs": 93
     },
     {
@@ -74,25 +74,25 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "91.5k",
+      "stars": "91.6k",
       "prs": 7
     },
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "121k",
+      "stars": "121.1k",
       "prs": 3
     },
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "76.9k",
+      "stars": "77k",
       "prs": 4
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "153.2k"
+      "stars": "153.3k"
     },
     {
       "repo": "Homebrew/brew",
@@ -103,7 +103,7 @@
     {
       "repo": "super-productivity/super-productivity",
       "url": "https://github.com/super-productivity/super-productivity",
-      "stars": "24.2k",
+      "stars": "24.3k",
       "prs": 32
     },
     {
@@ -121,7 +121,7 @@
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars": "60k",
+      "stars": "60.1k",
       "prs": 3
     },
     {
@@ -160,7 +160,7 @@
     {
       "repo": "longbridge/gpui-kit",
       "url": "https://github.com/longbridge/gpui-kit",
-      "stars": "21.7k",
+      "stars": "21.8k",
       "prs": 9
     },
     {
@@ -210,15 +210,15 @@
       "prs": 2
     },
     {
+      "repo": "THU-MAIC/OpenMAIC",
+      "url": "https://github.com/THU-MAIC/OpenMAIC",
+      "stars": "45.4k"
+    },
+    {
       "repo": "codex-team/editor.js",
       "url": "https://github.com/codex-team/editor.js",
       "stars": "32k",
       "prs": 2
-    },
-    {
-      "repo": "THU-MAIC/OpenMAIC",
-      "url": "https://github.com/THU-MAIC/OpenMAIC",
-      "stars": "45.3k"
     },
     {
       "repo": "owncast/owncast",
@@ -239,7 +239,7 @@
     {
       "repo": "akitaonrails/ai-memory",
       "url": "https://github.com/akitaonrails/ai-memory",
-      "stars": "16.6k",
+      "stars": "16.7k",
       "prs": 6
     },
     {
@@ -250,7 +250,7 @@
     {
       "repo": "vorssaint/vorssaint-utils",
       "url": "https://github.com/vorssaint/vorssaint-utils",
-      "stars": "37.1k"
+      "stars": "37.2k"
     },
     {
       "repo": "adobe/react-spectrum",
@@ -266,7 +266,7 @@
     {
       "repo": "yorukot/superfile",
       "url": "https://github.com/yorukot/superfile",
-      "stars": "24.1k",
+      "stars": "24.2k",
       "prs": 2
     },
     {
@@ -340,7 +340,7 @@
     {
       "repo": "kopia/kopia",
       "url": "https://github.com/kopia/kopia",
-      "stars": "14.9k"
+      "stars": "15k"
     },
     {
       "repo": "fathah/hermes-desktop",
@@ -439,6 +439,11 @@
       "prs": 2
     },
     {
+      "repo": "liquibase/liquibase",
+      "url": "https://github.com/liquibase/liquibase",
+      "stars": "5.7k"
+    },
+    {
       "repo": "hacs_waste_collection_schedule",
       "url": "https://github.com/mampfes/hacs_waste_collection_schedule",
       "stars": "2.3k",
@@ -472,7 +477,7 @@
     {
       "repo": "Tracekit",
       "url": "https://github.com/Cygnux-Labs/Tracekit",
-      "stars": "982",
+      "stars": "1k",
       "prs": 13
     },
     {
@@ -520,7 +525,7 @@
     {
       "repo": "activist",
       "url": "https://github.com/activist-org/activist",
-      "stars": "776",
+      "stars": "777",
       "prs": 4
     },
     {
@@ -566,7 +571,7 @@
     {
       "repo": "meshery.io",
       "url": "https://github.com/meshery/meshery.io",
-      "stars": "926"
+      "stars": "927"
     },
     {
       "repo": "hostedgpt",
@@ -609,7 +614,7 @@
     {
       "repo": "agent-threat-rules",
       "url": "https://github.com/Agent-Threat-Rule/agent-threat-rules",
-      "stars": "446",
+      "stars": "447",
       "prs": 2
     },
     {
@@ -648,7 +653,7 @@
     {
       "repo": "community-plugins",
       "url": "https://github.com/backstage/community-plugins",
-      "stars": "432"
+      "stars": "433"
     },
     {
       "repo": "Gradle-License-Report",
@@ -674,7 +679,7 @@
     {
       "repo": "skillfile",
       "url": "https://github.com/eljulians/skillfile",
-      "stars": "185",
+      "stars": "184",
       "prs": 2
     },
     {
