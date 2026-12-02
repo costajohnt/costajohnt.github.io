@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 483,
+    "prsMerged": 482,
     "repos": "122+",
     "languages": 11
   },
@@ -14,7 +14,7 @@
       "repo": "vadimdemedes/ink",
       "url": "https://github.com/vadimdemedes/ink",
       "stars": "40.4k",
-      "prs": 93
+      "prs": 77
     },
     {
       "repo": "home-assistant/core",
@@ -46,16 +46,16 @@
       "stars": "153.5k"
     },
     {
+      "repo": "super-productivity/super-productivity",
+      "url": "https://github.com/super-productivity/super-productivity",
+      "stars": "24.3k",
+      "prs": 39
+    },
+    {
       "repo": "Homebrew/brew",
       "url": "https://github.com/Homebrew/brew",
       "stars": "50.5k",
       "prs": 9
-    },
-    {
-      "repo": "super-productivity/super-productivity",
-      "url": "https://github.com/super-productivity/super-productivity",
-      "stars": "24.3k",
-      "prs": 32
     }
   ],
   "allContributions": [
@@ -63,7 +63,7 @@
       "repo": "vadimdemedes/ink",
       "url": "https://github.com/vadimdemedes/ink",
       "stars": "40.4k",
-      "prs": 93
+      "prs": 77
     },
     {
       "repo": "home-assistant/core",
@@ -95,28 +95,34 @@
       "stars": "153.5k"
     },
     {
+      "repo": "super-productivity/super-productivity",
+      "url": "https://github.com/super-productivity/super-productivity",
+      "stars": "24.3k",
+      "prs": 39
+    },
+    {
       "repo": "Homebrew/brew",
       "url": "https://github.com/Homebrew/brew",
       "stars": "50.5k",
       "prs": 9
     },
     {
-      "repo": "super-productivity/super-productivity",
-      "url": "https://github.com/super-productivity/super-productivity",
-      "stars": "24.3k",
-      "prs": 32
+      "repo": "shareAI-lab/learn-claude-code",
+      "url": "https://github.com/shareAI-lab/learn-claude-code",
+      "stars": "81.2k",
+      "prs": 2
+    },
+    {
+      "repo": "DioxusLabs/dioxus",
+      "url": "https://github.com/DioxusLabs/dioxus",
+      "stars": "40k",
+      "prs": 8
     },
     {
       "repo": "directus/directus",
       "url": "https://github.com/directus/directus",
       "stars": "38.8k",
       "prs": 8
-    },
-    {
-      "repo": "DioxusLabs/dioxus",
-      "url": "https://github.com/DioxusLabs/dioxus",
-      "stars": "40k",
-      "prs": 7
     },
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
@@ -130,9 +136,10 @@
       "stars": "98.7k"
     },
     {
-      "repo": "shareAI-lab/learn-claude-code",
-      "url": "https://github.com/shareAI-lab/learn-claude-code",
-      "stars": "81.2k"
+      "repo": "uutils/coreutils",
+      "url": "https://github.com/uutils/coreutils",
+      "stars": "24.5k",
+      "prs": 12
     },
     {
       "repo": "grafana/grafana",
@@ -140,10 +147,10 @@
       "stars": "78.4k"
     },
     {
-      "repo": "uutils/coreutils",
-      "url": "https://github.com/uutils/coreutils",
-      "stars": "24.5k",
-      "prs": 10
+      "repo": "apple/container",
+      "url": "https://github.com/apple/container",
+      "stars": "52.2k",
+      "prs": 2
     },
     {
       "repo": "schollz/croc",
@@ -182,12 +189,6 @@
       "prs": 3
     },
     {
-      "repo": "oxc-project/oxc",
-      "url": "https://github.com/oxc-project/oxc",
-      "stars": "23.7k",
-      "prs": 5
-    },
-    {
       "repo": "EveryInc/compound-engineering-plugin",
       "url": "https://github.com/EveryInc/compound-engineering-plugin",
       "stars": "26.3k",
@@ -199,9 +200,10 @@
       "stars": "52.5k"
     },
     {
-      "repo": "apple/container",
-      "url": "https://github.com/apple/container",
-      "stars": "52.2k"
+      "repo": "oxc-project/oxc",
+      "url": "https://github.com/oxc-project/oxc",
+      "stars": "23.7k",
+      "prs": 4
     },
     {
       "repo": "refined-github/refined-github",
@@ -215,16 +217,22 @@
       "stars": "45.5k"
     },
     {
+      "repo": "owncast/owncast",
+      "url": "https://github.com/owncast/owncast",
+      "stars": "11.7k",
+      "prs": 15
+    },
+    {
       "repo": "codex-team/editor.js",
       "url": "https://github.com/codex-team/editor.js",
       "stars": "32k",
       "prs": 2
     },
     {
-      "repo": "owncast/owncast",
-      "url": "https://github.com/owncast/owncast",
-      "stars": "11.7k",
-      "prs": 13
+      "repo": "jarrodwatts/claude-hud",
+      "url": "https://github.com/jarrodwatts/claude-hud",
+      "stars": "29.3k",
+      "prs": 2
     },
     {
       "repo": "nushell/nushell",
@@ -282,11 +290,6 @@
       "prs": 3
     },
     {
-      "repo": "jarrodwatts/claude-hud",
-      "url": "https://github.com/jarrodwatts/claude-hud",
-      "stars": "29.3k"
-    },
-    {
       "repo": "biomejs/biome",
       "url": "https://github.com/biomejs/biome",
       "stars": "26.3k"
@@ -333,12 +336,6 @@
       "prs": 3
     },
     {
-      "repo": "NG-ZORRO/ng-zorro-antd",
-      "url": "https://github.com/NG-ZORRO/ng-zorro-antd",
-      "stars": "9.2k",
-      "prs": 3
-    },
-    {
       "repo": "cactus-compute/cactus",
       "url": "https://github.com/cactus-compute/cactus",
       "stars": "15k"
@@ -376,6 +373,12 @@
       "stars": "13.4k"
     },
     {
+      "repo": "NG-ZORRO/ng-zorro-antd",
+      "url": "https://github.com/NG-ZORRO/ng-zorro-antd",
+      "stars": "9.2k",
+      "prs": 2
+    },
+    {
       "repo": "cocoindex-io/cocoindex",
       "url": "https://github.com/cocoindex-io/cocoindex",
       "stars": "12k"
@@ -390,6 +393,12 @@
       "url": "https://github.com/mui/mui-x",
       "stars": "5.9k",
       "prs": 3
+    },
+    {
+      "repo": "Andyyyy64/whichllm",
+      "url": "https://github.com/Andyyyy64/whichllm",
+      "stars": "6.9k",
+      "prs": 2
     },
     {
       "repo": "apache/beam",
@@ -415,11 +424,6 @@
       "repo": "adbar/trafilatura",
       "url": "https://github.com/adbar/trafilatura",
       "stars": "7.3k"
-    },
-    {
-      "repo": "Andyyyy64/whichllm",
-      "url": "https://github.com/Andyyyy64/whichllm",
-      "stars": "6.9k"
     },
     {
       "repo": "nickel",
@@ -529,15 +533,15 @@
       "prs": 4
     },
     {
-      "repo": "libredb-studio",
-      "url": "https://github.com/libredb/libredb-studio",
-      "stars": "1.4k"
-    },
-    {
       "repo": "casa",
       "url": "https://github.com/rubyforgood/casa",
       "stars": "385",
-      "prs": 12
+      "prs": 14
+    },
+    {
+      "repo": "libredb-studio",
+      "url": "https://github.com/libredb/libredb-studio",
+      "stars": "1.4k"
     },
     {
       "repo": "openboxes",
@@ -666,12 +670,6 @@
       "stars": "383"
     },
     {
-      "repo": "planner",
-      "url": "https://github.com/codebar/planner",
-      "stars": "108",
-      "prs": 8
-    },
-    {
       "repo": "gradle-dependency-lock-plugin",
       "url": "https://github.com/nebula-plugins/gradle-dependency-lock-plugin",
       "stars": "302"
@@ -680,6 +678,12 @@
       "repo": "Supersymmetry",
       "url": "https://github.com/SymmetricDevs/Supersymmetry",
       "stars": "302"
+    },
+    {
+      "repo": "planner",
+      "url": "https://github.com/codebar/planner",
+      "stars": "108",
+      "prs": 7
     },
     {
       "repo": "skillfile",
