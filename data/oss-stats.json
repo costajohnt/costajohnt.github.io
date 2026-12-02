@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 482,
+    "prsMerged": 483,
     "repos": "122+",
     "languages": 11
   },
@@ -14,7 +14,7 @@
       "repo": "vadimdemedes/ink",
       "url": "https://github.com/vadimdemedes/ink",
       "stars": "40.4k",
-      "prs": 77
+      "prs": 93
     },
     {
       "repo": "home-assistant/core",
@@ -46,16 +46,16 @@
       "stars": "153.5k"
     },
     {
-      "repo": "super-productivity/super-productivity",
-      "url": "https://github.com/super-productivity/super-productivity",
-      "stars": "24.3k",
-      "prs": 39
-    },
-    {
       "repo": "Homebrew/brew",
       "url": "https://github.com/Homebrew/brew",
       "stars": "50.5k",
       "prs": 9
+    },
+    {
+      "repo": "super-productivity/super-productivity",
+      "url": "https://github.com/super-productivity/super-productivity",
+      "stars": "24.3k",
+      "prs": 33
     }
   ],
   "allContributions": [
@@ -63,7 +63,7 @@
       "repo": "vadimdemedes/ink",
       "url": "https://github.com/vadimdemedes/ink",
       "stars": "40.4k",
-      "prs": 77
+      "prs": 93
     },
     {
       "repo": "home-assistant/core",
@@ -95,34 +95,28 @@
       "stars": "153.5k"
     },
     {
-      "repo": "super-productivity/super-productivity",
-      "url": "https://github.com/super-productivity/super-productivity",
-      "stars": "24.3k",
-      "prs": 39
-    },
-    {
       "repo": "Homebrew/brew",
       "url": "https://github.com/Homebrew/brew",
       "stars": "50.5k",
       "prs": 9
     },
     {
-      "repo": "shareAI-lab/learn-claude-code",
-      "url": "https://github.com/shareAI-lab/learn-claude-code",
-      "stars": "81.2k",
-      "prs": 2
-    },
-    {
-      "repo": "DioxusLabs/dioxus",
-      "url": "https://github.com/DioxusLabs/dioxus",
-      "stars": "40k",
-      "prs": 8
+      "repo": "super-productivity/super-productivity",
+      "url": "https://github.com/super-productivity/super-productivity",
+      "stars": "24.3k",
+      "prs": 33
     },
     {
       "repo": "directus/directus",
       "url": "https://github.com/directus/directus",
       "stars": "38.8k",
       "prs": 8
+    },
+    {
+      "repo": "DioxusLabs/dioxus",
+      "url": "https://github.com/DioxusLabs/dioxus",
+      "stars": "40k",
+      "prs": 7
     },
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
@@ -136,10 +130,9 @@
       "stars": "98.7k"
     },
     {
-      "repo": "uutils/coreutils",
-      "url": "https://github.com/uutils/coreutils",
-      "stars": "24.5k",
-      "prs": 12
+      "repo": "shareAI-lab/learn-claude-code",
+      "url": "https://github.com/shareAI-lab/learn-claude-code",
+      "stars": "81.2k"
     },
     {
       "repo": "grafana/grafana",
@@ -147,10 +140,10 @@
       "stars": "78.4k"
     },
     {
-      "repo": "apple/container",
-      "url": "https://github.com/apple/container",
-      "stars": "52.2k",
-      "prs": 2
+      "repo": "uutils/coreutils",
+      "url": "https://github.com/uutils/coreutils",
+      "stars": "24.5k",
+      "prs": 9
     },
     {
       "repo": "schollz/croc",
@@ -189,6 +182,12 @@
       "prs": 3
     },
     {
+      "repo": "oxc-project/oxc",
+      "url": "https://github.com/oxc-project/oxc",
+      "stars": "23.7k",
+      "prs": 5
+    },
+    {
       "repo": "EveryInc/compound-engineering-plugin",
       "url": "https://github.com/EveryInc/compound-engineering-plugin",
       "stars": "26.3k",
@@ -200,10 +199,9 @@
       "stars": "52.5k"
     },
     {
-      "repo": "oxc-project/oxc",
-      "url": "https://github.com/oxc-project/oxc",
-      "stars": "23.7k",
-      "prs": 4
+      "repo": "apple/container",
+      "url": "https://github.com/apple/container",
+      "stars": "52.2k"
     },
     {
       "repo": "refined-github/refined-github",
@@ -217,31 +215,25 @@
       "stars": "45.5k"
     },
     {
-      "repo": "owncast/owncast",
-      "url": "https://github.com/owncast/owncast",
-      "stars": "11.7k",
-      "prs": 15
-    },
-    {
       "repo": "codex-team/editor.js",
       "url": "https://github.com/codex-team/editor.js",
       "stars": "32k",
       "prs": 2
     },
     {
-      "repo": "jarrodwatts/claude-hud",
-      "url": "https://github.com/jarrodwatts/claude-hud",
-      "stars": "29.3k",
-      "prs": 2
-    },
-    {
-      "repo": "nushell/nushell",
-      "url": "https://github.com/nushell/nushell",
-      "stars": "41.3k"
+      "repo": "owncast/owncast",
+      "url": "https://github.com/owncast/owncast",
+      "stars": "11.7k",
+      "prs": 13
     },
     {
       "repo": "remoteintech/remote-jobs",
       "url": "https://github.com/remoteintech/remote-jobs",
+      "stars": "41.3k"
+    },
+    {
+      "repo": "nushell/nushell",
+      "url": "https://github.com/nushell/nushell",
       "stars": "41.3k"
     },
     {
@@ -288,6 +280,11 @@
       "url": "https://github.com/Automattic/harper",
       "stars": "18.1k",
       "prs": 3
+    },
+    {
+      "repo": "jarrodwatts/claude-hud",
+      "url": "https://github.com/jarrodwatts/claude-hud",
+      "stars": "29.3k"
     },
     {
       "repo": "biomejs/biome",
@@ -395,12 +392,6 @@
       "prs": 3
     },
     {
-      "repo": "Andyyyy64/whichllm",
-      "url": "https://github.com/Andyyyy64/whichllm",
-      "stars": "6.9k",
-      "prs": 2
-    },
-    {
       "repo": "apache/beam",
       "url": "https://github.com/apache/beam",
       "stars": "8.7k"
@@ -424,6 +415,11 @@
       "repo": "adbar/trafilatura",
       "url": "https://github.com/adbar/trafilatura",
       "stars": "7.3k"
+    },
+    {
+      "repo": "Andyyyy64/whichllm",
+      "url": "https://github.com/Andyyyy64/whichllm",
+      "stars": "6.9k"
     },
     {
       "repo": "nickel",
