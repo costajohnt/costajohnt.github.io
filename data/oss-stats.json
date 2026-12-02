@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 483,
+    "prsMerged": 480,
     "repos": "122+",
     "languages": 11
   },
@@ -55,7 +55,7 @@
       "repo": "super-productivity/super-productivity",
       "url": "https://github.com/super-productivity/super-productivity",
       "stars": "24.3k",
-      "prs": 33
+      "prs": 32
     }
   ],
   "allContributions": [
@@ -104,7 +104,7 @@
       "repo": "super-productivity/super-productivity",
       "url": "https://github.com/super-productivity/super-productivity",
       "stars": "24.3k",
-      "prs": 33
+      "prs": 32
     },
     {
       "repo": "directus/directus",
@@ -143,7 +143,7 @@
       "repo": "uutils/coreutils",
       "url": "https://github.com/uutils/coreutils",
       "stars": "24.5k",
-      "prs": 9
+      "prs": 10
     },
     {
       "repo": "schollz/croc",
@@ -333,6 +333,12 @@
       "prs": 3
     },
     {
+      "repo": "NG-ZORRO/ng-zorro-antd",
+      "url": "https://github.com/NG-ZORRO/ng-zorro-antd",
+      "stars": "9.2k",
+      "prs": 3
+    },
+    {
       "repo": "cactus-compute/cactus",
       "url": "https://github.com/cactus-compute/cactus",
       "stars": "15k"
@@ -346,12 +352,6 @@
       "repo": "fathah/hermes-desktop",
       "url": "https://github.com/fathah/hermes-desktop",
       "stars": "14.7k"
-    },
-    {
-      "repo": "sindresorhus/eslint-plugin-unicorn",
-      "url": "https://github.com/sindresorhus/eslint-plugin-unicorn",
-      "stars": "5.3k",
-      "prs": 7
     },
     {
       "repo": "sysadminsmedia/homebox",
@@ -370,15 +370,15 @@
       "stars": "13.4k"
     },
     {
-      "repo": "NG-ZORRO/ng-zorro-antd",
-      "url": "https://github.com/NG-ZORRO/ng-zorro-antd",
-      "stars": "9.2k",
-      "prs": 2
-    },
-    {
       "repo": "cocoindex-io/cocoindex",
       "url": "https://github.com/cocoindex-io/cocoindex",
       "stars": "12k"
+    },
+    {
+      "repo": "sindresorhus/eslint-plugin-unicorn",
+      "url": "https://github.com/sindresorhus/eslint-plugin-unicorn",
+      "stars": "5.3k",
+      "prs": 4
     },
     {
       "repo": "kyutai-labs/pocket-tts",
@@ -529,15 +529,15 @@
       "prs": 4
     },
     {
-      "repo": "casa",
-      "url": "https://github.com/rubyforgood/casa",
-      "stars": "385",
-      "prs": 14
-    },
-    {
       "repo": "libredb-studio",
       "url": "https://github.com/libredb/libredb-studio",
       "stars": "1.4k"
+    },
+    {
+      "repo": "casa",
+      "url": "https://github.com/rubyforgood/casa",
+      "stars": "385",
+      "prs": 12
     },
     {
       "repo": "openboxes",
@@ -666,6 +666,12 @@
       "stars": "383"
     },
     {
+      "repo": "planner",
+      "url": "https://github.com/codebar/planner",
+      "stars": "108",
+      "prs": 8
+    },
+    {
       "repo": "gradle-dependency-lock-plugin",
       "url": "https://github.com/nebula-plugins/gradle-dependency-lock-plugin",
       "stars": "302"
@@ -674,12 +680,6 @@
       "repo": "Supersymmetry",
       "url": "https://github.com/SymmetricDevs/Supersymmetry",
       "stars": "302"
-    },
-    {
-      "repo": "planner",
-      "url": "https://github.com/codebar/planner",
-      "stars": "108",
-      "prs": 7
     },
     {
       "repo": "skillfile",

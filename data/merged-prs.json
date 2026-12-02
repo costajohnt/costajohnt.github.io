@@ -33,7 +33,7 @@
       "mergedAt": "2026-12-02T13:14:35Z",
       "repo": "remotion-dev/remotion",
       "number": 13715,
-      "stars": 77264,
+      "stars": 77265,
       "language": "TypeScript"
     },
     {
@@ -69,7 +69,7 @@
       "mergedAt": "2026-11-30T14:26:17Z",
       "repo": "rapid7/metasploit-framework",
       "number": 22171,
-      "stars": 39731,
+      "stars": 39732,
       "language": "Ruby"
     },
     {
@@ -132,7 +132,7 @@
       "mergedAt": "2026-11-26T07:51:05Z",
       "repo": "cheaper-inference/OmniRoute",
       "number": 20980,
-      "stars": 91819,
+      "stars": 91824,
       "language": "TypeScript"
     },
     {
@@ -231,7 +231,7 @@
       "mergedAt": "2026-11-24T11:55:28Z",
       "repo": "rapid7/metasploit-framework",
       "number": 22170,
-      "stars": 39731,
+      "stars": 39732,
       "language": "Ruby"
     },
     {
@@ -330,7 +330,7 @@
       "mergedAt": "2026-11-22T15:12:26Z",
       "repo": "akitaonrails/ai-memory",
       "number": 2412,
-      "stars": 16710,
+      "stars": 16711,
       "language": "Rust"
     },
     {
@@ -456,7 +456,7 @@
       "mergedAt": "2026-11-21T15:08:23Z",
       "repo": "cheaper-inference/OmniRoute",
       "number": 20167,
-      "stars": 91819,
+      "stars": 91824,
       "language": "TypeScript"
     },
     {
@@ -600,7 +600,7 @@
       "mergedAt": "2026-11-20T14:21:30Z",
       "repo": "rapid7/metasploit-framework",
       "number": 22172,
-      "stars": 39731,
+      "stars": 39732,
       "language": "Ruby"
     },
     {
@@ -699,7 +699,7 @@
       "mergedAt": "2026-11-19T17:05:30Z",
       "repo": "akitaonrails/ai-memory",
       "number": 2363,
-      "stars": 16710,
+      "stars": 16711,
       "language": "Rust"
     },
     {
@@ -951,7 +951,7 @@
       "mergedAt": "2026-11-15T17:25:13Z",
       "repo": "akitaonrails/ai-memory",
       "number": 2293,
-      "stars": 16710,
+      "stars": 16711,
       "language": "Rust"
     },
     {
@@ -1005,7 +1005,7 @@
       "mergedAt": "2026-11-13T20:24:35Z",
       "repo": "crmne/ruby_llm",
       "number": 1645,
-      "stars": 4526,
+      "stars": 4527,
       "language": "Ruby"
     },
     {
@@ -1509,7 +1509,7 @@
       "mergedAt": "2026-11-03T14:42:42Z",
       "repo": "cheaper-inference/OmniRoute",
       "number": 18792,
-      "stars": 91819,
+      "stars": 91824,
       "language": "TypeScript"
     },
     {
@@ -1671,7 +1671,7 @@
       "mergedAt": "2026-10-31T22:22:00Z",
       "repo": "akitaonrails/ai-memory",
       "number": 1882,
-      "stars": 16710,
+      "stars": 16711,
       "language": "Rust"
     },
     {
@@ -1896,7 +1896,7 @@
       "mergedAt": "2026-10-29T20:26:04Z",
       "repo": "thedotmack/claude-mem",
       "number": 5191,
-      "stars": 121357,
+      "stars": 121358,
       "language": "TypeScript"
     },
     {
@@ -2017,31 +2017,13 @@
       "language": "Rust"
     },
     {
-      "url": "https://github.com/uutils/coreutils/pull/15893",
-      "title": "uucore: quote a lone brace in the shell quoting styles",
-      "mergedAt": "2026-10-27T21:10:46Z",
-      "repo": "uutils/coreutils",
-      "number": 15893,
-      "stars": 24473,
-      "language": "Rust"
-    },
-    {
       "url": "https://github.com/remotion-dev/remotion/pull/12607",
       "title": "`@remotion/cli`: Report usage for image sequence renders",
       "mergedAt": "2026-10-27T13:34:52Z",
       "repo": "remotion-dev/remotion",
       "number": 12607,
-      "stars": 77264,
+      "stars": 77265,
       "language": "TypeScript"
-    },
-    {
-      "url": "https://github.com/uutils/coreutils/pull/15875",
-      "title": "join: compare a missing join field as an empty one",
-      "mergedAt": "2026-10-27T09:20:12Z",
-      "repo": "uutils/coreutils",
-      "number": 15875,
-      "stars": 24473,
-      "language": "Rust"
     },
     {
       "url": "https://github.com/home-assistant/core/pull/188807",
@@ -2202,7 +2184,7 @@
       "mergedAt": "2026-10-19T14:37:40Z",
       "repo": "remotion-dev/remotion",
       "number": 12370,
-      "stars": 77264,
+      "stars": 77265,
       "language": "TypeScript"
     },
     {
@@ -2368,6 +2350,15 @@
       "language": "TypeScript"
     },
     {
+      "url": "https://github.com/uutils/coreutils/pull/14851",
+      "title": "ln: follow a symlinked parent when replacing a link",
+      "mergedAt": "2026-10-02T15:54:56Z",
+      "repo": "uutils/coreutils",
+      "number": 14851,
+      "stars": 24473,
+      "language": "Rust"
+    },
+    {
       "url": "https://github.com/home-assistant/home-assistant.io/pull/48692",
       "title": "Explain how log levels work on the logger action pages",
       "mergedAt": "2026-10-02T09:35:59Z",
@@ -2391,7 +2382,7 @@
       "mergedAt": "2026-09-30T10:05:27Z",
       "repo": "thedotmack/claude-mem",
       "number": 4113,
-      "stars": 121357,
+      "stars": 121358,
       "language": "TypeScript"
     },
     {
@@ -2400,7 +2391,7 @@
       "mergedAt": "2026-09-30T09:58:42Z",
       "repo": "thedotmack/claude-mem",
       "number": 4123,
-      "stars": 121357,
+      "stars": 121358,
       "language": "TypeScript"
     },
     {
@@ -2418,7 +2409,7 @@
       "mergedAt": "2026-09-29T15:49:27Z",
       "repo": "akitaonrails/ai-memory",
       "number": 944,
-      "stars": 16710,
+      "stars": 16711,
       "language": "Rust"
     },
     {
@@ -2454,7 +2445,7 @@
       "mergedAt": "2026-09-29T03:26:30Z",
       "repo": "cheaper-inference/OmniRoute",
       "number": 14273,
-      "stars": 91820,
+      "stars": 91824,
       "language": "TypeScript"
     },
     {
@@ -2476,6 +2467,15 @@
       "language": "Ruby"
     },
     {
+      "url": "https://github.com/codebar/planner/pull/2958",
+      "title": "fix(mailing-list): report Flodesk failures to Rollbar, drop dead subscribed?",
+      "mergedAt": "2026-09-28T06:26:07Z",
+      "repo": "codebar/planner",
+      "number": 2958,
+      "stars": 108,
+      "language": "Ruby"
+    },
+    {
       "url": "https://github.com/codebar/planner/pull/2957",
       "title": "refactor(workshops): move the deletion policy into Workshop#deletable?",
       "mergedAt": "2026-09-28T06:17:59Z",
@@ -2483,6 +2483,15 @@
       "number": 2957,
       "stars": 108,
       "language": "Ruby"
+    },
+    {
+      "url": "https://github.com/NG-ZORRO/ng-zorro-antd/pull/9990",
+      "title": "fix(module:icon): set rotate through CSSOM so strict CSP allows it",
+      "mergedAt": "2026-09-28T06:13:12Z",
+      "repo": "NG-ZORRO/ng-zorro-antd",
+      "number": 9990,
+      "stars": 9199,
+      "language": "TypeScript"
     },
     {
       "url": "https://github.com/NG-ZORRO/ng-zorro-antd/pull/9990",
@@ -2536,6 +2545,15 @@
       "repo": "oxc-project/oxc",
       "number": 26861,
       "stars": 23723,
+      "language": "Rust"
+    },
+    {
+      "url": "https://github.com/uutils/coreutils/pull/14655",
+      "title": "nohup: make the substitute stdin unreadable like GNU",
+      "mergedAt": "2026-09-24T21:05:02Z",
+      "repo": "uutils/coreutils",
+      "number": 14655,
+      "stars": 24473,
       "language": "Rust"
     },
     {
@@ -2634,7 +2652,7 @@
       "mergedAt": "2026-09-22T07:34:10Z",
       "repo": "remotion-dev/remotion",
       "number": 11437,
-      "stars": 77264,
+      "stars": 77265,
       "language": "TypeScript"
     },
     {
@@ -2814,7 +2832,7 @@
       "mergedAt": "2026-09-19T07:29:15Z",
       "repo": "remotion-dev/remotion",
       "number": 11438,
-      "stars": 77264,
+      "stars": 77265,
       "language": "TypeScript"
     },
     {
@@ -2832,7 +2850,7 @@
       "mergedAt": "2026-09-19T03:05:08Z",
       "repo": "cheaper-inference/OmniRoute",
       "number": 13895,
-      "stars": 91820,
+      "stars": 91824,
       "language": "TypeScript"
     },
     {
@@ -2850,7 +2868,7 @@
       "mergedAt": "2026-09-18T14:35:06Z",
       "repo": "cheaper-inference/OmniRoute",
       "number": 14010,
-      "stars": 91820,
+      "stars": 91824,
       "language": "TypeScript"
     },
     {
@@ -2859,7 +2877,7 @@
       "mergedAt": "2026-09-18T14:34:57Z",
       "repo": "cheaper-inference/OmniRoute",
       "number": 14009,
-      "stars": 91820,
+      "stars": 91824,
       "language": "TypeScript"
     },
     {
@@ -2931,7 +2949,7 @@
       "mergedAt": "2026-09-03T14:32:52Z",
       "repo": "akitaonrails/ai-memory",
       "number": 609,
-      "stars": 16710,
+      "stars": 16711,
       "language": "Rust"
     },
     {
@@ -2969,6 +2987,15 @@
       "number": 9596,
       "stars": 24291,
       "language": "TypeScript"
+    },
+    {
+      "url": "https://github.com/uutils/coreutils/pull/13952",
+      "title": "who: do not abort on a stdout write error with -q",
+      "mergedAt": "2026-08-15T06:00:30Z",
+      "repo": "uutils/coreutils",
+      "number": 13952,
+      "stars": 24473,
+      "language": "Rust"
     },
     {
       "url": "https://github.com/super-productivity/super-productivity/pull/9547",
@@ -3241,24 +3268,6 @@
       "language": "Ruby"
     },
     {
-      "url": "https://github.com/rubyforgood/casa/pull/6990",
-      "title": "fix: repair broken Heroku Scheduler rake tasks",
-      "mergedAt": "2026-06-10T06:04:22Z",
-      "repo": "rubyforgood/casa",
-      "number": 6990,
-      "stars": 385,
-      "language": "Ruby"
-    },
-    {
-      "url": "https://github.com/rubyforgood/casa/pull/6991",
-      "title": "test: DRY casa_cases request spec with shared examples",
-      "mergedAt": "2026-06-10T05:47:17Z",
-      "repo": "rubyforgood/casa",
-      "number": 6991,
-      "stars": 385,
-      "language": "Ruby"
-    },
-    {
       "url": "https://github.com/rubyforgood/casa/pull/6991",
       "title": "test: DRY casa_cases request spec with shared examples",
       "mergedAt": "2026-06-10T05:47:17Z",
@@ -3291,15 +3300,6 @@
       "mergedAt": "2026-05-26T11:36:28Z",
       "repo": "super-productivity/super-productivity",
       "number": 7792,
-      "stars": 24291,
-      "language": "TypeScript"
-    },
-    {
-      "url": "https://github.com/super-productivity/super-productivity/pull/7793",
-      "title": "fix(notes): preserve visible default template when toggling checklist",
-      "mergedAt": "2026-05-26T11:22:40Z",
-      "repo": "super-productivity/super-productivity",
-      "number": 7793,
       "stars": 24291,
       "language": "TypeScript"
     },
@@ -3673,15 +3673,6 @@
       "language": "JavaScript"
     },
     {
-      "url": "https://github.com/sindresorhus/eslint-plugin-unicorn/pull/2872",
-      "title": "Add `no-useless-iterator-to-array` rule",
-      "mergedAt": "2026-03-27T07:05:58Z",
-      "repo": "sindresorhus/eslint-plugin-unicorn",
-      "number": 2872,
-      "stars": 5306,
-      "language": "JavaScript"
-    },
-    {
       "url": "https://github.com/directus/directus/pull/26954",
       "title": "Fix calendar picker crash when using dynamic variables",
       "mergedAt": "2026-03-26T19:52:55Z",
@@ -3741,7 +3732,7 @@
       "mergedAt": "2026-03-24T01:48:13Z",
       "repo": "punkpeye/awesome-mcp-servers",
       "number": 3788,
-      "stars": 98739,
+      "stars": 98740,
       "language": ""
     },
     {
@@ -4105,15 +4096,6 @@
       "language": "Go"
     },
     {
-      "url": "https://github.com/sindresorhus/eslint-plugin-unicorn/pull/2866",
-      "title": "Add `consistent-template-literal-escape` rule",
-      "mergedAt": "2026-02-19T05:24:33Z",
-      "repo": "sindresorhus/eslint-plugin-unicorn",
-      "number": 2866,
-      "stars": 5306,
-      "language": "JavaScript"
-    },
-    {
       "url": "https://github.com/vadimdemedes/ink/pull/874",
       "title": "Add routing recipe using React Router's MemoryRouter",
       "mergedAt": "2026-02-18T13:17:53Z",
@@ -4175,15 +4157,6 @@
       "number": 868,
       "stars": 40353,
       "language": "TypeScript"
-    },
-    {
-      "url": "https://github.com/sindresorhus/eslint-plugin-unicorn/pull/2857",
-      "title": "Add `Array.from()` support to `prefer-set-size` rule",
-      "mergedAt": "2026-02-10T15:56:44Z",
-      "repo": "sindresorhus/eslint-plugin-unicorn",
-      "number": 2857,
-      "stars": 5306,
-      "language": "JavaScript"
     },
     {
       "url": "https://github.com/super-productivity/super-productivity/pull/6450",
