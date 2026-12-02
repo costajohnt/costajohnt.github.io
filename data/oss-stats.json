@@ -5,8 +5,8 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 480,
-    "repos": "121+",
+    "prsMerged": 483,
+    "repos": "122+",
     "languages": 11
   },
   "contributions": [
@@ -31,19 +31,19 @@
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "121.3k",
+      "stars": "121.4k",
       "prs": 3
     },
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "77.2k",
+      "stars": "77.3k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "153.4k"
+      "stars": "153.5k"
     },
     {
       "repo": "Homebrew/brew",
@@ -80,19 +80,19 @@
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "121.3k",
+      "stars": "121.4k",
       "prs": 3
     },
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "77.2k",
+      "stars": "77.3k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "153.4k"
+      "stars": "153.5k"
     },
     {
       "repo": "Homebrew/brew",
@@ -130,12 +130,6 @@
       "stars": "98.7k"
     },
     {
-      "repo": "uutils/coreutils",
-      "url": "https://github.com/uutils/coreutils",
-      "stars": "24.5k",
-      "prs": 12
-    },
-    {
       "repo": "shareAI-lab/learn-claude-code",
       "url": "https://github.com/shareAI-lab/learn-claude-code",
       "stars": "81.2k"
@@ -144,6 +138,12 @@
       "repo": "grafana/grafana",
       "url": "https://github.com/grafana/grafana",
       "stars": "78.4k"
+    },
+    {
+      "repo": "uutils/coreutils",
+      "url": "https://github.com/uutils/coreutils",
+      "stars": "24.5k",
+      "prs": 10
     },
     {
       "repo": "schollz/croc",
@@ -160,7 +160,7 @@
     {
       "repo": "longbridge/gpui-kit",
       "url": "https://github.com/longbridge/gpui-kit",
-      "stars": "21.8k",
+      "stars": "21.9k",
       "prs": 9
     },
     {
@@ -229,12 +229,12 @@
     {
       "repo": "nushell/nushell",
       "url": "https://github.com/nushell/nushell",
-      "stars": "41.2k"
+      "stars": "41.3k"
     },
     {
       "repo": "remoteintech/remote-jobs",
       "url": "https://github.com/remoteintech/remote-jobs",
-      "stars": "41.2k"
+      "stars": "41.3k"
     },
     {
       "repo": "akitaonrails/ai-memory",
@@ -333,6 +333,12 @@
       "prs": 3
     },
     {
+      "repo": "NG-ZORRO/ng-zorro-antd",
+      "url": "https://github.com/NG-ZORRO/ng-zorro-antd",
+      "stars": "9.2k",
+      "prs": 3
+    },
+    {
       "repo": "cactus-compute/cactus",
       "url": "https://github.com/cactus-compute/cactus",
       "stars": "15k"
@@ -368,12 +374,6 @@
       "repo": "seerr-team/seerr",
       "url": "https://github.com/seerr-team/seerr",
       "stars": "13.4k"
-    },
-    {
-      "repo": "NG-ZORRO/ng-zorro-antd",
-      "url": "https://github.com/NG-ZORRO/ng-zorro-antd",
-      "stars": "9.2k",
-      "prs": 2
     },
     {
       "repo": "cocoindex-io/cocoindex",
@@ -582,7 +582,13 @@
     {
       "repo": "cve-lite-cli",
       "url": "https://github.com/OWASP/cve-lite-cli",
-      "stars": "810"
+      "stars": "811"
+    },
+    {
+      "repo": "dex",
+      "url": "https://github.com/exmergo/dex",
+      "stars": "162",
+      "prs": 23
     },
     {
       "repo": "WikiEduDashboard",
@@ -594,12 +600,6 @@
       "repo": "pilot",
       "url": "https://github.com/qf-studio/pilot",
       "stars": "745"
-    },
-    {
-      "repo": "dex",
-      "url": "https://github.com/exmergo/dex",
-      "stars": "162",
-      "prs": 21
     },
     {
       "repo": "jPOS",
@@ -626,7 +626,7 @@
     {
       "repo": "8thwall",
       "url": "https://github.com/8thwall/8thwall",
-      "stars": "527"
+      "stars": "528"
     },
     {
       "repo": "developers.home-assistant",
@@ -645,6 +645,11 @@
       "stars": "512"
     },
     {
+      "repo": "acs-aem-commons",
+      "url": "https://github.com/Adobe-Consulting-Services/acs-aem-commons",
+      "stars": "471"
+    },
+    {
       "repo": "zanadir",
       "url": "https://github.com/MustacheCase/zanadir",
       "stars": "189",
@@ -661,6 +666,12 @@
       "stars": "383"
     },
     {
+      "repo": "planner",
+      "url": "https://github.com/codebar/planner",
+      "stars": "108",
+      "prs": 8
+    },
+    {
       "repo": "gradle-dependency-lock-plugin",
       "url": "https://github.com/nebula-plugins/gradle-dependency-lock-plugin",
       "stars": "302"
@@ -669,12 +680,6 @@
       "repo": "Supersymmetry",
       "url": "https://github.com/SymmetricDevs/Supersymmetry",
       "stars": "302"
-    },
-    {
-      "repo": "planner",
-      "url": "https://github.com/codebar/planner",
-      "stars": "108",
-      "prs": 7
     },
     {
       "repo": "skillfile",
