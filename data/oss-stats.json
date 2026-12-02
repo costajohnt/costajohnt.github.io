@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 483,
+    "prsMerged": 484,
     "repos": "122+",
     "languages": 11
   },
@@ -14,7 +14,7 @@
       "repo": "vadimdemedes/ink",
       "url": "https://github.com/vadimdemedes/ink",
       "stars": "40.4k",
-      "prs": 95
+      "prs": 93
     },
     {
       "repo": "home-assistant/core",
@@ -63,7 +63,7 @@
       "repo": "vadimdemedes/ink",
       "url": "https://github.com/vadimdemedes/ink",
       "stars": "40.4k",
-      "prs": 95
+      "prs": 93
     },
     {
       "repo": "home-assistant/core",
@@ -298,6 +298,12 @@
       "prs": 3
     },
     {
+      "repo": "py-pdf/pypdf",
+      "url": "https://github.com/py-pdf/pypdf",
+      "stars": "10.3k",
+      "prs": 4
+    },
+    {
       "repo": "Zettlr/Zettlr",
       "url": "https://github.com/Zettlr/Zettlr",
       "stars": "14k",
@@ -340,12 +346,6 @@
       "repo": "fathah/hermes-desktop",
       "url": "https://github.com/fathah/hermes-desktop",
       "stars": "14.7k"
-    },
-    {
-      "repo": "py-pdf/pypdf",
-      "url": "https://github.com/py-pdf/pypdf",
-      "stars": "10.3k",
-      "prs": 2
     },
     {
       "repo": "sindresorhus/eslint-plugin-unicorn",
@@ -666,6 +666,12 @@
       "stars": "383"
     },
     {
+      "repo": "planner",
+      "url": "https://github.com/codebar/planner",
+      "stars": "108",
+      "prs": 8
+    },
+    {
       "repo": "gradle-dependency-lock-plugin",
       "url": "https://github.com/nebula-plugins/gradle-dependency-lock-plugin",
       "stars": "302"
@@ -674,12 +680,6 @@
       "repo": "Supersymmetry",
       "url": "https://github.com/SymmetricDevs/Supersymmetry",
       "stars": "302"
-    },
-    {
-      "repo": "planner",
-      "url": "https://github.com/codebar/planner",
-      "stars": "108",
-      "prs": 7
     },
     {
       "repo": "skillfile",
