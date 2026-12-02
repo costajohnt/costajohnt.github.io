@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 480,
+    "prsMerged": 483,
     "repos": "122+",
     "languages": 11
   },
@@ -14,7 +14,7 @@
       "repo": "vadimdemedes/ink",
       "url": "https://github.com/vadimdemedes/ink",
       "stars": "40.4k",
-      "prs": 93
+      "prs": 95
     },
     {
       "repo": "home-assistant/core",
@@ -63,7 +63,7 @@
       "repo": "vadimdemedes/ink",
       "url": "https://github.com/vadimdemedes/ink",
       "stars": "40.4k",
-      "prs": 93
+      "prs": 95
     },
     {
       "repo": "home-assistant/core",
@@ -130,6 +130,12 @@
       "stars": "98.7k"
     },
     {
+      "repo": "uutils/coreutils",
+      "url": "https://github.com/uutils/coreutils",
+      "stars": "24.5k",
+      "prs": 12
+    },
+    {
       "repo": "shareAI-lab/learn-claude-code",
       "url": "https://github.com/shareAI-lab/learn-claude-code",
       "stars": "81.2k"
@@ -138,12 +144,6 @@
       "repo": "grafana/grafana",
       "url": "https://github.com/grafana/grafana",
       "stars": "78.4k"
-    },
-    {
-      "repo": "uutils/coreutils",
-      "url": "https://github.com/uutils/coreutils",
-      "stars": "24.5k",
-      "prs": 10
     },
     {
       "repo": "schollz/croc",
@@ -298,12 +298,6 @@
       "prs": 3
     },
     {
-      "repo": "py-pdf/pypdf",
-      "url": "https://github.com/py-pdf/pypdf",
-      "stars": "10.3k",
-      "prs": 4
-    },
-    {
       "repo": "Zettlr/Zettlr",
       "url": "https://github.com/Zettlr/Zettlr",
       "stars": "14k",
@@ -333,12 +327,6 @@
       "prs": 3
     },
     {
-      "repo": "NG-ZORRO/ng-zorro-antd",
-      "url": "https://github.com/NG-ZORRO/ng-zorro-antd",
-      "stars": "9.2k",
-      "prs": 3
-    },
-    {
       "repo": "cactus-compute/cactus",
       "url": "https://github.com/cactus-compute/cactus",
       "stars": "15k"
@@ -352,6 +340,18 @@
       "repo": "fathah/hermes-desktop",
       "url": "https://github.com/fathah/hermes-desktop",
       "stars": "14.7k"
+    },
+    {
+      "repo": "py-pdf/pypdf",
+      "url": "https://github.com/py-pdf/pypdf",
+      "stars": "10.3k",
+      "prs": 2
+    },
+    {
+      "repo": "sindresorhus/eslint-plugin-unicorn",
+      "url": "https://github.com/sindresorhus/eslint-plugin-unicorn",
+      "stars": "5.3k",
+      "prs": 7
     },
     {
       "repo": "sysadminsmedia/homebox",
@@ -370,15 +370,15 @@
       "stars": "13.4k"
     },
     {
+      "repo": "NG-ZORRO/ng-zorro-antd",
+      "url": "https://github.com/NG-ZORRO/ng-zorro-antd",
+      "stars": "9.2k",
+      "prs": 2
+    },
+    {
       "repo": "cocoindex-io/cocoindex",
       "url": "https://github.com/cocoindex-io/cocoindex",
       "stars": "12k"
-    },
-    {
-      "repo": "sindresorhus/eslint-plugin-unicorn",
-      "url": "https://github.com/sindresorhus/eslint-plugin-unicorn",
-      "stars": "5.3k",
-      "prs": 4
     },
     {
       "repo": "kyutai-labs/pocket-tts",
@@ -666,12 +666,6 @@
       "stars": "383"
     },
     {
-      "repo": "planner",
-      "url": "https://github.com/codebar/planner",
-      "stars": "108",
-      "prs": 8
-    },
-    {
       "repo": "gradle-dependency-lock-plugin",
       "url": "https://github.com/nebula-plugins/gradle-dependency-lock-plugin",
       "stars": "302"
@@ -680,6 +674,12 @@
       "repo": "Supersymmetry",
       "url": "https://github.com/SymmetricDevs/Supersymmetry",
       "stars": "302"
+    },
+    {
+      "repo": "planner",
+      "url": "https://github.com/codebar/planner",
+      "stars": "108",
+      "prs": 7
     },
     {
       "repo": "skillfile",
