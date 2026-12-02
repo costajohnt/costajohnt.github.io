@@ -870,7 +870,7 @@
       "mergedAt": "2026-11-17T05:03:42Z",
       "repo": "Automattic/harper",
       "number": 4786,
-      "stars": 18118,
+      "stars": 18119,
       "language": "Rust"
     },
     {
@@ -1752,7 +1752,7 @@
       "mergedAt": "2026-10-30T20:18:54Z",
       "repo": "Automattic/harper",
       "number": 4763,
-      "stars": 18118,
+      "stars": 18119,
       "language": "Rust"
     },
     {
@@ -2017,6 +2017,15 @@
       "language": "Rust"
     },
     {
+      "url": "https://github.com/uutils/coreutils/pull/15893",
+      "title": "uucore: quote a lone brace in the shell quoting styles",
+      "mergedAt": "2026-10-27T21:10:46Z",
+      "repo": "uutils/coreutils",
+      "number": 15893,
+      "stars": 24473,
+      "language": "Rust"
+    },
+    {
       "url": "https://github.com/remotion-dev/remotion/pull/12607",
       "title": "`@remotion/cli`: Report usage for image sequence renders",
       "mergedAt": "2026-10-27T13:34:52Z",
@@ -2024,6 +2033,15 @@
       "number": 12607,
       "stars": 77264,
       "language": "TypeScript"
+    },
+    {
+      "url": "https://github.com/uutils/coreutils/pull/15875",
+      "title": "join: compare a missing join field as an empty one",
+      "mergedAt": "2026-10-27T09:20:12Z",
+      "repo": "uutils/coreutils",
+      "number": 15875,
+      "stars": 24473,
+      "language": "Rust"
     },
     {
       "url": "https://github.com/home-assistant/core/pull/188807",
@@ -2274,7 +2292,7 @@
       "mergedAt": "2026-10-11T06:13:24Z",
       "repo": "fathah/hermes-desktop",
       "number": 972,
-      "stars": 14668,
+      "stars": 14669,
       "language": "TypeScript"
     },
     {
@@ -2337,7 +2355,7 @@
       "mergedAt": "2026-10-05T16:15:31Z",
       "repo": "Automattic/harper",
       "number": 4029,
-      "stars": 18118,
+      "stars": 18119,
       "language": "Rust"
     },
     {
@@ -2422,15 +2440,6 @@
       "language": "Go"
     },
     {
-      "url": "https://github.com/vadimdemedes/ink/pull/1025",
-      "title": "Redraw the frame when the terminal loses rows",
-      "mergedAt": "2026-09-29T05:48:11Z",
-      "repo": "vadimdemedes/ink",
-      "number": 1025,
-      "stars": 40353,
-      "language": "TypeScript"
-    },
-    {
       "url": "https://github.com/home-assistant/home-assistant.io/pull/48424",
       "title": "Document reverse proxy and CDN caching for the frontend",
       "mergedAt": "2026-09-29T05:43:24Z",
@@ -2467,15 +2476,6 @@
       "language": "Ruby"
     },
     {
-      "url": "https://github.com/codebar/planner/pull/2958",
-      "title": "fix(mailing-list): report Flodesk failures to Rollbar, drop dead subscribed?",
-      "mergedAt": "2026-09-28T06:26:07Z",
-      "repo": "codebar/planner",
-      "number": 2958,
-      "stars": 108,
-      "language": "Ruby"
-    },
-    {
       "url": "https://github.com/codebar/planner/pull/2957",
       "title": "refactor(workshops): move the deletion policy into Workshop#deletable?",
       "mergedAt": "2026-09-28T06:17:59Z",
@@ -2483,15 +2483,6 @@
       "number": 2957,
       "stars": 108,
       "language": "Ruby"
-    },
-    {
-      "url": "https://github.com/NG-ZORRO/ng-zorro-antd/pull/9990",
-      "title": "fix(module:icon): set rotate through CSSOM so strict CSP allows it",
-      "mergedAt": "2026-09-28T06:13:12Z",
-      "repo": "NG-ZORRO/ng-zorro-antd",
-      "number": 9990,
-      "stars": 9199,
-      "language": "TypeScript"
     },
     {
       "url": "https://github.com/NG-ZORRO/ng-zorro-antd/pull/9990",
@@ -2537,15 +2528,6 @@
       "number": 10166,
       "stars": 24290,
       "language": "TypeScript"
-    },
-    {
-      "url": "https://github.com/oxc-project/oxc/pull/26861",
-      "title": "fix(formatter): keep trailing double spaces on JSDoc lines",
-      "mergedAt": "2026-09-25T06:00:43Z",
-      "repo": "oxc-project/oxc",
-      "number": 26861,
-      "stars": 23724,
-      "language": "Rust"
     },
     {
       "url": "https://github.com/uutils/coreutils/pull/14655",
@@ -2607,7 +2589,7 @@
       "mergedAt": "2026-09-22T20:53:58Z",
       "repo": "tailscale/tailscale",
       "number": 21414,
-      "stars": 40096,
+      "stars": 40095,
       "language": "Go"
     },
     {
@@ -2701,78 +2683,6 @@
       "language": "Go"
     },
     {
-      "url": "https://github.com/vadimdemedes/ink/pull/1026",
-      "title": "Treat components sharing a focus ID as one Tab stop",
-      "mergedAt": "2026-09-21T05:22:20Z",
-      "repo": "vadimdemedes/ink",
-      "number": 1026,
-      "stars": 40353,
-      "language": "TypeScript"
-    },
-    {
-      "url": "https://github.com/vadimdemedes/ink/pull/1031",
-      "title": "Keep content above the frame when rows shrink with a cursor shown",
-      "mergedAt": "2026-09-21T05:12:53Z",
-      "repo": "vadimdemedes/ink",
-      "number": 1031,
-      "stars": 40353,
-      "language": "TypeScript"
-    },
-    {
-      "url": "https://github.com/vadimdemedes/ink/pull/1022",
-      "title": "Keep text at its natural width when there is no room to wrap",
-      "mergedAt": "2026-09-21T04:56:05Z",
-      "repo": "vadimdemedes/ink",
-      "number": 1022,
-      "stars": 40353,
-      "language": "TypeScript"
-    },
-    {
-      "url": "https://github.com/vadimdemedes/ink/pull/1012",
-      "title": "Replay `<Static>` output when resume re-enters the alternate screen",
-      "mergedAt": "2026-09-21T03:56:48Z",
-      "repo": "vadimdemedes/ink",
-      "number": 1012,
-      "stars": 40353,
-      "language": "TypeScript"
-    },
-    {
-      "url": "https://github.com/vadimdemedes/ink/pull/1014",
-      "title": "Drop unrecognized terminal control sequences instead of passing them to `useInput`",
-      "mergedAt": "2026-09-21T03:56:22Z",
-      "repo": "vadimdemedes/ink",
-      "number": 1014,
-      "stars": 40353,
-      "language": "TypeScript"
-    },
-    {
-      "url": "https://github.com/vadimdemedes/ink/pull/1016",
-      "title": "Defer input hook side effects while the terminal is suspended",
-      "mergedAt": "2026-09-21T03:55:22Z",
-      "repo": "vadimdemedes/ink",
-      "number": 1016,
-      "stars": 40353,
-      "language": "TypeScript"
-    },
-    {
-      "url": "https://github.com/vadimdemedes/ink/pull/1028",
-      "title": "Restore screen-reader output after console writes without hiding the cursor",
-      "mergedAt": "2026-09-21T03:54:53Z",
-      "repo": "vadimdemedes/ink",
-      "number": 1028,
-      "stars": 40353,
-      "language": "TypeScript"
-    },
-    {
-      "url": "https://github.com/vadimdemedes/ink/pull/1020",
-      "title": "Strip C0 controls and DEL from text content",
-      "mergedAt": "2026-09-20T23:32:25Z",
-      "repo": "vadimdemedes/ink",
-      "number": 1020,
-      "stars": 40353,
-      "language": "TypeScript"
-    },
-    {
       "url": "https://github.com/lycheeverse/lychee/pull/2258",
       "title": "feat(config): support per-host accept status codes",
       "mergedAt": "2026-09-20T23:10:38Z",
@@ -2782,15 +2692,6 @@
       "language": "Rust"
     },
     {
-      "url": "https://github.com/vadimdemedes/ink/pull/1019",
-      "title": "Normalize every colon SGR sub-parameter before text layout",
-      "mergedAt": "2026-09-20T22:47:19Z",
-      "repo": "vadimdemedes/ink",
-      "number": 1019,
-      "stars": 40353,
-      "language": "TypeScript"
-    },
-    {
       "url": "https://github.com/mampfes/hacs_waste_collection_schedule/pull/7455",
       "title": "Add Slovenian (sl) to translation generation pipeline",
       "mergedAt": "2026-09-20T22:00:14Z",
@@ -2798,33 +2699,6 @@
       "number": 7455,
       "stars": 2340,
       "language": "Python"
-    },
-    {
-      "url": "https://github.com/vadimdemedes/ink/pull/1005",
-      "title": "Stop replaying `<Static>` output on full-clear frames",
-      "mergedAt": "2026-09-20T20:23:52Z",
-      "repo": "vadimdemedes/ink",
-      "number": 1005,
-      "stars": 40353,
-      "language": "TypeScript"
-    },
-    {
-      "url": "https://github.com/vadimdemedes/ink/pull/1006",
-      "title": "Truncate each line of multi-line text separately",
-      "mergedAt": "2026-09-20T20:23:16Z",
-      "repo": "vadimdemedes/ink",
-      "number": 1006,
-      "stars": 40353,
-      "language": "TypeScript"
-    },
-    {
-      "url": "https://github.com/vadimdemedes/ink/pull/1007",
-      "title": "Keep `onKittyQueryResponse` stable across `rerender()` calls",
-      "mergedAt": "2026-09-20T08:12:31Z",
-      "repo": "vadimdemedes/ink",
-      "number": 1007,
-      "stars": 40353,
-      "language": "TypeScript"
     },
     {
       "url": "https://github.com/remotion-dev/remotion/pull/11438",
@@ -2926,24 +2800,6 @@
       "language": "Go"
     },
     {
-      "url": "https://github.com/vadimdemedes/ink/pull/999",
-      "title": "Fix: Free the root Yoga node on unmount",
-      "mergedAt": "2026-09-08T11:53:33Z",
-      "repo": "vadimdemedes/ink",
-      "number": 999,
-      "stars": 40353,
-      "language": "TypeScript"
-    },
-    {
-      "url": "https://github.com/vadimdemedes/ink/pull/988",
-      "title": "Add scrolling primitives: `contentOffsetX`/`contentOffsetY` props and client/scroll size metrics",
-      "mergedAt": "2026-09-08T11:27:00Z",
-      "repo": "vadimdemedes/ink",
-      "number": 988,
-      "stars": 40353,
-      "language": "TypeScript"
-    },
-    {
       "url": "https://github.com/akitaonrails/ai-memory/pull/609",
       "title": "fix(install-hooks): stop reporting a ZCode config ZCode has rejected as up to date",
       "mergedAt": "2026-09-03T14:32:52Z",
@@ -2951,15 +2807,6 @@
       "number": 609,
       "stars": 16710,
       "language": "Rust"
-    },
-    {
-      "url": "https://github.com/vadimdemedes/ink/pull/994",
-      "title": "Fix: clear viewport with home + erase-down instead of `clearTerminal` (preserve scrollback)",
-      "mergedAt": "2026-08-25T18:52:24Z",
-      "repo": "vadimdemedes/ink",
-      "number": 994,
-      "stars": 40353,
-      "language": "TypeScript"
     },
     {
       "url": "https://github.com/super-productivity/super-productivity/pull/9623",
@@ -3030,7 +2877,16 @@
       "mergedAt": "2026-07-29T03:07:35Z",
       "repo": "DioxusLabs/dioxus",
       "number": 5641,
-      "stars": 39993,
+      "stars": 39994,
+      "language": "Rust"
+    },
+    {
+      "url": "https://github.com/DioxusLabs/dioxus/pull/5641",
+      "title": "fix(manganis): support 32-bit Android targets in JNI callback",
+      "mergedAt": "2026-07-29T03:07:35Z",
+      "repo": "DioxusLabs/dioxus",
+      "number": 5641,
+      "stars": 39994,
       "language": "Rust"
     },
     {
@@ -3115,6 +2971,15 @@
       "language": "TypeScript"
     },
     {
+      "url": "https://github.com/super-productivity/super-productivity/pull/8788",
+      "title": "fix(tasks): persist collapsed subtask state across restart",
+      "mergedAt": "2026-07-08T11:01:05Z",
+      "repo": "super-productivity/super-productivity",
+      "number": 8788,
+      "stars": 24290,
+      "language": "TypeScript"
+    },
+    {
       "url": "https://github.com/backstage/community-plugins/pull/8547",
       "title": "fix(entity-validation): handle missing kind and metadata without crashing",
       "mergedAt": "2026-07-03T17:43:54Z",
@@ -3129,7 +2994,7 @@
       "mergedAt": "2026-07-01T18:24:49Z",
       "repo": "DioxusLabs/dioxus",
       "number": 5493,
-      "stars": 39993,
+      "stars": 39994,
       "language": "Rust"
     },
     {
@@ -3138,6 +3003,24 @@
       "mergedAt": "2026-06-30T11:52:20Z",
       "repo": "super-productivity/super-productivity",
       "number": 8608,
+      "stars": 24290,
+      "language": "TypeScript"
+    },
+    {
+      "url": "https://github.com/super-productivity/super-productivity/pull/8608",
+      "title": "feat(focus-mode): loop the break-end sound until the break is dismissed",
+      "mergedAt": "2026-06-30T11:52:20Z",
+      "repo": "super-productivity/super-productivity",
+      "number": 8608,
+      "stars": 24290,
+      "language": "TypeScript"
+    },
+    {
+      "url": "https://github.com/super-productivity/super-productivity/pull/8610",
+      "title": "feat(markdown): continue dated bullets with today's date on Enter",
+      "mergedAt": "2026-06-29T11:20:27Z",
+      "repo": "super-productivity/super-productivity",
+      "number": 8610,
       "stars": 24290,
       "language": "TypeScript"
     },
@@ -3160,6 +3043,15 @@
       "language": "Python"
     },
     {
+      "url": "https://github.com/Andyyyy64/whichllm/pull/134",
+      "title": "chore: add pre-commit config for ruff",
+      "mergedAt": "2026-06-29T03:46:13Z",
+      "repo": "Andyyyy64/whichllm",
+      "number": 134,
+      "stars": 6894,
+      "language": "Python"
+    },
+    {
       "url": "https://github.com/apple/container/pull/1804",
       "title": "Route `container image save` reference list to stderr in stdout mode",
       "mergedAt": "2026-06-26T17:04:31Z",
@@ -3167,6 +3059,24 @@
       "number": 1804,
       "stars": 52204,
       "language": "Swift"
+    },
+    {
+      "url": "https://github.com/apple/container/pull/1804",
+      "title": "Route `container image save` reference list to stderr in stdout mode",
+      "mergedAt": "2026-06-26T17:04:31Z",
+      "repo": "apple/container",
+      "number": 1804,
+      "stars": 52204,
+      "language": "Swift"
+    },
+    {
+      "url": "https://github.com/super-productivity/super-productivity/pull/8603",
+      "title": "fix(tasks): preserve schedule when moving between backlog and regular list",
+      "mergedAt": "2026-06-26T10:16:08Z",
+      "repo": "super-productivity/super-productivity",
+      "number": 8603,
+      "stars": 24290,
+      "language": "TypeScript"
     },
     {
       "url": "https://github.com/super-productivity/super-productivity/pull/8603",
@@ -3196,6 +3106,15 @@
       "language": "Go"
     },
     {
+      "url": "https://github.com/owncast/owncast/pull/4968",
+      "title": "feat(web): include chat userId in external action query params",
+      "mergedAt": "2026-06-24T23:16:38Z",
+      "repo": "owncast/owncast",
+      "number": 4968,
+      "stars": 11719,
+      "language": "Go"
+    },
+    {
       "url": "https://github.com/super-productivity/super-productivity/pull/8516",
       "title": "feat(azure-devops): add optional WIQL override for auto backlog import",
       "mergedAt": "2026-06-22T15:38:50Z",
@@ -3203,6 +3122,24 @@
       "number": 8516,
       "stars": 24290,
       "language": "TypeScript"
+    },
+    {
+      "url": "https://github.com/super-productivity/super-productivity/pull/8516",
+      "title": "feat(azure-devops): add optional WIQL override for auto backlog import",
+      "mergedAt": "2026-06-22T15:38:50Z",
+      "repo": "super-productivity/super-productivity",
+      "number": 8516,
+      "stars": 24290,
+      "language": "TypeScript"
+    },
+    {
+      "url": "https://github.com/shareAI-lab/learn-claude-code/pull/364",
+      "title": "refactor: summarize only trimmed history in reactive_compact",
+      "mergedAt": "2026-06-22T07:54:25Z",
+      "repo": "shareAI-lab/learn-claude-code",
+      "number": 364,
+      "stars": 81233,
+      "language": "Python"
     },
     {
       "url": "https://github.com/shareAI-lab/learn-claude-code/pull/364",
@@ -3223,6 +3160,15 @@
       "language": "Go"
     },
     {
+      "url": "https://github.com/owncast/owncast/pull/4956",
+      "title": "fix(chat): fire USER_JOINED webhook when join/part messages are disabled",
+      "mergedAt": "2026-06-19T19:15:24Z",
+      "repo": "owncast/owncast",
+      "number": 4956,
+      "stars": 11719,
+      "language": "Go"
+    },
+    {
       "url": "https://github.com/vadimdemedes/ink/pull/972",
       "title": "feat: add suspendTerminal() to hand the terminal to a child process",
       "mergedAt": "2026-06-16T22:10:42Z",
@@ -3230,6 +3176,15 @@
       "number": 972,
       "stars": 40353,
       "language": "TypeScript"
+    },
+    {
+      "url": "https://github.com/jarrodwatts/claude-hud/pull/609",
+      "title": "feat: show session compaction count behind opt-in showCompactions setting",
+      "mergedAt": "2026-06-15T13:13:54Z",
+      "repo": "jarrodwatts/claude-hud",
+      "number": 609,
+      "stars": 29346,
+      "language": "JavaScript"
     },
     {
       "url": "https://github.com/jarrodwatts/claude-hud/pull/609",
@@ -3268,6 +3223,15 @@
       "language": "Ruby"
     },
     {
+      "url": "https://github.com/rubyforgood/casa/pull/6990",
+      "title": "fix: repair broken Heroku Scheduler rake tasks",
+      "mergedAt": "2026-06-10T06:04:22Z",
+      "repo": "rubyforgood/casa",
+      "number": 6990,
+      "stars": 385,
+      "language": "Ruby"
+    },
+    {
       "url": "https://github.com/rubyforgood/casa/pull/6991",
       "title": "test: DRY casa_cases request spec with shared examples",
       "mergedAt": "2026-06-10T05:47:17Z",
@@ -3275,6 +3239,24 @@
       "number": 6991,
       "stars": 385,
       "language": "Ruby"
+    },
+    {
+      "url": "https://github.com/rubyforgood/casa/pull/6991",
+      "title": "test: DRY casa_cases request spec with shared examples",
+      "mergedAt": "2026-06-10T05:47:17Z",
+      "repo": "rubyforgood/casa",
+      "number": 6991,
+      "stars": 385,
+      "language": "Ruby"
+    },
+    {
+      "url": "https://github.com/super-productivity/super-productivity/pull/8229",
+      "title": "fix(planner): don't double-count done recurring tasks in remaining time",
+      "mergedAt": "2026-06-09T20:43:49Z",
+      "repo": "super-productivity/super-productivity",
+      "number": 8229,
+      "stars": 24290,
+      "language": "TypeScript"
     },
     {
       "url": "https://github.com/super-productivity/super-productivity/pull/8229",
@@ -3300,6 +3282,15 @@
       "mergedAt": "2026-05-26T11:36:28Z",
       "repo": "super-productivity/super-productivity",
       "number": 7792,
+      "stars": 24290,
+      "language": "TypeScript"
+    },
+    {
+      "url": "https://github.com/super-productivity/super-productivity/pull/7793",
+      "title": "fix(notes): preserve visible default template when toggling checklist",
+      "mergedAt": "2026-05-26T11:22:40Z",
+      "repo": "super-productivity/super-productivity",
+      "number": 7793,
       "stars": 24290,
       "language": "TypeScript"
     },
@@ -3471,7 +3462,7 @@
       "mergedAt": "2026-04-14T23:52:44Z",
       "repo": "DioxusLabs/dioxus",
       "number": 5481,
-      "stars": 39993,
+      "stars": 39994,
       "language": "Rust"
     },
     {
@@ -3588,7 +3579,7 @@
       "mergedAt": "2026-03-31T01:46:48Z",
       "repo": "DioxusLabs/dioxus",
       "number": 5429,
-      "stars": 39993,
+      "stars": 39994,
       "language": "Rust"
     },
     {
@@ -3633,7 +3624,7 @@
       "mergedAt": "2026-03-28T00:15:33Z",
       "repo": "DioxusLabs/dioxus",
       "number": 5384,
-      "stars": 39993,
+      "stars": 39994,
       "language": "Rust"
     },
     {
@@ -3723,7 +3714,7 @@
       "mergedAt": "2026-03-24T13:10:13Z",
       "repo": "DioxusLabs/dioxus",
       "number": 5406,
-      "stars": 39993,
+      "stars": 39994,
       "language": "Rust"
     },
     {
@@ -3732,7 +3723,7 @@
       "mergedAt": "2026-03-24T10:50:44Z",
       "repo": "kyutai-labs/pocket-tts",
       "number": 143,
-      "stars": 10482,
+      "stars": 10483,
       "language": "Python"
     },
     {
@@ -3957,7 +3948,7 @@
       "mergedAt": "2026-03-09T21:10:15Z",
       "repo": "DioxusLabs/dioxus",
       "number": 5338,
-      "stars": 39993,
+      "stars": 39994,
       "language": "Rust"
     },
     {
