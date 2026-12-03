@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 485,
+    "prsMerged": 486,
     "repos": "122+",
     "languages": 11
   },
@@ -250,7 +250,7 @@
     {
       "repo": "vorssaint/vorssaint-utils",
       "url": "https://github.com/vorssaint/vorssaint-utils",
-      "stars": "37.3k"
+      "stars": "37.4k"
     },
     {
       "repo": "adobe/react-spectrum",
@@ -278,7 +278,7 @@
     {
       "repo": "Automattic/harper",
       "url": "https://github.com/Automattic/harper",
-      "stars": "18.1k",
+      "stars": "18.2k",
       "prs": 3
     },
     {
@@ -316,6 +316,12 @@
       "prs": 4
     },
     {
+      "repo": "xonsh/xonsh",
+      "url": "https://github.com/xonsh/xonsh",
+      "stars": "9.7k",
+      "prs": 4
+    },
+    {
       "repo": "home-assistant/home-assistant.io",
       "url": "https://github.com/home-assistant/home-assistant.io",
       "stars": "10.3k",
@@ -325,12 +331,6 @@
       "repo": "coder/coder",
       "url": "https://github.com/coder/coder",
       "stars": "17.5k"
-    },
-    {
-      "repo": "xonsh/xonsh",
-      "url": "https://github.com/xonsh/xonsh",
-      "stars": "9.7k",
-      "prs": 3
     },
     {
       "repo": "cactus-compute/cactus",
@@ -566,7 +566,7 @@
     {
       "repo": "live-plugin",
       "url": "https://github.com/dkandalov/live-plugin",
-      "stars": "953"
+      "stars": "954"
     },
     {
       "repo": "meshery.io",
@@ -582,7 +582,7 @@
     {
       "repo": "cve-lite-cli",
       "url": "https://github.com/OWASP/cve-lite-cli",
-      "stars": "811"
+      "stars": "812"
     },
     {
       "repo": "dex",
