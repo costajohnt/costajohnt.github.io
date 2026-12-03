@@ -5,8 +5,8 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 486,
-    "repos": "122+",
+    "prsMerged": 487,
+    "repos": "123+",
     "languages": 11
   },
   "contributions": [
@@ -25,7 +25,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "91.9k",
+      "stars": "92k",
       "prs": 7
     },
     {
@@ -74,7 +74,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "91.9k",
+      "stars": "92k",
       "prs": 7
     },
     {
@@ -284,7 +284,7 @@
     {
       "repo": "jarrodwatts/claude-hud",
       "url": "https://github.com/jarrodwatts/claude-hud",
-      "stars": "29.3k"
+      "stars": "29.4k"
     },
     {
       "repo": "biomejs/biome",
@@ -484,6 +484,11 @@
       "repo": "nextflow",
       "url": "https://github.com/nextflow-io/nextflow",
       "stars": "3.5k"
+    },
+    {
+      "repo": "grails-core",
+      "url": "https://github.com/apache/grails-core",
+      "stars": "2.9k"
     },
     {
       "repo": "awesome-claude-code-toolkit",
