@@ -1,6 +1,15 @@
 {
   "prs": [
     {
+      "url": "https://github.com/cheaper-inference/OmniRoute/pull/20985",
+      "title": "fix(auth): let a key-group allow on a provider node's public prefix admit its node-id resolution",
+      "mergedAt": "2026-12-04T18:18:34Z",
+      "repo": "cheaper-inference/OmniRoute",
+      "number": 20985,
+      "stars": 92207,
+      "language": "TypeScript"
+    },
+    {
       "url": "https://github.com/cheaper-inference/OmniRoute/pull/20977",
       "title": "fix(catalog): apply the model exposure list to Codex native and OpenRouter live rows",
       "mergedAt": "2026-12-04T18:16:31Z",
@@ -78,7 +87,7 @@
       "mergedAt": "2026-12-02T13:14:35Z",
       "repo": "remotion-dev/remotion",
       "number": 13715,
-      "stars": 77620,
+      "stars": 77621,
       "language": "TypeScript"
     },
     {
@@ -321,7 +330,7 @@
       "mergedAt": "2026-11-23T06:37:21Z",
       "repo": "longbridge/gpui-kit",
       "number": 4074,
-      "stars": 21959,
+      "stars": 21960,
       "language": "Rust"
     },
     {
@@ -429,7 +438,7 @@
       "mergedAt": "2026-11-22T00:16:55Z",
       "repo": "longbridge/gpui-kit",
       "number": 4071,
-      "stars": 21959,
+      "stars": 21960,
       "language": "Rust"
     },
     {
@@ -762,7 +771,7 @@
       "mergedAt": "2026-11-19T15:49:54Z",
       "repo": "longbridge/gpui-kit",
       "number": 4039,
-      "stars": 21959,
+      "stars": 21960,
       "language": "Rust"
     },
     {
@@ -807,7 +816,7 @@
       "mergedAt": "2026-11-18T22:48:14Z",
       "repo": "longbridge/gpui-kit",
       "number": 4038,
-      "stars": 21959,
+      "stars": 21960,
       "language": "Rust"
     },
     {
@@ -1041,7 +1050,7 @@
       "mergedAt": "2026-11-14T02:27:32Z",
       "repo": "longbridge/gpui-kit",
       "number": 3972,
-      "stars": 21959,
+      "stars": 21960,
       "language": "Rust"
     },
     {
@@ -1959,7 +1968,7 @@
       "mergedAt": "2026-10-28T18:59:11Z",
       "repo": "codex-team/editor.js",
       "number": 2999,
-      "stars": 32013,
+      "stars": 32014,
       "language": "TypeScript"
     },
     {
@@ -2058,7 +2067,7 @@
       "mergedAt": "2026-10-28T01:50:19Z",
       "repo": "longbridge/gpui-kit",
       "number": 3699,
-      "stars": 21959,
+      "stars": 21960,
       "language": "Rust"
     },
     {
@@ -2076,7 +2085,7 @@
       "mergedAt": "2026-10-27T13:34:52Z",
       "repo": "remotion-dev/remotion",
       "number": 12607,
-      "stars": 77620,
+      "stars": 77621,
       "language": "TypeScript"
     },
     {
@@ -2166,7 +2175,7 @@
       "mergedAt": "2026-10-26T03:42:54Z",
       "repo": "longbridge/gpui-kit",
       "number": 3684,
-      "stars": 21959,
+      "stars": 21960,
       "language": "Rust"
     },
     {
@@ -2247,7 +2256,7 @@
       "mergedAt": "2026-10-19T14:37:40Z",
       "repo": "remotion-dev/remotion",
       "number": 12370,
-      "stars": 77620,
+      "stars": 77621,
       "language": "TypeScript"
     },
     {
@@ -2346,7 +2355,7 @@
       "mergedAt": "2026-10-11T04:34:40Z",
       "repo": "longbridge/gpui-kit",
       "number": 3432,
-      "stars": 21959,
+      "stars": 21960,
       "language": "Rust"
     },
     {
@@ -2355,7 +2364,7 @@
       "mergedAt": "2026-10-11T04:33:24Z",
       "repo": "longbridge/gpui-kit",
       "number": 3433,
-      "stars": 21959,
+      "stars": 21960,
       "language": "Rust"
     },
     {
@@ -2697,7 +2706,7 @@
       "mergedAt": "2026-09-22T07:34:10Z",
       "repo": "remotion-dev/remotion",
       "number": 11437,
-      "stars": 77620,
+      "stars": 77621,
       "language": "TypeScript"
     },
     {
@@ -2877,7 +2886,7 @@
       "mergedAt": "2026-09-19T07:29:15Z",
       "repo": "remotion-dev/remotion",
       "number": 11438,
-      "stars": 77620,
+      "stars": 77621,
       "language": "TypeScript"
     },
     {
@@ -3489,7 +3498,7 @@
       "mergedAt": "2026-04-15T17:06:07Z",
       "repo": "Homebrew/brew",
       "number": 22021,
-      "stars": 50514,
+      "stars": 50515,
       "language": "Ruby"
     },
     {
@@ -3570,7 +3579,7 @@
       "mergedAt": "2026-04-07T17:34:14Z",
       "repo": "codex-team/editor.js",
       "number": 2997,
-      "stars": 32013,
+      "stars": 32014,
       "language": "TypeScript"
     },
     {
@@ -3597,7 +3606,7 @@
       "mergedAt": "2026-04-02T12:00:15Z",
       "repo": "Homebrew/brew",
       "number": 21887,
-      "stars": 50514,
+      "stars": 50515,
       "language": "Ruby"
     },
     {
@@ -3669,7 +3678,7 @@
       "mergedAt": "2026-03-29T14:50:40Z",
       "repo": "Homebrew/brew",
       "number": 21854,
-      "stars": 50514,
+      "stars": 50515,
       "language": "Ruby"
     },
     {
@@ -3687,7 +3696,7 @@
       "mergedAt": "2026-03-27T08:35:43Z",
       "repo": "Homebrew/brew",
       "number": 21802,
-      "stars": 50514,
+      "stars": 50515,
       "language": "Ruby"
     },
     {
@@ -3822,7 +3831,7 @@
       "mergedAt": "2026-03-22T14:14:11Z",
       "repo": "Homebrew/brew",
       "number": 21796,
-      "stars": 50514,
+      "stars": 50515,
       "language": "Ruby"
     },
     {
@@ -3858,7 +3867,7 @@
       "mergedAt": "2026-03-19T17:11:54Z",
       "repo": "Homebrew/brew",
       "number": 21762,
-      "stars": 50514,
+      "stars": 50515,
       "language": "Ruby"
     },
     {
@@ -3876,7 +3885,7 @@
       "mergedAt": "2026-03-16T17:11:16Z",
       "repo": "Homebrew/brew",
       "number": 21725,
-      "stars": 50514,
+      "stars": 50515,
       "language": "Ruby"
     },
     {
@@ -4128,7 +4137,7 @@
       "mergedAt": "2026-02-28T08:48:33Z",
       "repo": "Homebrew/brew",
       "number": 21624,
-      "stars": 50514,
+      "stars": 50515,
       "language": "Ruby"
     },
     {
@@ -4137,7 +4146,7 @@
       "mergedAt": "2026-02-24T19:18:07Z",
       "repo": "Homebrew/brew",
       "number": 21594,
-      "stars": 50514,
+      "stars": 50515,
       "language": "Ruby"
     },
     {
