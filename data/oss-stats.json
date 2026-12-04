@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 489,
+    "prsMerged": 490,
     "repos": "123+",
     "languages": 11
   },
@@ -31,7 +31,7 @@
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "121.7k",
+      "stars": "121.8k",
       "prs": 3
     },
     {
@@ -80,7 +80,7 @@
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "121.7k",
+      "stars": "121.8k",
       "prs": 3
     },
     {
@@ -121,7 +121,7 @@
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars": "60.5k",
+      "stars": "60.6k",
       "prs": 3
     },
     {
@@ -133,7 +133,7 @@
       "repo": "uutils/coreutils",
       "url": "https://github.com/uutils/coreutils",
       "stars": "24.5k",
-      "prs": 12
+      "prs": 13
     },
     {
       "repo": "shareAI-lab/learn-claude-code",
@@ -284,7 +284,7 @@
     {
       "repo": "jarrodwatts/claude-hud",
       "url": "https://github.com/jarrodwatts/claude-hud",
-      "stars": "29.4k"
+      "stars": "29.3k"
     },
     {
       "repo": "biomejs/biome",
