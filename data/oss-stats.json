@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 488,
+    "prsMerged": 489,
     "repos": "123+",
     "languages": 11
   },
@@ -20,7 +20,7 @@
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
       "stars": "92.2k",
-      "prs": 8
+      "prs": 9
     },
     {
       "repo": "home-assistant/core",
@@ -69,7 +69,7 @@
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
       "stars": "92.2k",
-      "prs": 8
+      "prs": 9
     },
     {
       "repo": "home-assistant/core",
