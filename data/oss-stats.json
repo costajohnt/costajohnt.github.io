@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 496,
+    "prsMerged": 497,
     "repos": "125+",
     "languages": 11
   },
@@ -19,7 +19,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "92.5k",
+      "stars": "92.6k",
       "prs": 9
     },
     {
@@ -68,7 +68,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "92.5k",
+      "stars": "92.6k",
       "prs": 9
     },
     {
@@ -115,7 +115,7 @@
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars": "61.2k",
+      "stars": "61.3k",
       "prs": 3
     },
     {
@@ -190,7 +190,7 @@
     {
       "repo": "EveryInc/compound-engineering-plugin",
       "url": "https://github.com/EveryInc/compound-engineering-plugin",
-      "stars": "26.3k",
+      "stars": "26.4k",
       "prs": 4
     },
     {
@@ -250,7 +250,7 @@
     {
       "repo": "vorssaint/vorssaint-utils",
       "url": "https://github.com/vorssaint/vorssaint-utils",
-      "stars": "37.7k"
+      "stars": "37.8k"
     },
     {
       "repo": "adobe/react-spectrum",
@@ -284,7 +284,7 @@
     {
       "repo": "jarrodwatts/claude-hud",
       "url": "https://github.com/jarrodwatts/claude-hud",
-      "stars": "29.3k"
+      "stars": "29.4k"
     },
     {
       "repo": "biomejs/biome",
@@ -563,6 +563,12 @@
       "prs": 6
     },
     {
+      "repo": "hostedgpt",
+      "url": "https://github.com/AllYourBot/hostedgpt",
+      "stars": "514",
+      "prs": 4
+    },
+    {
       "repo": "crossfyre-toolchain",
       "url": "https://github.com/clickswave/crossfyre-toolchain",
       "stars": "264",
@@ -577,12 +583,6 @@
       "repo": "meshery.io",
       "url": "https://github.com/meshery/meshery.io",
       "stars": "927"
-    },
-    {
-      "repo": "hostedgpt",
-      "url": "https://github.com/AllYourBot/hostedgpt",
-      "stars": "514",
-      "prs": 3
     },
     {
       "repo": "cve-lite-cli",
@@ -614,7 +614,7 @@
     {
       "repo": "default",
       "url": "https://github.com/hacs/default",
-      "stars": "672"
+      "stars": "673"
     },
     {
       "repo": "agent-threat-rules",
