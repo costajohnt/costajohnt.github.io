@@ -5,8 +5,16 @@
     <link>https://jcosta.tech</link>
     <description>Writing on AI-augmented engineering, open source, and building in public.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 20 Nov 2026 16:10:54 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 20:12:54 GMT</lastBuildDate>
     <atom:link href="https://jcosta.tech/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>500 Merged PRs Without Opening an IDE</title>
+      <link>https://jcosta.tech/writing/500-merged-prs-no-ide/</link>
+      <guid isPermaLink="true">https://jcosta.tech/writing/500-merged-prs-no-ide/</guid>
+      <description>My job moved a level above the code, into the factory that writes it</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://jcosta.tech/assets/covers/og/500-merged-prs-no-ide.jpg" type="image/jpeg" length="25659" />
+    </item>
     <item>
       <title>groovyfmt: A Fast, Safe Formatter for Groovy, Gradle and Jenkinsfiles</title>
       <link>https://jcosta.tech/writing/groovyfmt-groovy-formatter/</link>
@@ -141,7 +149,7 @@
       <guid isPermaLink="true">https://jcosta.tech/writing/you-were-never-typing-code/</guid>
       <description>The job was never typing. It was choosing the right pattern and reviewing what ships.</description>
       <pubDate>Sun, 12 Apr 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://jcosta.tech/assets/covers/og/you-were-never-typing-code.jpg" type="image/jpeg" length="104339" />
+      <enclosure url="https://jcosta.tech/assets/covers/og/you-were-never-typing-code.jpg" type="image/jpeg" length="104330" />
     </item>
     <item>
       <title>AI Is Bringing Developers Back to the Terminal. Ink Is Making It Beautiful.</title>

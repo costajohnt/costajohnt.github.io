@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-T38Z7YLEET"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-T38Z7YLEET');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>500 Merged Open Source PRs in 2026 Without Opening an IDE</title>
+
+  <meta name="description" content="500 merged PRs into 124 open source projects this year, without an IDE. Agents write, review, and test the code, and my work is the factory that runs them.">
+  <link rel="canonical" href="https://jcosta.tech/writing/500-merged-prs-no-ide/">
+  <meta property="og:title" content="500 Merged Open Source PRs in 2026 Without Opening an IDE">
+  <meta property="og:description" content="500 merged PRs into 124 open source projects this year, without an IDE. Agents write, review, and test the code, and my work is the factory that runs them.">
+  <meta property="og:image" content="https://jcosta.tech/assets/covers/og/500-merged-prs-no-ide.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="500 Merged PRs Without Opening an IDE">
+  <meta property="og:url" content="https://jcosta.tech/writing/500-merged-prs-no-ide/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="John Costa">
+  <meta property="article:published_time" content="2026-12-06">
+  <meta property="article:modified_time" content="2026-12-06">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="500 Merged Open Source PRs in 2026 Without Opening an IDE">
+  <meta name="twitter:description" content="500 merged PRs into 124 open source projects this year, without an IDE. Agents write, review, and test the code, and my work is the factory that runs them.">
+  <meta name="twitter:image" content="https://jcosta.tech/assets/covers/og/500-merged-prs-no-ide.jpg">
+
+  <script type="application/ld+json">
+  [
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "500 Merged PRs Without Opening an IDE",
+    "description": "500 merged PRs into 124 open source projects this year, without an IDE. Agents write, review, and test the code, and my work is the factory that runs them.",
+    "image": "https://jcosta.tech/assets/covers/og/500-merged-prs-no-ide.jpg",
+    "datePublished": "2026-12-06",
+    "dateModified": "2026-12-06",
+    "author": {
+      "@type": "Person",
+      "@id": "https://jcosta.tech/#person",
+      "name": "John Costa",
+      "url": "https://jcosta.tech"
+    },
+    "publisher": {
+      "@type": "Person",
+      "@id": "https://jcosta.tech/#person",
+      "name": "John Costa",
+      "url": "https://jcosta.tech"
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://jcosta.tech/writing/500-merged-prs-no-ide/"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://jcosta.tech/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Writing",
+        "item": "https://jcosta.tech/writing.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "500 Merged PRs Without Opening an IDE",
+        "item": "https://jcosta.tech/writing/500-merged-prs-no-ide/"
+      }
+    ]
+  }
+]
+  </script>
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="John Costa" href="/feed.xml">
+  <link rel="alternate" type="text/markdown" href="index.md">
+  <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/styles/post.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <nav>
+    <a href="/" class="nav-name">John Costa</a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="/writing.html"><svg class="nav-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.376 3.622a1 1 0 0 1 3.002 3.002L7.368 18.635a2 2 0 0 1-.855.506l-2.872.838a.5.5 0 0 1-.62-.62l.838-2.872a2 2 0 0 1 .506-.854z"/></svg>Writing</a></li>
+      <li><a href="/contributions.html"><svg class="nav-icon" aria-hidden="true" focusable="false" viewBox="-13.28 -21.779 32 32" fill="currentColor"><path d="M2.72-20.806c-8.572 0-15.52 6.95-15.52 15.52 0 6.653 4.188 12.327 10.07 14.534L.845-.29c-2.022-.76-3.462-2.71-3.462-4.996 0-2.946 2.39-5.335 5.335-5.335s5.335 2.39 5.335 5.335c0 2.287-1.44 4.237-3.462 4.996L8.17 9.25c5.883-2.207 10.07-7.88 10.07-14.534 0-8.57-6.95-15.52-15.52-15.52z"/></svg>Open Source</a></li>
+      <li><a href="https://github.com/costajohnt"><svg class="nav-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>GitHub</a></li>
+      <li><a href="/testimonials.html"><svg class="nav-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Testimonials</a></li>
+      <li><a href="/about.html"><svg class="nav-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>About</a></li>
+      <li><a href="/contact.html" class="nav-cta"><svg class="nav-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>Get in touch</a></li>
+    </ul>
+    <button class="hamburger" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+    </button>
+  </nav>
+  <script>
+    (function () {
+      var hamburger = document.querySelector('.hamburger');
+      var navLinks = document.querySelector('.nav-links');
+      if (!hamburger || !navLinks) return;
+
+      function open() {
+        hamburger.classList.add('active');
+        hamburger.setAttribute('aria-expanded', 'true');
+        hamburger.setAttribute('aria-label', 'Close menu');
+        navLinks.classList.add('open');
+        document.body.style.overflow = 'hidden';
+        if (window.lenis) window.lenis.stop();
+      }
+
+      function close() {
+        hamburger.classList.remove('active');
+        hamburger.setAttribute('aria-expanded', 'false');
+        hamburger.setAttribute('aria-label', 'Open menu');
+        navLinks.classList.remove('open');
+        document.body.style.overflow = '';
+        if (window.lenis) window.lenis.start();
+      }
+
+      hamburger.addEventListener('click', function () {
+        document.body.classList.add('menu-ready');
+        var isOpen = hamburger.classList.contains('active');
+        isOpen ? close() : open();
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && hamburger.classList.contains('active')) {
+          close();
+          hamburger.focus();
+        }
+      });
+
+      navLinks.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', close);
+      });
+    })();
+  </script>
+
+  <main id="main-content" class="container">
+    <article>
+      <header class="post-hero">
+        <img class="post-cover" src="/assets/covers/webp/500-merged-prs-no-ide.webp" alt="500 Merged PRs Without Opening an IDE" width="720" height="378" fetchpriority="high">
+        <div class="post-meta">
+          <a class="post-author" href="/about.html" rel="author">John Costa</a>
+          <span class="post-meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-12-06">Dec 6, 2026</time>
+          <span class="post-meta-sep">&middot;</span>
+          <span class="post-read-time">4 min read</span>
+        </div>
+        <h1 class="post-title">500 Merged PRs Without Opening an IDE</h1>
+        <p class="post-subtitle">My job moved a level above the code, into the factory that writes it</p>
+        <div class="post-tags"><a class="post-tag" href="/writing/tags/open-source/">open-source</a>
+          <a class="post-tag" href="/writing/tags/ai/">ai</a>
+          <a class="post-tag" href="/writing/tags/claude-code/">claude-code</a>
+          <a class="post-tag" href="/writing/tags/coding-agents/">coding-agents</a></div>
+      </header>
+
+      <div class="post-body">
+        <p class="post-lede">500 merged PRs into 124 open source projects this year, without an IDE. Agents write, review, and test the code, and my work is the factory that runs them.</p>
+        <p>In November I was on paternity leave, holding a sleeping baby for hours at a time with one hand free. That hand ran my open source work from my phone. Most of it was watching agents work, reading their reports, and asking them to improve <a href="https://github.com/costajohnt/oss-autopilot">OSS Autopilot</a>, the Claude Code plugin I built to run my contributions. 183 of my pull requests merged that month.</p>
+<p>In April I wrote about <a href="/writing/100-merged-prs-what-i-learned-contributing-to-open-source-with-ai/">my first 100 merged PRs</a>. On December 6 the count for the year reached 500, all merged into other people&#39;s projects with at least 100 stars. They span 124 projects in 11 languages. 93 are in Ink, React for the terminal, where I&#39;m now the <a href="/writing/top-oss-contributor/">second-largest contributor</a>. My GitHub contribution graph shows 26,245 contributions this year, up from 551 in 2025.</p>
+<p>I didn&#39;t open an IDE once this year.</p>
+<h2>What I do</h2>
+<p><strong>Agents handle the code.</strong> They write it, review it, write the tests, and run the suites. I don&#39;t read the code; I read their reports.</p>
+<p><strong>I read the maintainers.</strong> Their replies show whether a PR is going well, so I read them often.</p>
+<p><strong>The PRs mostly pick themselves.</strong> An issue qualifies when the repo has at least 100 stars, the maintainer is active, and the change is likely to merge. OSS Autopilot finds and vets those, and my attention goes to whether the criteria hold.</p>
+<p><strong>My job is the factory.</strong> The factory is OSS Autopilot plus the agents, review loops, and checks around it. I work a level above the contributions, watching how the factory performs and improving it.</p>
+<p><strong>The output held up.</strong> Of the PRs to those projects that were merged or closed this year, 87% merged. In November, the month I worked one-handed, 94% did.</p>
+<p><strong>Merged is a lower bar than correct.</strong> One of my merged Ink PRs leaked four file descriptors on every render. My own audit of the repo found it later.</p>
+<h2>How the factory gets better</h2>
+<p><strong>Dogfood OSS Autopilot every day.</strong> Real contributions are the test suite for the tool itself. Every PR is a run, and every run produces results.</p>
+<p><strong>Have the agent read the results.</strong> It looks at what merged, what closed, and what maintainers said, then proposes changes to OSS Autopilot.</p>
+<p><strong>Watch the runs.</strong> Some problems only show up live, like a step that stalls, a wrong turn, or a reply that reads off. The agent turns those into proposed fixes too.</p>
+<p><strong>Turn every intervention into an automation.</strong> When I step in by hand, the factory is missing a step. Adding that step is the next piece of work.</p>
+<h2>The curve bent in September</h2>
+<p>The first eight months produced 154 merged PRs. September through early December produced 346. Three things drove the change. The factory kept improving, the models running it got better, and the time I could give it changed.</p>
+<p>Merges dropped in May while I was interviewing. They stayed low through the summer after I started a new job in June. Paternity leave after our baby arrived in October gave me more time than any other stretch of the year.</p>
+<h2>One session for every tool</h2>
+<p>The agent session replaced my IDE first. Now it&#39;s also how I reach Jira, Confluence, and GitHub, so I rarely open their web apps. One session keeps the context while the agents move between tools.</p>
+<p>Configuration works the same way. Every app has its own menus, filters, and settings pages, and learning them stopped being part of the job. When something needs setting up, the agent works out what has to happen and then finds a way to do it itself. It uses an API when one exists and finds another route when one doesn&#39;t. The task ends with the setting changed.</p>
+<h2>The factory is the job</h2>
+<p>Every model upgrade runs through the factory. When the models improved this fall, the same factory turned out more work that merged. A better model inside a factory you trust means more work you can ship. Inside a weak one, it means more to clean up.</p>
+<p>That makes the factory the part worth building, and it matters more with every model release. In 2027 I want its output trustworthy without me watching, fewer loops that need me, more work running in parallel, and bigger projects handed to it.</p>
+<p>Getting to 100 took four months. Getting to 500 took a factory.</p>
+<p><a href="https://github.com/costajohnt/oss-autopilot">OSS Autopilot</a> is open source.</p>
+
+      </div>
+    </article>
+
+    <div class="post-endmatter">
+      <div class="post-share">
+        <button type="button" class="copy-link-btn" id="copy-link-btn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+          <span>Copy link</span>
+        </button>
+      </div>
+
+      <div class="subscribe-embed">
+        <p class="subscribe-desc">Enjoyed this? Get new posts by email:</p>
+        <form class="subscribe-form" action="https://johncosta514750.substack.com/subscribe" method="get" target="_blank" rel="noopener">
+          <input type="email" name="email" required placeholder="you@example.com" autocomplete="email" aria-label="Email address">
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+        <p class="subscribe-note">Delivered via Substack. Unsubscribe anytime.</p>
+      </div>
+
+      <div class="related-posts">
+        <h2 class="related-posts-heading">Keep reading</h2>
+        <div class="related-posts-list">
+          <a href="/writing/top-oss-contributor/" class="related-post-item">
+            <img src="/assets/covers/webp/top-oss-contributor-thumb.webp" alt="" class="related-post-thumb" loading="lazy" width="112" height="59">
+            <div>
+              <h3>How to Become a Top Contributor to an Open Source Project</h3>
+              <span class="related-post-time">4 min</span>
+            </div>
+          </a>
+          <a href="/writing/100-merged-prs-what-i-learned-contributing-to-open-source-with-ai/" class="related-post-item">
+            <img src="/assets/covers/webp/100-merged-prs-what-i-learned-contributing-to-open-source-with-ai-thumb.webp" alt="" class="related-post-thumb" loading="lazy" width="112" height="54">
+            <div>
+              <h3>100 Merged PRs: What I Learned Contributing to Open Source with AI</h3>
+              <span class="related-post-time">5 min</span>
+            </div>
+          </a>
+          <a href="/writing/ai-drives-you-direct/" class="related-post-item">
+            <img src="/assets/covers/webp/ai-drives-you-direct-thumb.webp" alt="" class="related-post-thumb" loading="lazy" width="112" height="33">
+            <div>
+              <h3>AI Drives, You Direct</h3>
+              <span class="related-post-time">2 min</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="post-footer">
+      <a href="/writing.html" class="post-back-link">&larr; All writing</a>
+    </div>
+    <footer>
+      <p class="footer-copy"><a href="/">Home</a> &middot; <a href="/writing.html">Writing</a> &middot; <a href="/about.html">About</a> &middot; <a href="/now.html">Now</a> &middot; <a href="/contributions.html">Open Source</a> &middot; <a href="/testimonials.html">Testimonials</a> &middot; <a href="/contact.html">Contact</a></p>
+      <p class="footer-copy">&copy; 2026 John Costa</p>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('copy-link-btn');
+      if (!btn) return;
+      var label = btn.querySelector('span');
+      btn.addEventListener('click', function () {
+        if (!navigator.clipboard || !navigator.clipboard.writeText) {
+          label.textContent = 'Copy failed';
+          setTimeout(function () { label.textContent = 'Copy link'; }, 2000);
+          return;
+        }
+        navigator.clipboard.writeText(window.location.href).then(function () {
+          label.textContent = 'Copied!';
+          setTimeout(function () { label.textContent = 'Copy link'; }, 2000);
+        }).catch(function () {
+          label.textContent = 'Copy failed';
+          setTimeout(function () { label.textContent = 'Copy link'; }, 2000);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

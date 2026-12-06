@@ -1,6 +1,14 @@
 {
   "posts": [
     {
+      "title": "500 Merged PRs Without Opening an IDE",
+      "subtitle": "My job moved a level above the code, into the factory that writes it",
+      "date": "2026-12-06",
+      "readTime": "4 min",
+      "url": "/writing/500-merged-prs-no-ide/",
+      "coverImage": "/assets/covers/500-merged-prs-no-ide.png"
+    },
+    {
       "title": "groovyfmt: A Fast, Safe Formatter for Groovy, Gradle and Jenkinsfiles",
       "subtitle": "Tested on more than 6,000 open source repositories, with real bugs found and fixes merged upstream",
       "date": "2026-11-17",
