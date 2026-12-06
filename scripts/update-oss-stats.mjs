@@ -2,7 +2,7 @@ import { readFileSync, writeFileSync, existsSync, renameSync, rmSync } from 'fs'
 import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import { PROJECT_REPOS } from './lib/projects.mjs';
-import { deriveOssStats, qualifyingPRs, MIN_STARS } from './lib/oss-stats.mjs';
+import { deriveOssStats, qualifyingPRs, uniqueByUrl, MIN_STARS } from './lib/oss-stats.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
@@ -92,8 +92,9 @@ const SEARCH_QUERY = `query($q: String!, $after: String) {
   }
 }`;
 
-async function fetchAllMergedPRs() {
-  const q = `is:pr is:merged author:${USERNAME} -user:${USERNAME}`;
+async function searchMergedPRs() {
+  // sort: a fixed order keeps page boundaries stable; best-match reshuffles.
+  const q = `is:pr is:merged author:${USERNAME} -user:${USERNAME} sort:created-asc`;
   const nodes = [];
   let after = null;
   let issueCount = 0;
@@ -111,12 +112,21 @@ async function fetchAllMergedPRs() {
     after = search.pageInfo.hasNextPage ? search.pageInfo.endCursor : null;
     if (after) await delay(500);
   } while (after);
+  return { nodes: uniqueByUrl(nodes), issueCount };
+}
 
-  // A short read would publish a lower count; fail and keep yesterday's data.
-  if (nodes.length < issueCount) {
-    throw new Error(`Search returned ${nodes.length} of ${issueCount} PRs; refusing to publish a partial count.`);
+async function fetchAllMergedPRs() {
+  // A short read would publish a wrong count; retry once, then fail and keep
+  // yesterday's data. Counting unique URLs catches a duplicated row too.
+  for (let attempt = 1; ; attempt++) {
+    const { nodes, issueCount } = await searchMergedPRs();
+    if (nodes.length >= issueCount) return nodes;
+    if (attempt === 2) {
+      throw new Error(`Search returned ${nodes.length} unique of ${issueCount} PRs; refusing to publish a partial count.`);
+    }
+    console.warn(`Search returned ${nodes.length} unique of ${issueCount} PRs; retrying once.`);
+    await delay(2000);
   }
-  return nodes;
 }
 
 async function main() {

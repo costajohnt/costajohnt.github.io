@@ -23,7 +23,7 @@ import { fileURLToPath } from 'url';
 import { homedir } from 'os';
 import { parseFrontmatter, flagIsTrue } from './lib/frontmatter.mjs';
 import { parsePins, pinMismatches, PY_INSTALLED_VERSIONS } from './lib/pins.mjs';
-import { commitsAhead, unpushedReason } from './lib/push-state.mjs';
+import { commitsAhead, unpushedReason, strayPostFiles } from './lib/push-state.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
@@ -86,6 +86,14 @@ function main() {
   if (flagIsTrue(parseFrontmatter(readFileSync(postPath, 'utf8')).meta.draft)) {
     console.error(`Post "${slug}" is marked draft: true in its frontmatter.`);
     console.error(`Remove the draft line from posts/${slug}.md, then re-run.`);
+    process.exit(1);
+  }
+
+  const stray = strayPostFiles(git(['status', '--porcelain', '--untracked-files=all', '--', 'posts']), slug);
+  if (stray.length) {
+    console.error('Other post files have uncommitted changes; publishing would build and ship them:');
+    for (const file of stray) console.error(`  ${file}`);
+    console.error('Commit, stash, or move them out of posts/, then re-run.');
     process.exit(1);
   }
 
@@ -207,7 +215,7 @@ function main() {
       `assets/covers/webp/${slug}-thumb.webp`,
       `assets/covers/og/${slug}.jpg`,
     ].filter((f) => existsSync(join(ROOT, f))) : [];
-    if (!run('git', ['add', 'posts/', 'writing/', 'data/', 'feed.xml', 'llms.txt', 'index.html', 'writing.html', 'sitemap.xml', 'contributions.html', 'about.html', 'now.html', 'contact.html', 'testimonials.html', '404.html', ...coverFiles], 'Staging files')) {
+    if (!run('git', ['add', `posts/${slug}.md`, 'writing/', 'data/', 'feed.xml', 'llms.txt', 'index.html', 'writing.html', 'sitemap.xml', 'contributions.html', 'about.html', 'now.html', 'contact.html', 'testimonials.html', '404.html', ...coverFiles], 'Staging files')) {
       console.error('  Staging failed. Aborting before commit.');
       process.exit(1);
     }

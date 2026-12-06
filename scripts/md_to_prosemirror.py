@@ -257,6 +257,9 @@ def _parse_inline(children, strip_bold=False):
             continue
         if tok.type == "link_open":
             href = tok.attrGet("href") or ""
+            # Site-relative links are dead in Substack's copy and email.
+            if href.startswith("/"):
+                href = f"https://jcosta.tech{href}"
             mark_stack.append({"type": "link", "attrs": {"href": href}})
             continue
 

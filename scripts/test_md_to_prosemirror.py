@@ -48,6 +48,11 @@ class TestMarkdownToProsemirror(unittest.TestCase):
             ],
         }])
 
+    def test_site_relative_link_becomes_absolute(self):
+        nodes = convert("See [the post](/writing/x/) and [docs](https://example.com/a).")
+        hrefs = [m["attrs"]["href"] for n in nodes[0]["content"] for m in n.get("marks", [])]
+        self.assertEqual(hrefs, ["https://jcosta.tech/writing/x/", "https://example.com/a"])
+
     def test_sole_image_is_top_level(self):
         nodes = convert("![alt text](/img/cover.png)")
         self.assertEqual(nodes, [{
