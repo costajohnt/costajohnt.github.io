@@ -113,7 +113,8 @@ async function postToDevto(slug, { publish, dryRun }) {
     }
   }
   const attribution = `*Originally published at [jcosta.tech](${canonicalUrl})*\n\n---\n\n`;
-  const bodyMarkdown = attribution + content;
+  // Site-relative links and images are dead off jcosta.tech.
+  const bodyMarkdown = attribution + content.replace(/\]\(\//g, `](${SITE_URL}/`);
 
   const tags = formatDevtoTags(meta.tags);
   const mainImage = meta.cover ? `${SITE_URL}${meta.cover}` : undefined;

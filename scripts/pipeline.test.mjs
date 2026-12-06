@@ -7,10 +7,10 @@ import { fileURLToPath } from 'url';
 import { marked } from 'marked';
 import { createRenderer, computeRelatedPosts, shouldPruneDir } from './lib/posts.mjs';
 import { escapeXml, toRfc822 } from './lib/xml.mjs';
-import { deriveOssStats, qualifyingPRs, MIN_STARS } from './lib/oss-stats.mjs';
+import { deriveOssStats, qualifyingPRs, uniqueByUrl, MIN_STARS } from './lib/oss-stats.mjs';
 import { renderWritingListHTML } from './lib/post-list.mjs';
 import { parsePins, pinMismatches } from './lib/pins.mjs';
-import { commitsAhead, unpushedReason } from './lib/push-state.mjs';
+import { commitsAhead, unpushedReason, strayPostFiles } from './lib/push-state.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
@@ -196,6 +196,24 @@ test('keeps merged PRs to repos at or above MIN_STARS, newest first, flattened',
   ]);
   assert.deepEqual(rows.map(r => r.url), ['c', 'a']);
   assert.deepEqual(rows[0], { url: 'c', title: 't', mergedAt: '2026-03-01T00:00:00Z', repo: 'o/r', number: 1, stars: 5000, language: '' });
+});
+
+test('uniqueByUrl drops a row the search returned twice, keeping first-seen order', () => {
+  // ab54141 shipped 500 rows with only 499 unique URLs; the count check must see 499.
+  const rows = uniqueByUrl([{ url: 'a', n: 1 }, { url: 'b' }, { url: 'a', n: 2 }, { url: 'c' }]);
+  assert.deepEqual(rows.map((r) => r.url), ['a', 'b', 'c']);
+  assert.equal(rows.length < 4, true);
+});
+
+test('strayPostFiles flags every changed post except the one being published', () => {
+  const porcelain = [
+    ' M posts/this-post.md',
+    '?? posts/next-draft.md',
+    ' D posts/old.md',
+    'R  posts/a.md -> posts/b.md',
+  ].join('\n') + '\n';
+  assert.deepEqual(strayPostFiles(porcelain, 'this-post'), ['posts/next-draft.md', 'posts/old.md', 'posts/b.md']);
+  assert.deepEqual(strayPostFiles('?? posts/this-post.md\n', 'this-post'), []);
 });
 
 console.log('\nrenderWritingListHTML');
