@@ -25,6 +25,12 @@ export function qualifyingPRs(nodes) {
     .sort((a, b) => new Date(b.mergedAt) - new Date(a.mergedAt));
 }
 
+// Paging a search whose results shift (a PR merged mid-fetch) can return one
+// PR twice and skip another while the row count still matches issueCount.
+export function uniqueByUrl(nodes) {
+  return [...new Map(nodes.map((n) => [n.url, n])).values()];
+}
+
 export function deriveOssStats(prs) {
   // Group by repo
   const repoMap = new Map();
