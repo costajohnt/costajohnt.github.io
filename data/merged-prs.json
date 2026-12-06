@@ -1,6 +1,24 @@
 {
   "prs": [
     {
+      "url": "https://github.com/exmergo/dex/pull/1697",
+      "title": "fix(maintain): diagnose reads the build status behind a skipped test",
+      "mergedAt": "2026-12-06T18:02:54Z",
+      "repo": "exmergo/dex",
+      "number": 1697,
+      "stars": 164,
+      "language": "Python"
+    },
+    {
+      "url": "https://github.com/exmergo/dex/pull/1693",
+      "title": "fix(maintain): name the AUTO_SUSPEND remedy when an incidents read is over the ceiling on Snowflake (#1672)",
+      "mergedAt": "2026-12-06T18:02:15Z",
+      "repo": "exmergo/dex",
+      "number": 1693,
+      "stars": 164,
+      "language": "Python"
+    },
+    {
       "url": "https://github.com/exmergo/dex/pull/1692",
       "title": "fix(transform): name the path mistake when an edit path is not relative to the dbt project (#1668)",
       "mergedAt": "2026-12-06T18:01:38Z",
@@ -141,7 +159,7 @@
       "mergedAt": "2026-12-02T13:14:35Z",
       "repo": "remotion-dev/remotion",
       "number": 13715,
-      "stars": 77992,
+      "stars": 77994,
       "language": "TypeScript"
     },
     {
@@ -1738,15 +1756,6 @@
       "language": "JavaScript"
     },
     {
-      "url": "https://github.com/antropos17/Aegis/pull/1231",
-      "title": "feat(a11y): announce filtered Local security results and page changes",
-      "mergedAt": "2026-11-02T20:13:14Z",
-      "repo": "antropos17/Aegis",
-      "number": 1231,
-      "stars": 162,
-      "language": "JavaScript"
-    },
-    {
       "url": "https://github.com/EveryInc/compound-engineering-plugin/pull/1966",
       "title": "refactor(ce-doc-review): load round-2+ synthesis rules only on later rounds",
       "mergedAt": "2026-11-02T19:00:27Z",
@@ -2184,7 +2193,7 @@
       "mergedAt": "2026-10-27T13:34:52Z",
       "repo": "remotion-dev/remotion",
       "number": 12607,
-      "stars": 77992,
+      "stars": 77994,
       "language": "TypeScript"
     },
     {
@@ -2355,7 +2364,7 @@
       "mergedAt": "2026-10-19T14:37:40Z",
       "repo": "remotion-dev/remotion",
       "number": 12370,
-      "stars": 77992,
+      "stars": 77994,
       "language": "TypeScript"
     },
     {
@@ -2400,7 +2409,7 @@
       "mergedAt": "2026-10-16T07:09:22Z",
       "repo": "THU-MAIC/OpenMAIC",
       "number": 1874,
-      "stars": 45870,
+      "stars": 45871,
       "language": "TypeScript"
     },
     {
@@ -2409,7 +2418,7 @@
       "mergedAt": "2026-10-14T05:46:21Z",
       "repo": "cactus-compute/cactus",
       "number": 175,
-      "stars": 15087,
+      "stars": 15088,
       "language": "Python"
     },
     {
@@ -2805,7 +2814,7 @@
       "mergedAt": "2026-09-22T07:34:10Z",
       "repo": "remotion-dev/remotion",
       "number": 11437,
-      "stars": 77992,
+      "stars": 77994,
       "language": "TypeScript"
     },
     {
@@ -2985,7 +2994,7 @@
       "mergedAt": "2026-09-19T07:29:15Z",
       "repo": "remotion-dev/remotion",
       "number": 11438,
-      "stars": 77992,
+      "stars": 77994,
       "language": "TypeScript"
     },
     {
@@ -3318,7 +3327,7 @@
       "mergedAt": "2026-06-26T17:04:31Z",
       "repo": "apple/container",
       "number": 1804,
-      "stars": 52242,
+      "stars": 52243,
       "language": "Swift"
     },
     {
