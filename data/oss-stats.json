@@ -5,8 +5,8 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 490,
-    "repos": "123+",
+    "prsMerged": 494,
+    "repos": "124+",
     "languages": 11
   },
   "contributions": [
@@ -19,31 +19,31 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "92.3k",
+      "stars": "92.5k",
       "prs": 9
     },
     {
       "repo": "home-assistant/core",
       "url": "https://github.com/home-assistant/core",
-      "stars": "92.7k",
+      "stars": "92.8k",
       "prs": 7
     },
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "121.8k",
+      "stars": "121.9k",
       "prs": 3
     },
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "77.7k",
+      "stars": "77.9k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "153.8k"
+      "stars": "154k"
     },
     {
       "repo": "Homebrew/brew",
@@ -68,31 +68,31 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "92.3k",
+      "stars": "92.5k",
       "prs": 9
     },
     {
       "repo": "home-assistant/core",
       "url": "https://github.com/home-assistant/core",
-      "stars": "92.7k",
+      "stars": "92.8k",
       "prs": 7
     },
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "121.8k",
+      "stars": "121.9k",
       "prs": 3
     },
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "77.7k",
+      "stars": "77.9k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "153.8k"
+      "stars": "154k"
     },
     {
       "repo": "Homebrew/brew",
@@ -109,7 +109,7 @@
     {
       "repo": "directus/directus",
       "url": "https://github.com/directus/directus",
-      "stars": "38.8k",
+      "stars": "38.9k",
       "prs": 8
     },
     {
@@ -121,13 +121,13 @@
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars": "60.7k",
+      "stars": "61.1k",
       "prs": 3
     },
     {
       "repo": "punkpeye/awesome-mcp-servers",
       "url": "https://github.com/punkpeye/awesome-mcp-servers",
-      "stars": "98.8k"
+      "stars": "98.9k"
     },
     {
       "repo": "uutils/coreutils",
@@ -154,7 +154,7 @@
     {
       "repo": "rapid7/metasploit-framework",
       "url": "https://github.com/rapid7/metasploit-framework",
-      "stars": "39.7k",
+      "stars": "39.8k",
       "prs": 3
     },
     {
@@ -250,7 +250,7 @@
     {
       "repo": "vorssaint/vorssaint-utils",
       "url": "https://github.com/vorssaint/vorssaint-utils",
-      "stars": "37.5k"
+      "stars": "37.6k"
     },
     {
       "repo": "adobe/react-spectrum",
@@ -289,7 +289,7 @@
     {
       "repo": "biomejs/biome",
       "url": "https://github.com/biomejs/biome",
-      "stars": "26.3k"
+      "stars": "26.4k"
     },
     {
       "repo": "semantica-agi/semantica",
@@ -356,7 +356,7 @@
     {
       "repo": "sysadminsmedia/homebox",
       "url": "https://github.com/sysadminsmedia/homebox",
-      "stars": "8k",
+      "stars": "8.1k",
       "prs": 3
     },
     {
@@ -530,7 +530,7 @@
     {
       "repo": "activist",
       "url": "https://github.com/activist-org/activist",
-      "stars": "779",
+      "stars": "780",
       "prs": 4
     },
     {
@@ -559,7 +559,7 @@
     {
       "repo": "human-essentials",
       "url": "https://github.com/rubyforgood/human-essentials",
-      "stars": "602",
+      "stars": "603",
       "prs": 4
     },
     {
@@ -571,7 +571,7 @@
     {
       "repo": "live-plugin",
       "url": "https://github.com/dkandalov/live-plugin",
-      "stars": "954"
+      "stars": "953"
     },
     {
       "repo": "meshery.io",
@@ -587,12 +587,12 @@
     {
       "repo": "cve-lite-cli",
       "url": "https://github.com/OWASP/cve-lite-cli",
-      "stars": "813"
+      "stars": "815"
     },
     {
       "repo": "dex",
       "url": "https://github.com/exmergo/dex",
-      "stars": "161",
+      "stars": "164",
       "prs": 23
     },
     {
@@ -631,7 +631,7 @@
     {
       "repo": "8thwall",
       "url": "https://github.com/8thwall/8thwall",
-      "stars": "529"
+      "stars": "530"
     },
     {
       "repo": "developers.home-assistant",
@@ -650,15 +650,15 @@
       "stars": "512"
     },
     {
+      "repo": "zanadir",
+      "url": "https://github.com/MustacheCase/zanadir",
+      "stars": "193",
+      "prs": 6
+    },
+    {
       "repo": "acs-aem-commons",
       "url": "https://github.com/Adobe-Consulting-Services/acs-aem-commons",
       "stars": "471"
-    },
-    {
-      "repo": "zanadir",
-      "url": "https://github.com/MustacheCase/zanadir",
-      "stars": "190",
-      "prs": 6
     },
     {
       "repo": "community-plugins",
@@ -717,6 +717,12 @@
       "repo": "muwire",
       "url": "https://github.com/zlatinb/muwire",
       "stars": "207"
+    },
+    {
+      "repo": "egui-charts",
+      "url": "https://github.com/userFRM/egui-charts",
+      "stars": "100",
+      "prs": 4
     },
     {
       "repo": "mpl",
