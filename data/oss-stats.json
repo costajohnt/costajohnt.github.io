@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 495,
+    "prsMerged": 496,
     "repos": "125+",
     "languages": 11
   },
@@ -31,13 +31,13 @@
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "121.9k",
+      "stars": "122k",
       "prs": 3
     },
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "77.9k",
+      "stars": "78k",
       "prs": 5
     },
     {
@@ -80,13 +80,13 @@
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "121.9k",
+      "stars": "122k",
       "prs": 3
     },
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "77.9k",
+      "stars": "78k",
       "prs": 5
     },
     {
@@ -212,7 +212,7 @@
     {
       "repo": "THU-MAIC/OpenMAIC",
       "url": "https://github.com/THU-MAIC/OpenMAIC",
-      "stars": "45.8k"
+      "stars": "45.9k"
     },
     {
       "repo": "codex-team/editor.js",
@@ -340,7 +340,7 @@
     {
       "repo": "kopia/kopia",
       "url": "https://github.com/kopia/kopia",
-      "stars": "15k"
+      "stars": "15.1k"
     },
     {
       "repo": "fathah/hermes-desktop",
@@ -539,6 +539,12 @@
       "stars": "1.4k"
     },
     {
+      "repo": "human-essentials",
+      "url": "https://github.com/rubyforgood/human-essentials",
+      "stars": "603",
+      "prs": 5
+    },
+    {
       "repo": "casa",
       "url": "https://github.com/rubyforgood/casa",
       "stars": "385",
@@ -555,12 +561,6 @@
       "url": "https://github.com/geojupyter/jupytergis",
       "stars": "529",
       "prs": 6
-    },
-    {
-      "repo": "human-essentials",
-      "url": "https://github.com/rubyforgood/human-essentials",
-      "stars": "603",
-      "prs": 4
     },
     {
       "repo": "crossfyre-toolchain",
@@ -742,7 +742,7 @@
     {
       "repo": "asm3",
       "url": "https://github.com/sheltermanager/asm3",
-      "stars": "149"
+      "stars": "150"
     }
   ]
 }
