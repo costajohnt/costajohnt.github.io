@@ -9,6 +9,7 @@
  *   node scripts/publish-post.mjs <slug>                     # build + push + Substack draft
  *   node scripts/publish-post.mjs <slug> --publish           # build + push + Substack publish
  *   node scripts/publish-post.mjs <slug> --cross-post-all    # also post to Dev.to
+ *   node scripts/publish-post.mjs <slug> --devto             # same as --cross-post-all
  *   node scripts/publish-post.mjs <slug> --skip-push         # build only, no git push
  *   node scripts/publish-post.mjs <slug> --skip-substack     # build + push, no Substack
  *
@@ -70,9 +71,19 @@ function main() {
   const args = process.argv.slice(2);
   const flags = args.filter((a) => a.startsWith('--'));
   const slug = args.find((a) => !a.startsWith('--'));
+  const usage = 'Usage: node scripts/publish-post.mjs <slug> [--publish] [--skip-push] [--skip-substack] [--cross-post-all | --devto]';
+
+  // A typo like --skip-pus used to be ignored, so the run pushed to main.
+  const known = ['--publish', '--skip-push', '--skip-substack', '--cross-post-all', '--devto'];
+  const unknown = flags.filter((f) => !known.includes(f));
+  if (unknown.length) {
+    console.error(`Unknown flag(s): ${unknown.join(' ')}`);
+    console.error(usage);
+    process.exit(1);
+  }
 
   if (!slug) {
-    console.error('Usage: node scripts/publish-post.mjs <slug> [--publish] [--skip-push] [--skip-substack]');
+    console.error(usage);
     process.exit(1);
   }
 
