@@ -155,7 +155,7 @@ Cross-post failures are collected and reported at the end with exit 1 rather tha
 | `post-list.mjs` | `renderWritingListHTML`, shared by index POSTS, writing ALL_POSTS, and tag pages |
 | `oss-stats.mjs` | `MIN_STARS`, `qualifyingPRs`, `uniqueByUrl`, `SPLIT_FROM`, `mergedRanges`, `deriveOssStats` |
 | `sparkline.mjs` | `monthlyCounts`, `buildSparklineSVG` |
-| `projects.mjs` | `PROJECT_REPOS` |
+| `projects.mjs` | `PROJECT_REPOS`, `mergeProjectMeta` (keeps the last good card meta when a repo fetch fails) |
 | `pins.mjs` | `parsePins`, `pinMismatches`, `PY_INSTALLED_VERSIONS` (publish-post checks the venv against `requirements.txt`) |
 | `push-state.mjs` | `commitsAhead`, `unpushedReason`, `strayPostFiles` (publish-post push state from git refs) |
 | `vault-drafts.mjs` | `matchDrafts` (which vault drafts move on publish) |

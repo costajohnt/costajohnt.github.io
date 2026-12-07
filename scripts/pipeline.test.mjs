@@ -12,6 +12,7 @@ import { renderWritingListHTML } from './lib/post-list.mjs';
 import { parsePins, pinMismatches } from './lib/pins.mjs';
 import { commitsAhead, unpushedReason, strayPostFiles } from './lib/push-state.mjs';
 import { matchDrafts } from './lib/vault-drafts.mjs';
+import { mergeProjectMeta } from './lib/projects.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
@@ -424,6 +425,15 @@ console.log('\npostTagSlugs');
     assert.equal(postTagSlugs(undefined).size, 0);
   });
 }
+
+console.log('\nmergeProjectMeta');
+test('keeps the last good entry for a repo whose fetch failed, in repo order', () => {
+  const previous = { 'o/a': { stars: 1, pushedAt: '2026-01-01' }, 'o/b': { stars: 2, pushedAt: '2026-01-02' }, 'o/gone': { stars: 9, pushedAt: '2026-01-09' } };
+  const fetched = { 'o/b': { stars: 3, pushedAt: '2026-02-02' } };
+  const merged = mergeProjectMeta(['o/a', 'o/b', 'o/new'], previous, fetched);
+  assert.deepEqual(merged, { 'o/a': { stars: 1, pushedAt: '2026-01-01' }, 'o/b': { stars: 3, pushedAt: '2026-02-02' } });
+  assert.deepEqual(Object.keys(mergeProjectMeta(['o/b', 'o/a'], {}, { 'o/a': {}, 'o/b': {} })), ['o/b', 'o/a']);
+});
 
 console.log(`\n${passed} passed, ${failed} failed`);
 if (failed > 0) process.exit(1);
