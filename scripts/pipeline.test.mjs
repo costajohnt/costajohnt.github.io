@@ -11,6 +11,7 @@ import { deriveOssStats, qualifyingPRs, uniqueByUrl, MIN_STARS } from './lib/oss
 import { renderWritingListHTML } from './lib/post-list.mjs';
 import { parsePins, pinMismatches } from './lib/pins.mjs';
 import { commitsAhead, unpushedReason, strayPostFiles } from './lib/push-state.mjs';
+import { matchDrafts } from './lib/vault-drafts.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
@@ -214,6 +215,20 @@ test('strayPostFiles flags every changed post except the one being published', (
   ].join('\n') + '\n';
   assert.deepEqual(strayPostFiles(porcelain, 'this-post'), ['posts/next-draft.md', 'posts/old.md', 'posts/b.md']);
   assert.deepEqual(strayPostFiles('?? posts/this-post.md\n', 'this-post'), []);
+});
+
+test('matchDrafts moves only drafts named for the slug and reports siblings', () => {
+  const files = [
+    '2026-08-28-hardening-murmur-against-crashes.md',
+    'hardening-murmur-against-crashes.linkedin.md',
+    '2026-08-28-hardening-murmur-against-real-hardware.md',
+    '2026-08-28-hardening-murmurs-audio-engine.md',
+    'unrelated-post.md',
+  ];
+  assert.deepEqual(matchDrafts(files, 'hardening-murmur-against-crashes'), {
+    move: ['2026-08-28-hardening-murmur-against-crashes.md', 'hardening-murmur-against-crashes.linkedin.md'],
+    near: ['2026-08-28-hardening-murmur-against-real-hardware.md'],
+  });
 });
 
 console.log('\nrenderWritingListHTML');

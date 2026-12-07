@@ -24,6 +24,7 @@ import { homedir } from 'os';
 import { parseFrontmatter, flagIsTrue } from './lib/frontmatter.mjs';
 import { parsePins, pinMismatches, PY_INSTALLED_VERSIONS } from './lib/pins.mjs';
 import { commitsAhead, unpushedReason, strayPostFiles } from './lib/push-state.mjs';
+import { matchDrafts } from './lib/vault-drafts.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
@@ -215,7 +216,7 @@ function main() {
       `assets/covers/webp/${slug}-thumb.webp`,
       `assets/covers/og/${slug}.jpg`,
     ].filter((f) => existsSync(join(ROOT, f))) : [];
-    if (!run('git', ['add', `posts/${slug}.md`, 'writing/', 'data/', 'feed.xml', 'llms.txt', 'index.html', 'writing.html', 'sitemap.xml', 'contributions.html', 'about.html', 'now.html', 'contact.html', 'testimonials.html', '404.html', ...coverFiles], 'Staging files')) {
+    if (!run('git', ['add', `posts/${slug}.md`, 'writing/', 'data/', 'feed.xml', 'llms.txt', 'llms-full.txt', 'index.html', 'writing.html', 'sitemap.xml', 'contributions.html', 'about.html', 'now.html', 'contact.html', 'testimonials.html', '404.html', ...coverFiles], 'Staging files')) {
       console.error('  Staging failed. Aborting before commit.');
       process.exit(1);
     }
@@ -276,7 +277,7 @@ function main() {
           }
         })();
         if (hasDrift) {
-          if (!run('git', ['add', 'feed.xml', 'llms.txt', 'sitemap.xml', 'index.html', 'writing.html', 'contributions.html', 'about.html', 'now.html', 'contact.html', 'testimonials.html', '404.html', 'data/'], 'Staging post-rebase regen')) process.exit(1);
+          if (!run('git', ['add', 'feed.xml', 'llms.txt', 'llms-full.txt', 'sitemap.xml', 'index.html', 'writing.html', 'contributions.html', 'about.html', 'now.html', 'contact.html', 'testimonials.html', '404.html', 'data/'], 'Staging post-rebase regen')) process.exit(1);
           if (!run('git', ['commit', '-m', `${commitMsg} (post-rebase regen)`], 'Committing regen')) process.exit(1);
         }
         pushed = run('git', ['push'], 'Retry push');
@@ -368,21 +369,23 @@ function main() {
         copyFileSync(coverPathJpg, join(vaultPublished, `${slug}.jpeg`));
       }
 
-      // Move any matching drafts (best-effort, but say so when it fails).
-      // Compare with separators stripped from BOTH sides; the old code
-      // stripped dashes only from the slug, so that clause never matched.
-      const normalize = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
-      const needle = normalize(slug).substring(0, 20);
+      // Move this post's drafts (best-effort, but say so when one fails).
       try {
-        const drafts = readdirSync(vaultDrafts);
-        for (const file of drafts) {
-          // Minimum needle length so a hypothetical short slug can't
-          // sweep up every draft in the folder.
-          if (needle.length >= 6 && normalize(file).includes(needle)) {
-            renameSync(join(vaultDrafts, file), join(vaultPublished, file));
+        const { move, near } = matchDrafts(readdirSync(vaultDrafts), slug);
+        for (const file of move) {
+          const target = join(vaultPublished, file);
+          if (existsSync(target)) {
+            console.error(`  Warning: not moving ${file}: published/${slug}/${file} already exists.`);
+            continue;
+          }
+          try {
+            renameSync(join(vaultDrafts, file), target);
             console.log(`  Moved draft: ${file}`);
+          } catch (err) {
+            console.error(`  Warning: could not move ${file}: ${err.message}`);
           }
         }
+        for (const file of near) console.log(`  Not moved (name differs from the slug): ${file}`);
       } catch (err) {
         console.error(`  Warning: draft organizing skipped: ${err.message}`);
       }
