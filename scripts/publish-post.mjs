@@ -106,6 +106,11 @@ function main() {
   console.log(`  Push to GitHub: ${skipPush ? 'no' : 'yes'}`);
   console.log(`  Cross-post to Substack: ${skipSubstack ? 'no' : substackPublish ? 'publish' : 'draft'}`);
 
+  // The Substack scripts run only from the repo venv: every pin in
+  // scripts/requirements.txt needs Python >= 3.10, and macOS system python3 is
+  // 3.9, so a system-python fallback could never pass the pin check.
+  const pythonCmd = join(ROOT, '.venv', 'bin', 'python');
+
   // Check Substack auth before anything ships: an expired cookie used to be
   // found only after the site was already pushed, leaving a half-published post.
   if (!skipSubstack) {
@@ -114,8 +119,12 @@ function main() {
       console.error('  Set it, or re-run with --skip-substack to publish only to jcosta.tech.');
       process.exit(1);
     }
-    const venvPython = join(ROOT, '.venv', 'bin', 'python');
-    const pythonCmd = existsSync(venvPython) ? venvPython : 'python3';
+    if (!existsSync(pythonCmd)) {
+      console.error('\n  .venv/bin/python is missing. Create the venv with any Python >= 3.10 (e.g. Homebrew\'s):');
+      console.error('    python3.12 -m venv .venv && .venv/bin/pip install -r scripts/requirements.txt');
+      console.error('  or re-run with --skip-substack to publish only to jcosta.tech. Nothing was published.');
+      process.exit(1);
+    }
     // CI tests scripts/requirements.txt; the cookie goes through whatever is
     // installed here. Refuse to publish through versions nobody tested.
     const pins = parsePins(readFileSync(join(ROOT, 'scripts', 'requirements.txt'), 'utf8'));
@@ -320,8 +329,6 @@ function main() {
     if (!process.env.SUBSTACK_COOKIE) {
       console.log('  Skipping: SUBSTACK_COOKIE not set.');
     } else {
-      const venvPython = join(ROOT, '.venv', 'bin', 'python');
-      const pythonCmd = existsSync(venvPython) ? venvPython : 'python3';
       const script = join(ROOT, 'scripts', 'cross-post-substack.py');
 
       if (existsSync(script)) {
