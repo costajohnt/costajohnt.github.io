@@ -9,8 +9,11 @@ import { join, basename, extname } from 'path';
 export function loadCoverMeta(root) {
   try {
     return JSON.parse(readFileSync(join(root, 'data', 'cover-meta.json'), 'utf-8'));
-  } catch {
-    return {};
+  } catch (err) {
+    // Missing file just means no variants yet; a corrupt one (merge-conflict
+    // markers) must fail loudly instead of silently dropping every variant.
+    if (err.code === 'ENOENT') return {};
+    throw err;
   }
 }
 
