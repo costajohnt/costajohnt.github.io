@@ -252,7 +252,10 @@ function buildPostHTML(meta, bodyHTML, slug, relatedPosts = []) {
   // Dimensions are only known for the generated share-card variant and the
   // default card; an unoptimized cover goes out without them.
   const ogSize = ogVariant || (cover ? null : SOCIAL_CARD);
-  const modifiedDate = meta.updated ? formatISODate(meta.updated) : isoDate;
+  // `updated:` only counts when later than `date:` (same rule as the sitemap
+  // lastmod), so a stale leftover never puts dateModified before datePublished.
+  const updatedISO = meta.updated ? formatISODate(meta.updated) : '';
+  const modifiedDate = updatedISO > isoDate ? updatedISO : isoDate;
 
   // Serve the 720px WebP variant when one exists (og:image uses the
   // 1200px JPEG variant instead; some crawlers skip WebP). width/height prevent
@@ -274,8 +277,8 @@ function buildPostHTML(meta, bodyHTML, slug, relatedPosts = []) {
 
   const SEP = '<span class="post-meta-sep">&middot;</span>';
   // Only show "Updated" when it is later than the publication date.
-  const updatedHTML = meta.updated && formatISODate(meta.updated) > isoDate
-    ? `<span class="post-updated">Updated <time datetime="${formatISODate(meta.updated)}">${formatDate(meta.updated)}</time></span>`
+  const updatedHTML = updatedISO > isoDate
+    ? `<span class="post-updated">Updated <time datetime="${updatedISO}">${formatDate(updatedISO)}</time></span>`
     : '';
   const metaHTML = [
     '<a class="post-author" href="/about.html" rel="author">John Costa</a>',
@@ -296,7 +299,7 @@ function buildPostHTML(meta, bodyHTML, slug, relatedPosts = []) {
     description: seoDescription,
     image: coverUrl,
     datePublished: isoDate,
-    // `updated:` frontmatter overrides; defaults to the publication date
+    // a later `updated:` overrides; defaults to the publication date
     dateModified: modifiedDate,
     author: PERSON_REF,
     publisher: PERSON_REF,
