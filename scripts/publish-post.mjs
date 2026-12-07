@@ -164,6 +164,15 @@ function main() {
       console.error('  Pre-sync failed. Resolve any local changes and re-run.');
       process.exit(1);
     }
+    // git exits 0 even when re-applying the autostash conflicts, leaving
+    // unmerged files that the build and `git add` below would ship.
+    const unmerged = git(['diff', '--name-only', '--diff-filter=U']).trim();
+    if (unmerged) {
+      console.error('  Re-applying local changes after the pull conflicted in:');
+      for (const file of unmerged.split('\n')) console.error(`    ${file}`);
+      console.error('  Resolve them (the changes are also kept in `git stash list`), then re-run.');
+      process.exit(1);
+    }
   }
 
   // Step 1: Build
