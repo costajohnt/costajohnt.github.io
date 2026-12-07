@@ -290,14 +290,19 @@ function main() {
       }
       console.log('  Site will be live on jcosta.tech shortly.');
     }
+  }
 
-    // Cross-posts link to jcosta.tech (Substack --publish emails subscribers),
-    // so never send them for a page that is not on the remote.
-    const reason = unpushedReason(git, slug);
-    if (reason) {
-      console.error(`  Not cross-posting: ${reason}. Push manually, then re-run.`);
-      process.exit(1);
+  // Cross-posts link to jcosta.tech (Substack --publish emails subscribers),
+  // so never send them, or file the vault draft as published, for a page that
+  // is not on the remote. Under --skip-push that is the expected build-only run.
+  const reason = unpushedReason(git, slug);
+  if (reason) {
+    if (skipPush) {
+      console.log(`\n── Done (build only): ${reason}, so no cross-posts or vault changes ──\n`);
+      process.exit(0);
     }
+    console.error(`  Not cross-posting: ${reason}. Push manually, then re-run.`);
+    process.exit(1);
   }
 
   // Step 3: Cross-post to Substack (draft by default, --publish to go live)
