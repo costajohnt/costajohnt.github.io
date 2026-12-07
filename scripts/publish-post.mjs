@@ -156,6 +156,8 @@ function main() {
 
   // Covers: regenerate webp variants so a new cover can never ship unoptimized
   // (writing.html/index.html would otherwise lazy-load the full-size PNG).
+  // Only this slug is re-encoded: re-encoding is not byte-stable, and other
+  // posts' outputs would end up modified but never staged.
   const hasMagick = (() => {
     try {
       execFileSync('magick', ['-version'], { stdio: 'ignore' });
@@ -165,7 +167,7 @@ function main() {
     }
   })();
   if (hasMagick) {
-    if (!run('node', ['scripts/optimize-covers.mjs'], 'Optimizing cover images')) process.exit(1);
+    if (!run('node', ['scripts/optimize-covers.mjs', slug], 'Optimizing cover images')) process.exit(1);
   }
   const coverExt = ['png', 'jpeg', 'jpg'].find((ext) =>
     existsSync(join(ROOT, 'assets', 'covers', `${slug}.${ext}`)));
@@ -181,7 +183,7 @@ function main() {
     if (!coverMeta[slug]) {
       console.error(`\n  Cover for "${slug}" has no entry in data/cover-meta.json, so the site`);
       console.error('  would serve the full-size original as a thumbnail. Install ImageMagick');
-      console.error('  (`brew install imagemagick`) and re-run, or run `node scripts/optimize-covers.mjs`.');
+      console.error(`  (\`brew install imagemagick\`) and re-run, or run \`node scripts/optimize-covers.mjs ${slug}\`.`);
       process.exit(1);
     }
   }

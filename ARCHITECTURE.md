@@ -136,7 +136,7 @@ Cross-post failures are collected and reported at the end with exit 1 rather tha
 
 ### Other scripts
 
-- `scripts/optimize-covers.mjs` - converts `assets/covers/*.{png,jpeg,jpg}` to WebP (720px cover + 112px thumb) and writes `cover-meta.json`. Needs ImageMagick locally; outputs are committed, CI never runs it
+- `scripts/optimize-covers.mjs` - converts `assets/covers/*.{png,jpeg,jpg}` to WebP (720px cover + 112px thumb) and writes `cover-meta.json` for every cover. Encodes only covers missing an output plus any slugs named as arguments (`--all` re-encodes everything; `publish-post.mjs` passes its slug). Needs ImageMagick locally; outputs are committed, CI never runs it
 - `scripts/cross-post-devto.mjs` - Dev.to cross-post (single slug or `--all`, `--dry-run`)
 - `scripts/seed-merged-prs.mjs` - one-time seeding of `merged-prs.json`; initial setup only
 
