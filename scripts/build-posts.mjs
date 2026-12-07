@@ -15,9 +15,9 @@ import { marked } from 'marked';
 import { parseFrontmatter, flagIsTrue } from './lib/frontmatter.mjs';
 import { escapeHtml } from './lib/html.mjs';
 import { formatDate, formatISODate, slugifyTag } from './lib/format.mjs';
-import { loadCoverMeta, webpCover, webpThumb, ogCover } from './lib/covers.mjs';
+import { loadCoverMeta, webpCover, ogCover } from './lib/covers.mjs';
 import { createRenderer, compareDatesDesc, computeRelatedPosts, shouldPruneDir } from './lib/posts.mjs';
-import { renderWritingListHTML } from './lib/post-list.mjs';
+import { renderWritingListHTML, thumbHTML } from './lib/post-list.mjs';
 import { MIN_TAG_POSTS_FOR_INDEX, postTagSlugs } from './lib/tags.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -104,15 +104,9 @@ function generateRelatedPostsHTML(relatedPosts) {
   if (relatedPosts.length === 0) return '';
 
   const items = relatedPosts.map(p => {
-    const thumbVariant = p.coverImage ? webpThumb(p.coverImage, COVER_META) : null;
-    const thumb = p.coverImage
-      ? (thumbVariant
-          ? `<img src="${escapeHtml(thumbVariant.src)}" alt="" class="related-post-thumb" loading="lazy" width="${thumbVariant.width}" height="${thumbVariant.height}">`
-          : `<img src="${escapeHtml(p.coverImage)}" alt="" class="related-post-thumb" loading="lazy">`)
-      : `<div class="related-post-thumb related-post-thumb-empty"></div>`;
     return [
       `          <a href="${escapeHtml(p.url)}" class="related-post-item">`,
-      `            ${thumb}`,
+      `            ${thumbHTML(p.coverImage, COVER_META, 'related-post-thumb')}`,
       `            <div>`,
       `              <h3>${escapeHtml(p.title)}</h3>`,
       `              <span class="related-post-time">${escapeHtml(p.readTime)}</span>`,

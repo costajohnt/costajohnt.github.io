@@ -152,7 +152,7 @@ Cross-post failures are collected and reported at the end with exit 1 rather tha
 | `covers.mjs` | `loadCoverMeta`, `webpCover`, `webpThumb`, `ogCover` |
 | `image-size.mjs` | `imageSize`, `imageSizeOf` (header-read dimensions for in-post images) |
 | `posts.mjs` | `createRenderer`, `compareDatesDesc`, `computeRelatedPosts`, `shouldPruneDir` |
-| `post-list.mjs` | `renderWritingListHTML`, shared by index POSTS, writing ALL_POSTS, and tag pages |
+| `post-list.mjs` | `renderWritingListHTML`, shared by index POSTS, writing ALL_POSTS, and tag pages; `thumbHTML` (also used by related posts) |
 | `oss-stats.mjs` | `MIN_STARS`, `qualifyingPRs`, `uniqueByUrl`, `SPLIT_FROM`, `mergedRanges`, `deriveOssStats` |
 | `sparkline.mjs` | `monthlyCounts`, `buildSparklineSVG` |
 | `projects.mjs` | `PROJECT_REPOS`, `mergeProjectMeta` (keeps the last good card meta when a repo fetch fails) |
