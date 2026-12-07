@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 503,
+    "prsMerged": 504,
     "repos": "125+",
     "languages": 11
   },
@@ -221,6 +221,12 @@
       "prs": 2
     },
     {
+      "repo": "akitaonrails/ai-memory",
+      "url": "https://github.com/akitaonrails/ai-memory",
+      "stars": "16.9k",
+      "prs": 7
+    },
+    {
       "repo": "owncast/owncast",
       "url": "https://github.com/owncast/owncast",
       "stars": "11.7k",
@@ -235,12 +241,6 @@
       "repo": "nushell/nushell",
       "url": "https://github.com/nushell/nushell",
       "stars": "41.3k"
-    },
-    {
-      "repo": "akitaonrails/ai-memory",
-      "url": "https://github.com/akitaonrails/ai-memory",
-      "stars": "16.9k",
-      "prs": 6
     },
     {
       "repo": "tailscale/tailscale",
