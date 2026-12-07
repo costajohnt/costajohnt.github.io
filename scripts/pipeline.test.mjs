@@ -7,7 +7,7 @@ import { fileURLToPath } from 'url';
 import { marked } from 'marked';
 import { createRenderer, computeRelatedPosts, shouldPruneDir } from './lib/posts.mjs';
 import { escapeXml, toRfc822 } from './lib/xml.mjs';
-import { deriveOssStats, qualifyingPRs, uniqueByUrl, MIN_STARS } from './lib/oss-stats.mjs';
+import { deriveOssStats, qualifyingPRs, uniqueByUrl, mergedRanges, MIN_STARS } from './lib/oss-stats.mjs';
 import { renderWritingListHTML } from './lib/post-list.mjs';
 import { parsePins, pinMismatches } from './lib/pins.mjs';
 import { commitsAhead, unpushedReason, strayPostFiles } from './lib/push-state.mjs';
@@ -229,6 +229,15 @@ test('matchDrafts moves only drafts named for the slug and reports siblings', ()
     move: ['2026-08-28-hardening-murmur-against-crashes.md', 'hardening-murmur-against-crashes.linkedin.md'],
     near: ['2026-08-28-hardening-murmur-against-real-hardware.md'],
   });
+});
+
+test('mergedRanges covers all time with no gaps: before 2026, each finished month, then the current month open-ended', () => {
+  assert.deepEqual(mergedRanges(new Date('2026-01-10T00:00:00Z')), ['<2026-01-01', '>=2026-01-01']);
+  assert.deepEqual(mergedRanges(new Date('2026-03-15T12:00:00Z')),
+    ['<2026-01-01', '2026-01-01..2026-01-31', '2026-02-01..2026-02-28', '>=2026-03-01']);
+  const y27 = mergedRanges(new Date('2027-01-05T00:00:00Z'));
+  assert.equal(y27.length, 14);
+  assert.deepEqual(y27.slice(-2), ['2026-12-01..2026-12-31', '>=2027-01-01']);
 });
 
 console.log('\nrenderWritingListHTML');
