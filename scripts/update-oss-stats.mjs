@@ -2,7 +2,7 @@ import { readFileSync, writeFileSync, existsSync, renameSync, rmSync } from 'fs'
 import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import { PROJECT_REPOS, mergeProjectMeta } from './lib/projects.mjs';
-import { deriveOssStats, qualifyingPRs, uniqueByUrl, mergedRanges, MIN_STARS } from './lib/oss-stats.mjs';
+import { deriveOssStats, qualifyingPRs, uniqueByUrl, mergedRanges, carryOverPRs, MIN_STARS } from './lib/oss-stats.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
@@ -138,12 +138,37 @@ async function fetchAllMergedPRs() {
   return uniqueByUrl(nodes);
 }
 
+// Repos whose merged PRs vanished from the search because the maintainers
+// disabled pull requests there (has_pull_requests: false, e.g.
+// ChromeDevTools/chrome-devtools-mcp in 2026-12), mapped to their live star
+// count. A deleted or private repo (404) or one under the cutoff still drops.
+async function disabledPRRepos(previous, found) {
+  const seen = new Set(found.map((p) => p.url));
+  const repos = [...new Set(previous.filter((p) => !seen.has(p.url)).map((p) => p.repo))];
+  const keep = new Map();
+  for (const repo of repos) {
+    let meta;
+    try {
+      meta = await githubFetch(`https://api.github.com/repos/${repo}`);
+    } catch (err) {
+      if (/GitHub API error: (404|451)\b/.test(err.message)) continue;
+      throw err;
+    }
+    if (meta.has_pull_requests !== false || meta.stargazers_count < MIN_STARS) continue;
+    keep.set(repo, meta.stargazers_count);
+    console.log(`Keeping ${repo}'s merged PRs: pull requests are disabled there (${meta.stargazers_count} stars).`);
+  }
+  return keep;
+}
+
 async function main() {
   if (!GITHUB_TOKEN) throw new Error('GITHUB_TOKEN is required (GraphQL search needs auth).');
   const prsPath = join(ROOT, 'data', 'merged-prs.json');
   const ossPath = join(ROOT, 'data', 'oss-stats.json');
 
-  const allPRs = qualifyingPRs(await fetchAllMergedPRs());
+  const previousPRs = existsSync(prsPath) ? JSON.parse(readFileSync(prsPath, 'utf8')).prs ?? [] : [];
+  const found = qualifyingPRs(await fetchAllMergedPRs());
+  const allPRs = carryOverPRs(previousPRs, found, await disabledPRRepos(previousPRs, found));
   console.log(`${allPRs.length} merged PRs to ${MIN_STARS}+ star repos (all time)`);
 
   // Truncated search or a bad token can return far fewer rows without an

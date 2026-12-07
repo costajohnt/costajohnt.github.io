@@ -7,7 +7,7 @@ import { fileURLToPath } from 'url';
 import { marked } from 'marked';
 import { createRenderer, computeRelatedPosts, shouldPruneDir } from './lib/posts.mjs';
 import { escapeXml, toRfc822 } from './lib/xml.mjs';
-import { deriveOssStats, qualifyingPRs, uniqueByUrl, mergedRanges, MIN_STARS } from './lib/oss-stats.mjs';
+import { deriveOssStats, qualifyingPRs, uniqueByUrl, mergedRanges, carryOverPRs, MIN_STARS } from './lib/oss-stats.mjs';
 import { renderWritingListHTML } from './lib/post-list.mjs';
 import { parsePins, pinMismatches } from './lib/pins.mjs';
 import { commitsAhead, unpushedReason, strayPostFiles } from './lib/push-state.mjs';
@@ -262,6 +262,16 @@ test('publish-post exits 1 on an unknown flag before doing anything', () => {
     () => execFileSync('node', [join(ROOT, 'scripts', 'publish-post.mjs'), 'no-such-slug', '--skip-pus'], { stdio: 'pipe' }),
     (err) => err.status === 1 && /Unknown flag\(s\): --skip-pus/.test(err.stderr.toString()),
   );
+});
+
+test('carryOverPRs keeps vanished PRs only from repos with pull requests disabled', () => {
+  const row = (url, repo, mergedAt, stars = 500) => ({ url, repo, mergedAt, stars });
+  const previous = [row('a', 'o/disabled', '2026-11-03T00:00:00Z'), row('b', 'o/gone', '2026-11-04T00:00:00Z'), row('c', 'o/live', '2026-11-05T00:00:00Z')];
+  const current = [row('c', 'o/live', '2026-11-05T00:00:00Z'), row('d', 'o/live', '2026-12-01T00:00:00Z')];
+  const rows = carryOverPRs(previous, current, new Map([['o/disabled', 61452]]));
+  assert.deepEqual(rows.map((r) => r.url), ['d', 'c', 'a']);
+  assert.equal(rows[2].stars, 61452);
+  assert.deepEqual(carryOverPRs(previous, current, new Map()).map((r) => r.url), ['d', 'c']);
 });
 
 console.log('\nrenderWritingListHTML');

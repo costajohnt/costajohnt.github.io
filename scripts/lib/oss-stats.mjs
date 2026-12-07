@@ -52,6 +52,18 @@ export function mergedRanges(now = new Date()) {
   return ranges;
 }
 
+// GitHub search stops returning a repo's PRs once its maintainers disable pull
+// requests (the API answers 410), though they stay merged. Rows from the last
+// run that vanished from the search are kept when their repo is in keepRepos
+// (repo -> live star count; the caller only adds repos still >= MIN_STARS).
+export function carryOverPRs(previous, current, keepRepos) {
+  const seen = new Set(current.map((p) => p.url));
+  const kept = previous
+    .filter((p) => !seen.has(p.url) && keepRepos.has(p.repo))
+    .map((p) => ({ ...p, stars: keepRepos.get(p.repo) }));
+  return [...current, ...kept].sort((a, b) => new Date(b.mergedAt) - new Date(a.mergedAt));
+}
+
 export function deriveOssStats(prs) {
   // Group by repo
   const repoMap = new Map();
