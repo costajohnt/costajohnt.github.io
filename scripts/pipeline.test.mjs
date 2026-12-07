@@ -282,8 +282,6 @@ test('uses the webp thumb variant when cover meta has one', () => {
   assert(html.includes('width="300" height="150"'));
 });
 
-// ── Draft mechanism, end to end ──
-// Drops a real draft post into posts/, runs the generators, and asserts the
 console.log('\nrequirements pins vs venv');
 test('parsePins reads name==version and skips comments and blanks', () => {
   assert.deepEqual(parsePins('# c\n\npython-substack==0.1.21\nmarkdown-it-py==4.0.0\nrequests\n'),
@@ -322,9 +320,6 @@ test('pinMismatches reports drifted and missing packages, nothing when they matc
   ]);
 });
 
-// draft builds a noindex preview page while staying out of every listing.
-// The finally block removes the draft and re-runs the generators, which
-// restores (and prunes) everything even when an assertion failed.
 console.log('\npush state (stubbed git)');
 // Fake git: `ahead` is the @{u}..HEAD count (null = no upstream), `onRemote`
 // is whether the post page exists in the upstream tree.
@@ -355,6 +350,11 @@ test('pushed post allows cross-posts', () => {
   assert.equal(unpushedReason(fakeGit({ ahead: 0, onRemote: true }), 'x'), null);
 });
 
+// ── Draft mechanism, end to end ──
+// Drops a real draft post into posts/, runs the generators, and asserts the
+// draft builds a noindex preview page while staying out of every listing.
+// The finally block removes the draft and re-runs the generators, which
+// restores (and prunes) everything even when an assertion failed.
 console.log('\ndraft posts (integration)');
 {
   const DRAFT_SLUG = 'zz-pipeline-test-draft';
