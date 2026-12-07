@@ -381,5 +381,17 @@ console.log('\nloadCoverMeta');
   }
 }
 
+console.log('\npostTagSlugs');
+{
+  const { postTagSlugs } = await import('./lib/tags.mjs');
+  test('one entry per slug, first spelling wins, blanks dropped', () => {
+    assert.deepEqual([...postTagSlugs(['AI', 'ai', ' Claude Code ', '  ', 'claude-code'])],
+      [['ai', 'AI'], ['claude-code', 'Claude Code']]);
+  });
+  test('tolerates a missing tags list', () => {
+    assert.equal(postTagSlugs(undefined).size, 0);
+  });
+}
+
 console.log(`\n${passed} passed, ${failed} failed`);
 if (failed > 0) process.exit(1);

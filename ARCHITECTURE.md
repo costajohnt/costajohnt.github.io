@@ -80,7 +80,7 @@ Converts `posts/*.md` into `writing/{slug}/index.html` pages using `marked` with
 
 - Copies each source `.md` to `writing/{slug}/index.md` (raw-markdown endpoint, linked from llms.txt)
 - Computes up to 3 related posts by tag overlap (`computeRelatedPosts`)
-- Builds tag landing pages at `writing/tags/{slug}/`; tags with fewer than 3 posts (`MIN_TAG_POSTS_FOR_INDEX`, same threshold in `generate-feed.mjs`) get `noindex` and stay out of the sitemap
+- Builds tag landing pages at `writing/tags/{slug}/`; tags with fewer than 3 posts (`MIN_TAG_POSTS_FOR_INDEX` in `lib/tags.mjs`, shared with `generate-feed.mjs`) get `noindex` and stay out of the sitemap
 - Writes `data/posts.json` (visible posts only) and `data/tags.json`
 - **Prunes** `writing/` dirs whose source post was deleted or renamed, and tag dirs whose tag disappeared. Only dirs carrying the generator's fingerprint (the canonical `<link>` the template always emits) are deleted; anything else gets a loud warning and is left alone (`shouldPruneDir` in `lib/posts.mjs`).
 
@@ -149,6 +149,7 @@ Cross-post failures are collected and reported at the end with exit 1 rather tha
 | `xml.mjs` | `escapeXml`, `toRfc822` |
 | `format.mjs` | `formatDate`, `formatISODate`, `formatStars`, `slugifyTag` |
 | `frontmatter.mjs` | `parseFrontmatter` (the YAML subset posts use), `flagIsTrue` (warns on YAML-ish truthy spellings) |
+| `tags.mjs` | `MIN_TAG_POSTS_FOR_INDEX`, `postTagSlugs` (one slug per post, so tag pages and the sitemap count alike) |
 | `covers.mjs` | `loadCoverMeta`, `webpCover`, `webpThumb` |
 | `posts.mjs` | `createRenderer`, `compareDatesDesc`, `computeRelatedPosts`, `shouldPruneDir` |
 | `post-list.mjs` | `renderWritingListHTML`, shared by index POSTS, writing ALL_POSTS, and tag pages |

@@ -2,7 +2,8 @@ import { readdirSync, readFileSync, writeFileSync, statSync, existsSync } from '
 import { join, basename, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import { parseFrontmatter, flagIsTrue } from './lib/frontmatter.mjs';
-import { slugifyTag, formatISODate } from './lib/format.mjs';
+import { formatISODate } from './lib/format.mjs';
+import { MIN_TAG_POSTS_FOR_INDEX, postTagSlugs } from './lib/tags.mjs';
 import { escapeXml, toRfc822 } from './lib/xml.mjs';
 import { CHROME_PAGES } from './lib/pages.mjs';
 import { loadCoverMeta, ogCover } from './lib/covers.mjs';
@@ -18,7 +19,6 @@ const COVER_META = loadCoverMeta(ROOT);
 
 const SITE_URL = 'https://jcosta.tech';
 const FEED_URL = `${SITE_URL}/feed.xml`;
-const MIN_TAG_POSTS_FOR_INDEX = 3;
 const FEED_TITLE = 'John Costa';
 const FEED_DESCRIPTION = 'Writing on AI-augmented engineering, open source, and building in public.';
 
@@ -141,9 +141,7 @@ function buildSitemap(posts) {
   const tagDates = new Map();
   const tagCounts = new Map();
   for (const p of posts) {
-    for (const t of Array.isArray(p.tags) ? p.tags : []) {
-      const slug = slugifyTag(t);
-      if (!slug) continue;
+    for (const slug of postTagSlugs(p.tags).keys()) {
       if (!tagDates.has(slug) || lastmodOf(p) > tagDates.get(slug)) tagDates.set(slug, lastmodOf(p));
       tagCounts.set(slug, (tagCounts.get(slug) || 0) + 1);
     }
