@@ -92,12 +92,6 @@ marked.setOptions({
   breaks: false,
 });
 
-// ── Helpers ─────────────────────────────────────────────────────────
-
-function slugFromFilename(filename) {
-  return basename(filename, '.md');
-}
-
 // ── Related posts ──────────────────────────────────────────────────
 
 function generateRelatedPostsHTML(relatedPosts) {
@@ -418,7 +412,7 @@ function buildPosts() {
   // First pass: parse all posts and collect metadata (needed for related posts)
   const allPosts = [];
   for (const file of files) {
-    const slug = slugFromFilename(file);
+    const slug = basename(file, '.md');
     const raw = readFileSync(join(POSTS_DIR, file), 'utf-8');
     const { meta, content } = parseFrontmatter(raw);
     const bodyHTML = marked(content);
