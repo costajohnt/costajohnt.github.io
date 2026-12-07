@@ -177,6 +177,16 @@ class TestPublishRequiresLiveCover(unittest.TestCase):
         self.assertIn("cover not live", quiet.getvalue())
 
 
+class TestLivePostUrl(unittest.TestCase):
+    def test_uses_substack_data_never_the_site_slug(self):
+        url = _load_substack_module().live_post_url
+        pub = "https://x.substack.com"
+        published = {"canonical_url": "https://x.substack.com/p/from-title", "slug": "other"}
+        self.assertEqual(url(pub, published, {"slug": "d"}), "https://x.substack.com/p/from-title")
+        self.assertEqual(url(pub, {"id": 1}, {"slug": "draft-slug"}), "https://x.substack.com/p/draft-slug")
+        self.assertIsNone(url(pub, None, {"id": 1, "slug": None}))
+
+
 class TestBacklogScript(unittest.TestCase):
     def test_missing_total_exits_nonzero(self):
         mod = _load_script("cross-post-backlog.py")
