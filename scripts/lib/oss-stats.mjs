@@ -60,8 +60,9 @@ export function deriveOssStats(prs) {
   for (const pr of prs) {
     const entry = repoMap.get(pr.repo) ?? { count: 0, stars: pr.stars, language: pr.language, url: `https://github.com/${pr.repo}` };
     entry.count += 1;
-    // Keep the highest cached star count seen across the repo's PRs
-    // (refreshDisplayedRepoStars later overwrites displayed repos with live values)
+    // Keep the highest star count seen across the repo's PRs: the month-split
+    // search can read one repo in two queries seconds apart, with slightly
+    // different stargazer counts.
     if (pr.stars > entry.stars) entry.stars = pr.stars;
     repoMap.set(pr.repo, entry);
     if (pr.language) languages.add(pr.language);
