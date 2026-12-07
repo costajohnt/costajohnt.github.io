@@ -2,7 +2,7 @@ import { readFileSync, writeFileSync, existsSync, renameSync, rmSync } from 'fs'
 import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import { PROJECT_REPOS } from './lib/projects.mjs';
-import { deriveOssStats, qualifyingPRs, uniqueByUrl, MIN_STARS } from './lib/oss-stats.mjs';
+import { deriveOssStats, qualifyingPRs, uniqueByUrl, mergedRanges, MIN_STARS } from './lib/oss-stats.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
@@ -75,10 +75,10 @@ function writeJsonAtomic(path, value) {
   }
 }
 
-// One search over all time, stars and language inline: the single writer for
-// the merged-PR count. jcosta.tech serves the result at /data/oss-stats.json
-// and the GitHub profile README reads it from there, so both show one number.
-// ponytail: search caps at 1000 results; split by merged: date ranges past that.
+// All-time search, split by merged: date range (mergedRanges) to stay under the
+// 1000-result cap, with stars and language inline: the single writer for the
+// merged-PR count. jcosta.tech serves the result at /data/oss-stats.json and
+// the GitHub profile README reads it from there, so both show one number.
 const SEARCH_QUERY = `query($q: String!, $after: String) {
   search(type: ISSUE, query: $q, first: 100, after: $after) {
     issueCount
@@ -92,15 +92,15 @@ const SEARCH_QUERY = `query($q: String!, $after: String) {
   }
 }`;
 
-async function searchMergedPRs() {
+async function searchMergedPRs(range) {
   // sort: a fixed order keeps page boundaries stable; best-match reshuffles.
-  const q = `is:pr is:merged author:${USERNAME} -user:${USERNAME} sort:created-asc`;
+  const q = `is:pr is:merged author:${USERNAME} -user:${USERNAME} merged:${range} sort:created-asc`;
   const nodes = [];
   let after = null;
   let issueCount = 0;
   let pages = 0;
   do {
-    if (++pages > 10) throw new Error('Search still paging after 10 pages (1000-result cap); split by merged: date range.');
+    if (++pages > 10) throw new Error(`merged:${range} still paging after 10 pages (1000-result cap); narrow the ranges in mergedRanges.`);
     const res = await githubFetch('https://api.github.com/graphql', {
       method: 'POST',
       body: JSON.stringify({ query: SEARCH_QUERY, variables: { q, after } }),
@@ -115,18 +115,27 @@ async function searchMergedPRs() {
   return { nodes: uniqueByUrl(nodes), issueCount };
 }
 
-async function fetchAllMergedPRs() {
+async function fetchRange(range) {
   // A short read would publish a wrong count; retry once, then fail and keep
   // yesterday's data. Counting unique URLs catches a duplicated row too.
   for (let attempt = 1; ; attempt++) {
-    const { nodes, issueCount } = await searchMergedPRs();
+    const { nodes, issueCount } = await searchMergedPRs(range);
     if (nodes.length >= issueCount) return nodes;
     if (attempt === 2) {
-      throw new Error(`Search returned ${nodes.length} unique of ${issueCount} PRs; refusing to publish a partial count.`);
+      throw new Error(`merged:${range} returned ${nodes.length} unique of ${issueCount} PRs; refusing to publish a partial count.`);
     }
-    console.warn(`Search returned ${nodes.length} unique of ${issueCount} PRs; retrying once.`);
+    console.warn(`merged:${range} returned ${nodes.length} unique of ${issueCount} PRs; retrying once.`);
     await delay(2000);
   }
+}
+
+async function fetchAllMergedPRs() {
+  const nodes = [];
+  for (const range of mergedRanges()) {
+    nodes.push(...await fetchRange(range));
+    await delay(500);
+  }
+  return uniqueByUrl(nodes);
 }
 
 async function main() {
