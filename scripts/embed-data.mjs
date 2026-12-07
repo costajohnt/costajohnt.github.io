@@ -14,12 +14,17 @@ const ROOT = join(__dirname, '..');
 
 const COVER_META = loadCoverMeta(ROOT);
 
-function generateStatsHTML(stats) {
-  // Parse repos value (e.g. "20+") into numeric part and suffix
-  const reposStr = String(stats.repos);
+// Parse repos value (e.g. "20+") into numeric part and suffix
+function parseRepos(repos) {
+  const reposStr = String(repos);
   const reposMatch = reposStr.match(/^(\d+)(.*)$/);
   const reposCount = reposMatch ? reposMatch[1] : reposStr;
   const reposSuffix = reposMatch && reposMatch[2] ? ` data-suffix="${escapeHtml(reposMatch[2])}"` : '';
+  return { reposStr, reposCount, reposSuffix };
+}
+
+function generateStatsHTML(stats) {
+  const { reposStr, reposCount, reposSuffix } = parseRepos(stats.repos);
 
   return [
     `        <div class="contrib-stat">`,
@@ -118,10 +123,7 @@ function generateHeroCardHTML(stats, prs) {
   const updated = anchor.toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
   const svg = buildSparklineSVG(prs, { monthCount: 6, width: 300, height: 104, gradientId: 'sparkFadeHero' });
 
-  const reposStr = String(stats.repos);
-  const reposMatch = reposStr.match(/^(\d+)(.*)$/);
-  const reposCount = reposMatch ? reposMatch[1] : reposStr;
-  const reposSuffix = reposMatch && reposMatch[2] ? ` data-suffix="${escapeHtml(reposMatch[2])}"` : '';
+  const { reposStr, reposCount, reposSuffix } = parseRepos(stats.repos);
 
   return [
     `      <div class="hero-card-head">`,
