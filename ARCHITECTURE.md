@@ -65,7 +65,7 @@ All data lives in `data/`:
 
 ## CHROME_PAGES
 
-`scripts/lib/pages.mjs` is the single source of truth for the hand-authored pages that carry injected chrome and belong in sitemap.xml: index, writing, contributions, about, testimonials, contact, 404 (sitemap excludes 404; list order is sitemap order). Two shell consumers cannot import it and carry hand-synced copies, each with a comment pointing back:
+`scripts/lib/pages.mjs` is the single source of truth for the hand-authored pages that carry injected chrome and belong in sitemap.xml: index, writing, contributions, about, now, testimonials, contact, 404 (sitemap excludes 404; list order is sitemap order). Two shell consumers cannot import it and carry hand-synced copies, each with a comment pointing back:
 
 - `.githooks/pre-commit` (auto-stage list)
 - `.github/workflows/build-site.yml` (git add list)
@@ -80,7 +80,7 @@ Converts `posts/*.md` into `writing/{slug}/index.html` pages using `marked` with
 
 - Copies each source `.md` to `writing/{slug}/index.md` (raw-markdown endpoint, linked from llms.txt)
 - Computes up to 3 related posts by tag overlap (`computeRelatedPosts`)
-- Builds tag landing pages at `writing/tags/{slug}/`; tags with fewer than 3 posts (`MIN_TAG_POSTS_FOR_INDEX`, same threshold in `generate-feed.mjs`) get `noindex` and stay out of the sitemap
+- Builds tag landing pages at `writing/tags/{slug}/`; tags with fewer than 3 posts (`MIN_TAG_POSTS_FOR_INDEX` in `lib/tags.mjs`, shared with `generate-feed.mjs`) get `noindex` and stay out of the sitemap
 - Writes `data/posts.json` (visible posts only) and `data/tags.json`
 - **Prunes** `writing/` dirs whose source post was deleted or renamed, and tag dirs whose tag disappeared. Only dirs carrying the generator's fingerprint (the canonical `<link>` the template always emits) are deleted; anything else gets a loud warning and is left alone (`shouldPruneDir` in `lib/posts.mjs`).
 
@@ -102,16 +102,16 @@ Writes are skipped when nothing but volatile fields changed (`writeIfChanged`, i
 
 ### `scripts/update-oss-stats.mjs`
 
-Incrementally fetches merged PRs from GitHub and derives OSS statistics.
+Rebuilds the merged-PR list from scratch every run (all time, no incremental state) and derives OSS statistics.
 
-1. Reads existing `data/merged-prs.json`, fetches merged PRs since the latest entry with a 30-day lookback (the search API misses PRs near date boundaries)
-2. Deduplicates by URL, enriches new PRs with repo metadata (stars, language)
-3. Filters out repos under 50 stars and PRs merged before 2025-01-01
-4. Refreshes live star counts for the displayed (top-scored) repos only
-5. Derives `oss-stats.json` via `lib/oss-stats.mjs` (`deriveOssStats`): repos ranked by `stars * sqrt(prCount)`, top 8 displayed
+1. Runs a GraphQL search for merged PRs authored by the user outside their own repos, split into `merged:` date ranges (`mergedRanges` in `lib/oss-stats.mjs`: everything before `SPLIT_FROM`, one range per finished month, then the current month) to stay under the search API's 1000-result cap. Stars and language come back inline
+2. Each range must return as many unique PRs as its `issueCount` (one retry, then the run fails and keeps yesterday's data); rows are deduplicated by URL (`uniqueByUrl`) within and across ranges
+3. Keeps PRs to repos with at least 100 stars (`MIN_STARS`, via `qualifyingPRs`), newest first
+4. Refuses to publish if the count drops more than 10% from the previous `oss-stats.json` (override with `FORCE=1`, or `force=true` on a manual Build Site run)
+5. Derives `oss-stats.json` via `deriveOssStats`: repos ranked by `stars * sqrt(prCount)`, top 8 displayed; the file also records the rule (`minStars`, own repos excluded, all-time) for the GitHub profile README, which reads it from jcosta.tech
 6. Fetches live meta for `PROJECT_REPOS` into `projects.json`
 
-Retries 403/429/5xx and network errors with backoff (honoring Retry-After); writes JSON atomically (tmp file + rename). Requires `GITHUB_TOKEN` for sane rate limits.
+Retries 403/429/5xx and network errors with backoff (honoring Retry-After); writes JSON atomically (tmp file + rename). Requires `GITHUB_TOKEN` (GraphQL search needs auth).
 
 ### `scripts/publish-post.mjs`
 
@@ -130,7 +130,7 @@ Cross-post failures are collected and reported at the end with exit 1 rather tha
 
 ### Cross-post scripts (Python + venv)
 
-`cross-post-substack.py` posts one slug to Substack via `python-substack`, converting markdown to Substack's ProseMirror JSON with `md_to_prosemirror.py` (markdown-it-py token walk). It polls the live post URL first because GitHub Pages takes 30-90s to deploy and Substack fetches the cover from jcosta.tech. `cross-post-backlog.py` drips the whole backlog. Dependencies live in `scripts/requirements.txt`, pinned exactly because `python-substack` handles the session cookie (a compromised auto-upgraded release could exfiltrate it); install into `.venv/` at the repo root with Python >= 3.10 (`python3.12 -m venv .venv && .venv/bin/pip install -r scripts/requirements.txt`). `publish-post.mjs` runs the Substack step only from `.venv/bin/python` and exits before anything ships if it is missing; macOS system `python3` (3.9) is too old for the pins.
+`cross-post-substack.py` posts one slug to Substack via `python-substack`, converting markdown to Substack's ProseMirror JSON with `md_to_prosemirror.py` (markdown-it-py token walk). It polls the live post URL first because GitHub Pages takes 30-90s to deploy and Substack fetches the cover from jcosta.tech. Dependencies live in `scripts/requirements.txt`, pinned exactly because `python-substack` handles the session cookie (a compromised auto-upgraded release could exfiltrate it); install into `.venv/` at the repo root with Python >= 3.10 (`python3.12 -m venv .venv && .venv/bin/pip install -r scripts/requirements.txt`). `publish-post.mjs` runs the Substack step only from `.venv/bin/python` and exits before anything ships if it is missing; macOS system `python3` (3.9) is too old for the pins.
 
 **Two markdown parsers, accepted:** the Node side renders posts with `marked` (the only npm dependency); the Substack path parses the same markdown again with `markdown-it-py`. The ProseMirror conversion needs a token-stream AST and the Substack client is Python, so each runtime keeps its own parser rather than bridging runtimes. Rendering can theoretically diverge between the site and Substack; in practice the posts use a common subset.
 
@@ -138,7 +138,6 @@ Cross-post failures are collected and reported at the end with exit 1 rather tha
 
 - `scripts/optimize-covers.mjs` - converts `assets/covers/*.{png,jpeg,jpg}` to WebP (720px cover + 112px thumb) and writes `cover-meta.json` for every cover. Encodes only covers missing an output plus any slugs named as arguments (`--all` re-encodes everything; `publish-post.mjs` passes its slug). Needs ImageMagick locally; outputs are committed, CI never runs it
 - `scripts/cross-post-devto.mjs` - Dev.to cross-post (single slug or `--all`, `--dry-run`)
-- `scripts/seed-merged-prs.mjs` - one-time seeding of `merged-prs.json`; initial setup only
 
 ### `scripts/lib/` modules
 
@@ -148,13 +147,18 @@ Cross-post failures are collected and reported at the end with exit 1 rather tha
 | `html.mjs` | `escapeHtml` (text nodes + double-quoted attributes) |
 | `xml.mjs` | `escapeXml`, `toRfc822` |
 | `format.mjs` | `formatDate`, `formatISODate`, `formatStars`, `slugifyTag` |
-| `frontmatter.mjs` | `parseFrontmatter` (the YAML subset posts use), `flagIsTrue` (warns on YAML-ish truthy spellings) |
-| `covers.mjs` | `loadCoverMeta`, `webpCover`, `webpThumb` |
+| `frontmatter.mjs` | `parseFrontmatter` (the YAML subset posts use), `flagIsTrue` (warns on YAML-ish truthy spellings), `isPublishable` (not archived, not draft) |
+| `tags.mjs` | `MIN_TAG_POSTS_FOR_INDEX`, `postTagSlugs` (one slug per post, so tag pages and the sitemap count alike) |
+| `covers.mjs` | `loadCoverMeta`, `webpCover`, `webpThumb`, `ogCover` |
+| `image-size.mjs` | `imageSize`, `imageSizeOf` (header-read dimensions for in-post images) |
 | `posts.mjs` | `createRenderer`, `compareDatesDesc`, `computeRelatedPosts`, `shouldPruneDir` |
 | `post-list.mjs` | `renderWritingListHTML`, shared by index POSTS, writing ALL_POSTS, and tag pages |
-| `oss-stats.mjs` | `deriveOssStats` |
+| `oss-stats.mjs` | `MIN_STARS`, `qualifyingPRs`, `uniqueByUrl`, `SPLIT_FROM`, `mergedRanges`, `deriveOssStats` |
 | `sparkline.mjs` | `monthlyCounts`, `buildSparklineSVG` |
 | `projects.mjs` | `PROJECT_REPOS` |
+| `pins.mjs` | `parsePins`, `pinMismatches`, `PY_INSTALLED_VERSIONS` (publish-post checks the venv against `requirements.txt`) |
+| `push-state.mjs` | `commitsAhead`, `unpushedReason`, `strayPostFiles` (publish-post push state from git refs) |
+| `vault-drafts.mjs` | `matchDrafts` (which vault drafts move on publish) |
 
 ## Tests
 

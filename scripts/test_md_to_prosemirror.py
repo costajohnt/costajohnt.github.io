@@ -11,7 +11,6 @@ import contextlib
 import importlib.util
 import io
 import sys
-import tempfile
 import unittest
 from pathlib import Path
 
@@ -185,29 +184,6 @@ class TestLivePostUrl(unittest.TestCase):
         self.assertEqual(url(pub, published, {"slug": "d"}), "https://x.substack.com/p/from-title")
         self.assertEqual(url(pub, {"id": 1}, {"slug": "draft-slug"}), "https://x.substack.com/p/draft-slug")
         self.assertIsNone(url(pub, None, {"id": 1, "slug": None}))
-
-
-class TestBacklogScript(unittest.TestCase):
-    def test_missing_total_exits_nonzero(self):
-        mod = _load_script("cross-post-backlog.py")
-
-        class FakeApi:
-            def get_published_posts(self, offset, limit):
-                return {"posts": []}  # no "total" key
-
-        with self.assertRaises(SystemExit) as ctx:
-            mod.get_existing_substack_titles(FakeApi())
-        self.assertEqual(ctx.exception.code, 1)
-
-    def test_load_all_posts_skips_drafts_and_archived(self):
-        mod = _load_script("cross-post-backlog.py")
-        with tempfile.TemporaryDirectory() as tmp:
-            posts = Path(tmp)
-            (posts / "live.md").write_text("---\ntitle: Live\ndate: 2026-01-02\n---\nbody\n")
-            (posts / "draft.md").write_text("---\ntitle: Draft\ndate: 2026-01-03\ndraft: true\n---\nbody\n")
-            (posts / "old.md").write_text("---\ntitle: Old\ndate: 2026-01-01\narchived: true\n---\nbody\n")
-            mod.POSTS_DIR = posts
-            self.assertEqual([p["slug"] for p in mod.load_all_posts()], ["live"])
 
 
 if __name__ == "__main__":
