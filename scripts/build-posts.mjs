@@ -18,6 +18,7 @@ import { formatDate, formatISODate, slugifyTag } from './lib/format.mjs';
 import { loadCoverMeta, webpCover, webpThumb, ogCover } from './lib/covers.mjs';
 import { createRenderer, compareDatesDesc, computeRelatedPosts, shouldPruneDir } from './lib/posts.mjs';
 import { renderWritingListHTML } from './lib/post-list.mjs';
+import { MIN_TAG_POSTS_FOR_INDEX, postTagSlugs } from './lib/tags.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
@@ -131,12 +132,6 @@ function generateRelatedPostsHTML(relatedPosts) {
 }
 
 // ── Tag pages ───────────────────────────────────────────────────────
-
-// Tag pages listing fewer than this many posts are thin pages: they compete
-// with the posts themselves in search and eat crawl budget. Keep them
-// reachable for readers, but out of the index and out of sitemap.xml
-// (scripts/generate-feed.mjs applies the same threshold).
-const MIN_TAG_POSTS_FOR_INDEX = 3;
 
 function buildTagPageHTML(tag, posts) {
   const slug = slugifyTag(tag);
@@ -252,7 +247,10 @@ function buildPostHTML(meta, bodyHTML, slug, relatedPosts = []) {
   // Dimensions are only known for the generated share-card variant and the
   // default card; an unoptimized cover goes out without them.
   const ogSize = ogVariant || (cover ? null : SOCIAL_CARD);
-  const modifiedDate = meta.updated ? formatISODate(meta.updated) : isoDate;
+  // `updated:` only counts when later than `date:` (same rule as the sitemap
+  // lastmod), so a stale leftover never puts dateModified before datePublished.
+  const updatedISO = meta.updated ? formatISODate(meta.updated) : '';
+  const modifiedDate = updatedISO > isoDate ? updatedISO : isoDate;
 
   // Serve the 720px WebP variant when one exists (og:image uses the
   // 1200px JPEG variant instead; some crawlers skip WebP). width/height prevent
@@ -274,8 +272,8 @@ function buildPostHTML(meta, bodyHTML, slug, relatedPosts = []) {
 
   const SEP = '<span class="post-meta-sep">&middot;</span>';
   // Only show "Updated" when it is later than the publication date.
-  const updatedHTML = meta.updated && formatISODate(meta.updated) > isoDate
-    ? `<span class="post-updated">Updated <time datetime="${formatISODate(meta.updated)}">${formatDate(meta.updated)}</time></span>`
+  const updatedHTML = updatedISO > isoDate
+    ? `<span class="post-updated">Updated <time datetime="${updatedISO}">${formatDate(updatedISO)}</time></span>`
     : '';
   const metaHTML = [
     '<a class="post-author" href="/about.html" rel="author">John Costa</a>',
@@ -296,7 +294,7 @@ function buildPostHTML(meta, bodyHTML, slug, relatedPosts = []) {
     description: seoDescription,
     image: coverUrl,
     datePublished: isoDate,
-    // `updated:` frontmatter overrides; defaults to the publication date
+    // a later `updated:` overrides; defaults to the publication date
     dateModified: modifiedDate,
     author: PERSON_REF,
     publisher: PERSON_REF,
@@ -439,7 +437,7 @@ function buildPosts() {
     slug: p.slug,
     title: (p.meta.title || '').trim(),
     subtitle: p.meta.subtitle || '',
-    date: formatISODate(p.meta.date || ''),
+    date: p.meta.date ? formatISODate(p.meta.date) : '',
     readTime: p.meta.readTime ? `${p.meta.readTime} min` : '',
     url: `/writing/${p.slug}/`,
     coverImage: p.meta.cover || '',
@@ -467,32 +465,17 @@ function buildPosts() {
 
   // Tag landing pages: /writing/tags/<tag>/ listing visible posts.
   const TAGS_DIR = join(WRITING_DIR, 'tags');
-  const tagMap = new Map();
+  // Spellings that collide on the same slug merge (first spelling wins), and
+  // each post counts once per slug, the same rule the sitemap uses.
+  const tagsBySlug = new Map();
   for (const p of postsMeta) {
     if (p.archived || p.draft) continue;
-    for (const t of p.tags || []) {
-      const key = String(t).trim();
-      if (!key) continue;
-      if (!tagMap.has(key)) tagMap.set(key, []);
-      tagMap.get(key).push(p);
+    for (const [slug, tag] of postTagSlugs(p.tags)) {
+      if (!tagsBySlug.has(slug)) tagsBySlug.set(slug, { tag, posts: [] });
+      tagsBySlug.get(slug).posts.push(p);
     }
   }
-  // Merge spellings that collide on the same slug (first spelling wins,
-  // posts merged) so tag pages and tags.json agree on names and counts.
-  const tagsBySlug = new Map();
-  for (const [tag, posts] of tagMap) {
-    const slug = slugifyTag(tag);
-    if (!slug) continue;
-    if (!tagsBySlug.has(slug)) tagsBySlug.set(slug, { tag, posts: [...posts] });
-    else tagsBySlug.get(slug).posts.push(...posts);
-  }
-  for (const entry of tagsBySlug.values()) {
-    // A post tagged with two spellings of the same tag lands twice in the
-    // merged list; keep the first occurrence per slug.
-    const seen = new Set();
-    entry.posts = entry.posts.filter((p) => !seen.has(p.slug) && !!seen.add(p.slug));
-    entry.posts.sort(compareDatesDesc);
-  }
+  for (const entry of tagsBySlug.values()) entry.posts.sort(compareDatesDesc);
 
   const validTagSlugs = new Set(tagsBySlug.keys());
   for (const [slug, { tag, posts }] of tagsBySlug) {

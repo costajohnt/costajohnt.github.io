@@ -60,6 +60,11 @@ test('never renders x.0k (83950 is 84k, not 84.0k)', () => assert.equal(formatSt
 console.log('\nformatISODate');
 test('passes plain dates through', () => assert.equal(formatISODate('2026-06-08'), '2026-06-08'));
 test('strips time components', () => assert.equal(formatISODate('2026-06-08T10:00:00Z'), '2026-06-08'));
+test('throws on malformed dates, naming the value', () => {
+  for (const bad of ['2026-6-8', '2026-06-08 10:00', '', 'undefined']) {
+    assert.throws(() => formatISODate(bad), new RegExp(`Invalid date "${bad}"`));
+  }
+});
 
 console.log('\nformatDate with time component');
 test('tolerates a time component', () => assert.equal(formatDate('2026-06-08T10:00:00Z'), 'Jun 8, 2026'));

@@ -363,5 +363,35 @@ console.log('\ndraft posts (integration)');
   });
 }
 
+console.log('\nloadCoverMeta');
+{
+  const { loadCoverMeta } = await import('./lib/covers.mjs');
+  const dir = mkdtempSync(join(tmpdir(), 'cover-meta-test-'));
+  try {
+    test('returns {} when cover-meta.json is missing', () => {
+      assert.deepEqual(loadCoverMeta(dir), {});
+    });
+    test('throws on a corrupt cover-meta.json instead of returning {}', () => {
+      mkdirSync(join(dir, 'data'));
+      writeFileSync(join(dir, 'data', 'cover-meta.json'), '<<<<<<< HEAD\n{}\n=======\n{}\n>>>>>>> main\n');
+      assert.throws(() => loadCoverMeta(dir), SyntaxError);
+    });
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+}
+
+console.log('\npostTagSlugs');
+{
+  const { postTagSlugs } = await import('./lib/tags.mjs');
+  test('one entry per slug, first spelling wins, blanks dropped', () => {
+    assert.deepEqual([...postTagSlugs(['AI', 'ai', ' Claude Code ', '  ', 'claude-code'])],
+      [['ai', 'AI'], ['claude-code', 'Claude Code']]);
+  });
+  test('tolerates a missing tags list', () => {
+    assert.equal(postTagSlugs(undefined).size, 0);
+  });
+}
+
 console.log(`\n${passed} passed, ${failed} failed`);
 if (failed > 0) process.exit(1);

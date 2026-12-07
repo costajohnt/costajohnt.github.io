@@ -2,11 +2,15 @@
  * Shared display formatting for dates and star counts.
  */
 
-/** "2026-06-08" or "2026-06-08T10:00:00Z" → "2026-06-08" */
+/** "2026-06-08" or "2026-06-08T10:00:00Z" → "2026-06-08". Throws on any
+ * other shape ("2026-6-8", "2026-06-08 10:00") so a frontmatter typo fails the
+ * build instead of shipping "Invalid Date" into the feed and sitemap. */
 export function formatISODate(dateStr) {
   const str = String(dateStr);
-  if (/^\d{4}-\d{2}-\d{2}$/.test(str)) return str;
-  return str.split('T')[0];
+  if (!/^\d{4}-\d{2}-\d{2}(T|$)/.test(str)) {
+    throw new Error(`Invalid date "${str}": expected YYYY-MM-DD or an ISO timestamp`);
+  }
+  return str.slice(0, 10);
 }
 
 /** "2026-06-08" (time component tolerated) → "Jun 8, 2026" */
