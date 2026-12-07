@@ -138,6 +138,12 @@ function main() {
   // so a partially failed publish never looks like a clean run.
   const failures = [];
 
+  // A fresh checkout has no node_modules, and the build used to crash on
+  // `marked` only after the pull and cover steps had already run.
+  if (!existsSync(join(ROOT, 'node_modules', 'marked'))) {
+    if (!run('npm', ['ci'], 'Installing npm dependencies')) process.exit(1);
+  }
+
   // Step 0: Pre-sync with remote to reduce diverged-remote race at push time.
   // The daily build-site workflow pushes between local builds, so pulling
   // first bases the regenerated feed.xml/sitemap.xml on the latest remote state.
