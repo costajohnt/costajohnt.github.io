@@ -5,7 +5,7 @@
     <link>https://jcosta.tech</link>
     <description>Writing on AI-augmented engineering, open source, and building in public.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 20:12:54 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 03:27:55 GMT</lastBuildDate>
     <atom:link href="https://jcosta.tech/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>500 Merged PRs Without Opening an IDE</title>
@@ -149,7 +149,7 @@
       <guid isPermaLink="true">https://jcosta.tech/writing/you-were-never-typing-code/</guid>
       <description>The job was never typing. It was choosing the right pattern and reviewing what ships.</description>
       <pubDate>Sun, 12 Apr 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://jcosta.tech/assets/covers/og/you-were-never-typing-code.jpg" type="image/jpeg" length="104330" />
+      <enclosure url="https://jcosta.tech/assets/covers/og/you-were-never-typing-code.jpg" type="image/jpeg" length="104339" />
     </item>
     <item>
       <title>AI Is Bringing Developers Back to the Terminal. Ink Is Making It Beautiful.</title>
