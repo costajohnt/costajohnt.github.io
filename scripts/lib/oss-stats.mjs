@@ -31,6 +31,27 @@ export function uniqueByUrl(nodes) {
   return [...new Map(nodes.map((n) => [n.url, n])).values()];
 }
 
+// GitHub search returns at most 1000 results per query, and all-time merged PRs
+// pass that in early 2027. Search one range for everything before SPLIT_FROM,
+// one per finished month, and an open-ended one for the current month (UTC).
+// Consecutive inclusive ranges leave no gaps; uniqueByUrl drops any overlap.
+export const SPLIT_FROM = '2026-01';
+
+export function mergedRanges(now = new Date()) {
+  const pad = (n) => String(n).padStart(2, '0');
+  let [y, m] = SPLIT_FROM.split('-').map(Number);
+  const endY = now.getUTCFullYear();
+  const endM = now.getUTCMonth() + 1;
+  const ranges = [`<${SPLIT_FROM}-01`];
+  while (y < endY || (y === endY && m < endM)) {
+    const lastDay = new Date(Date.UTC(y, m, 0)).getUTCDate();
+    ranges.push(`${y}-${pad(m)}-01..${y}-${pad(m)}-${pad(lastDay)}`);
+    if (++m > 12) { m = 1; y++; }
+  }
+  ranges.push(`>=${endY}-${pad(endM)}-01`);
+  return ranges;
+}
+
 export function deriveOssStats(prs) {
   // Group by repo
   const repoMap = new Map();
