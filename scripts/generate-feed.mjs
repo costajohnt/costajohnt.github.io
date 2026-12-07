@@ -22,10 +22,6 @@ const FEED_URL = `${SITE_URL}/feed.xml`;
 const FEED_TITLE = 'John Costa';
 const FEED_DESCRIPTION = 'Writing on AI-augmented engineering, open source, and building in public.';
 
-function slugFromFilename(filename) {
-  return basename(filename, '.md');
-}
-
 function loadPosts() {
   const files = readdirSync(POSTS_DIR).filter(f => f.endsWith('.md'));
   const posts = [];
@@ -39,7 +35,7 @@ function loadPosts() {
     // Drafts are local previews only: out of feed, sitemap, and llms.txt.
     if (flagIsTrue(meta.archived) || flagIsTrue(meta.draft)) continue;
 
-    const slug = slugFromFilename(file);
+    const slug = basename(file, '.md');
     // Validate once here so feed, sitemap, sort, and llms.txt all see YYYY-MM-DD.
     posts.push({
       ...meta,

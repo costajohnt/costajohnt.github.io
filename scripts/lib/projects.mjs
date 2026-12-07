@@ -11,3 +11,17 @@ export const PROJECT_REPOS = [
   'costajohnt/murmur',
   'costajohnt/SoundCompass',
 ];
+
+/**
+ * One entry per repo in `repos` order: fresh meta where the fetch worked,
+ * otherwise the last good entry, so one failed fetch does not blank a card.
+ * Repos dropped from `repos` fall out.
+ */
+export function mergeProjectMeta(repos, previous, fetched) {
+  const out = {};
+  for (const repo of repos) {
+    const meta = fetched[repo] ?? previous?.[repo];
+    if (meta) out[repo] = meta;
+  }
+  return out;
+}

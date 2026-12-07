@@ -7,19 +7,26 @@ import { escapeHtml } from './html.mjs';
 import { formatDate } from './format.mjs';
 import { webpThumb } from './covers.mjs';
 
+/**
+ * Cover thumbnail for a post list item: the webp thumb variant when cover
+ * meta has one, the original cover otherwise, an empty `<cls>-empty` box
+ * when the post has no cover. Shared with build-posts' related posts.
+ */
+export function thumbHTML(coverImage, coverMeta, cls) {
+  if (!coverImage) return `<div class="${cls} ${cls}-empty"></div>`;
+  const v = webpThumb(coverImage, coverMeta);
+  return v
+    ? `<img src="${escapeHtml(v.src)}" alt="" class="${cls}" loading="lazy" width="${v.width}" height="${v.height}">`
+    : `<img src="${escapeHtml(coverImage)}" alt="" class="${cls}" loading="lazy">`;
+}
+
 export function renderWritingListHTML(posts, coverMeta) {
   return posts
     .map((p) => {
-      const thumbVariant = p.coverImage ? webpThumb(p.coverImage, coverMeta) : null;
-      const thumb = p.coverImage
-        ? (thumbVariant
-            ? `          <img src="${escapeHtml(thumbVariant.src)}" alt="" class="writing-thumb" loading="lazy" width="${thumbVariant.width}" height="${thumbVariant.height}">`
-            : `          <img src="${escapeHtml(p.coverImage)}" alt="" class="writing-thumb" loading="lazy">`)
-        : `          <div class="writing-thumb writing-thumb-empty"></div>`;
       return [
         `        <a href="${escapeHtml(p.url)}" class="writing-item">`,
         `          <span class="writing-date">${formatDate(p.date)}</span>`,
-        thumb,
+        `          ${thumbHTML(p.coverImage, coverMeta, 'writing-thumb')}`,
         `          <div>`,
         `            <h3>${escapeHtml(p.title)}</h3>`,
         `            <p class="subtitle">${escapeHtml(p.subtitle)}</p>`,

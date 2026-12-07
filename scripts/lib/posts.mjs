@@ -62,17 +62,18 @@ export function computeRelatedPosts(allPostsMeta, currentSlug, maxRelated = 3) {
 }
 
 /**
- * Prune guard for writing/<name>/ dirs whose source post is gone. Only pages
- * carrying this generator's fingerprint (the canonical link the template
- * always emits) are safe to delete; anything else warrants a loud warning.
+ * Prune guard for writing/<name>/ dirs whose source post is gone (or, with
+ * section 'writing/tags', tag dirs whose tag is gone). Only pages carrying
+ * this generator's fingerprint (the canonical link the template always
+ * emits) are safe to delete; anything else warrants a loud warning.
  *
  * Returns 'delete' | 'keep-warn' | 'skip'. The caller owns the rmSync.
  */
-export function shouldPruneDir(dirPath, name, validSlugs) {
+export function shouldPruneDir(dirPath, name, validSlugs, section = 'writing') {
   if (validSlugs.has(name)) return 'skip';
-  if (name === 'tags') return 'skip'; // tag pages pruned separately
+  if (section === 'writing' && name === 'tags') return 'skip'; // tag pages pruned separately
   const indexPath = join(dirPath, 'index.html');
-  const fingerprint = `<link rel="canonical" href="https://jcosta.tech/writing/${name}/">`;
+  const fingerprint = `<link rel="canonical" href="https://jcosta.tech/${section}/${name}/">`;
   if (!existsSync(indexPath) || !readFileSync(indexPath, 'utf-8').includes(fingerprint)) {
     return 'keep-warn';
   }

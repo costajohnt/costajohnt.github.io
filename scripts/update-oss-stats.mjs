@@ -1,7 +1,7 @@
 import { readFileSync, writeFileSync, existsSync, renameSync, rmSync } from 'fs';
 import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
-import { PROJECT_REPOS } from './lib/projects.mjs';
+import { PROJECT_REPOS, mergeProjectMeta } from './lib/projects.mjs';
 import { deriveOssStats, qualifyingPRs, uniqueByUrl, mergedRanges, MIN_STARS } from './lib/oss-stats.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -174,7 +174,13 @@ async function main() {
   }
   if (Object.keys(projects).length > 0) {
     const projectsPath = join(ROOT, 'data', 'projects.json');
-    writeJsonAtomic(projectsPath, { projects });
+    let previous = {};
+    try {
+      if (existsSync(projectsPath)) previous = JSON.parse(readFileSync(projectsPath, 'utf8')).projects;
+    } catch (err) {
+      console.warn(`Ignoring unreadable ${projectsPath}: ${err.message}`);
+    }
+    writeJsonAtomic(projectsPath, { projects: mergeProjectMeta(PROJECT_REPOS, previous, projects) });
     console.log(`Wrote project meta to ${projectsPath}`);
   } else {
     console.warn('No project meta fetched; keeping existing data/projects.json');
