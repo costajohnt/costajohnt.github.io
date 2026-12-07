@@ -345,20 +345,12 @@ function main() {
   // Step 3: Cross-post to Substack (draft by default, --publish to go live)
   if (!skipSubstack) {
     console.log('\n── Cross-posting to Substack ──');
-
-    if (!process.env.SUBSTACK_COOKIE) {
-      console.log('  Skipping: SUBSTACK_COOKIE not set.');
-    } else {
-      const script = join(ROOT, 'scripts', 'cross-post-substack.py');
-
-      if (existsSync(script)) {
-        const substackArgs = substackPublish ? [script, slug, '--publish'] : [script, slug];
-        const label = substackPublish ? 'Publishing to Substack' : 'Creating Substack draft';
-        if (!run(pythonCmd, substackArgs, label)) failures.push('Substack cross-post');
-      } else {
-        console.log('  Skipping: cross-post-substack.py not found.');
-      }
-    }
+    // The preflight already exited without SUBSTACK_COOKIE and ran this script
+    // (--check-auth), so neither needs re-checking here.
+    const script = join(ROOT, 'scripts', 'cross-post-substack.py');
+    const substackArgs = substackPublish ? [script, slug, '--publish'] : [script, slug];
+    const label = substackPublish ? 'Publishing to Substack' : 'Creating Substack draft';
+    if (!run(pythonCmd, substackArgs, label)) failures.push('Substack cross-post');
   }
 
   // Step 4: Hashnode cross-post was removed 2026-05-14: Hashnode shut down
