@@ -5,8 +5,8 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 501,
-    "repos": "125+",
+    "prsMerged": 500,
+    "repos": "124+",
     "languages": 11
   },
   "contributions": [
@@ -19,7 +19,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "92.7k",
+      "stars": "92.8k",
       "prs": 9
     },
     {
@@ -31,19 +31,19 @@
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "122k",
+      "stars": "122.1k",
       "prs": 3
     },
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "78.1k",
+      "stars": "78.2k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "154.2k"
+      "stars": "154.3k"
     },
     {
       "repo": "Homebrew/brew",
@@ -68,7 +68,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "92.7k",
+      "stars": "92.8k",
       "prs": 9
     },
     {
@@ -80,19 +80,19 @@
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "122k",
+      "stars": "122.1k",
       "prs": 3
     },
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "78.1k",
+      "stars": "78.2k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "154.2k"
+      "stars": "154.3k"
     },
     {
       "repo": "Homebrew/brew",
@@ -111,12 +111,6 @@
       "url": "https://github.com/directus/directus",
       "stars": "38.9k",
       "prs": 8
-    },
-    {
-      "repo": "ChromeDevTools/chrome-devtools-mcp",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars": "61.5k",
-      "prs": 3
     },
     {
       "repo": "DioxusLabs/dioxus",
@@ -172,7 +166,7 @@
     {
       "repo": "actualbudget/actual",
       "url": "https://github.com/actualbudget/actual",
-      "stars": "30.7k",
+      "stars": "30.8k",
       "prs": 4
     },
     {
@@ -201,7 +195,7 @@
     {
       "repo": "apple/container",
       "url": "https://github.com/apple/container",
-      "stars": "52.2k"
+      "stars": "52.3k"
     },
     {
       "repo": "refined-github/refined-github",
@@ -212,7 +206,7 @@
     {
       "repo": "THU-MAIC/OpenMAIC",
       "url": "https://github.com/THU-MAIC/OpenMAIC",
-      "stars": "45.9k"
+      "stars": "46k"
     },
     {
       "repo": "codex-team/editor.js",
@@ -239,18 +233,18 @@
     {
       "repo": "akitaonrails/ai-memory",
       "url": "https://github.com/akitaonrails/ai-memory",
-      "stars": "16.8k",
+      "stars": "16.9k",
       "prs": 6
     },
     {
       "repo": "tailscale/tailscale",
       "url": "https://github.com/tailscale/tailscale",
-      "stars": "40.4k"
+      "stars": "40.5k"
     },
     {
       "repo": "vorssaint/vorssaint-utils",
       "url": "https://github.com/vorssaint/vorssaint-utils",
-      "stars": "37.9k"
+      "stars": "38k"
     },
     {
       "repo": "adobe/react-spectrum",
@@ -278,7 +272,7 @@
     {
       "repo": "Automattic/harper",
       "url": "https://github.com/Automattic/harper",
-      "stars": "18.2k",
+      "stars": "18.3k",
       "prs": 3
     },
     {
@@ -335,7 +329,7 @@
     {
       "repo": "cactus-compute/cactus",
       "url": "https://github.com/cactus-compute/cactus",
-      "stars": "15.1k"
+      "stars": "15.2k"
     },
     {
       "repo": "kopia/kopia",
@@ -457,7 +451,7 @@
     {
       "repo": "agent-sandbox",
       "url": "https://github.com/kubernetes-sigs/agent-sandbox",
-      "stars": "4.8k"
+      "stars": "4.9k"
     },
     {
       "repo": "ruby_llm",
@@ -498,7 +492,7 @@
     {
       "repo": "EchoMuse",
       "url": "https://github.com/wilbowes/EchoMuse",
-      "stars": "1.6k",
+      "stars": "1.7k",
       "prs": 3
     },
     {
@@ -553,7 +547,7 @@
     {
       "repo": "openboxes",
       "url": "https://github.com/openboxes/openboxes",
-      "stars": "939",
+      "stars": "940",
       "prs": 2
     },
     {
@@ -587,13 +581,13 @@
     {
       "repo": "dex",
       "url": "https://github.com/exmergo/dex",
-      "stars": "164",
+      "stars": "165",
       "prs": 27
     },
     {
       "repo": "cve-lite-cli",
       "url": "https://github.com/OWASP/cve-lite-cli",
-      "stars": "815"
+      "stars": "816"
     },
     {
       "repo": "WikiEduDashboard",
@@ -619,7 +613,7 @@
     {
       "repo": "agent-threat-rules",
       "url": "https://github.com/Agent-Threat-Rule/agent-threat-rules",
-      "stars": "448",
+      "stars": "449",
       "prs": 2
     },
     {
@@ -652,7 +646,7 @@
     {
       "repo": "zanadir",
       "url": "https://github.com/MustacheCase/zanadir",
-      "stars": "193",
+      "stars": "194",
       "prs": 6
     },
     {
@@ -693,6 +687,12 @@
       "prs": 2
     },
     {
+      "repo": "egui-charts",
+      "url": "https://github.com/userFRM/egui-charts",
+      "stars": "101",
+      "prs": 6
+    },
+    {
       "repo": "conda-libmamba-solver",
       "url": "https://github.com/conda/conda-libmamba-solver",
       "stars": "245"
@@ -722,12 +722,6 @@
       "repo": "muwire",
       "url": "https://github.com/zlatinb/muwire",
       "stars": "208"
-    },
-    {
-      "repo": "egui-charts",
-      "url": "https://github.com/userFRM/egui-charts",
-      "stars": "101",
-      "prs": 4
     },
     {
       "repo": "mpl",
