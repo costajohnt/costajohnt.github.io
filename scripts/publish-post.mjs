@@ -67,6 +67,17 @@ function run(cmd, args, label) {
 
 const git = (args) => execFileSync('git', args, { cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
 
+// git exits 0 even when re-applying an autostash conflicts, leaving unmerged
+// files that the build and `git add` would ship.
+function exitIfUnmerged() {
+  const unmerged = git(['diff', '--name-only', '--diff-filter=U']).trim();
+  if (!unmerged) return;
+  console.error('  Re-applying local changes after the pull conflicted in:');
+  for (const file of unmerged.split('\n')) console.error(`    ${file}`);
+  console.error('  Resolve them (the changes are also kept in `git stash list`), then re-run.');
+  process.exit(1);
+}
+
 function main() {
   const args = process.argv.slice(2);
   const flags = args.filter((a) => a.startsWith('--'));
@@ -175,15 +186,7 @@ function main() {
       console.error('  Pre-sync failed. Resolve any local changes and re-run.');
       process.exit(1);
     }
-    // git exits 0 even when re-applying the autostash conflicts, leaving
-    // unmerged files that the build and `git add` below would ship.
-    const unmerged = git(['diff', '--name-only', '--diff-filter=U']).trim();
-    if (unmerged) {
-      console.error('  Re-applying local changes after the pull conflicted in:');
-      for (const file of unmerged.split('\n')) console.error(`    ${file}`);
-      console.error('  Resolve them (the changes are also kept in `git stash list`), then re-run.');
-      process.exit(1);
-    }
+    exitIfUnmerged();
   }
 
   // Step 1: Build
@@ -300,6 +303,7 @@ function main() {
           console.error('  Rebase failed. Resolve manually then `git push`.');
           process.exit(1);
         }
+        exitIfUnmerged();
         // Rebuild everything the publish commit touched: -X theirs keeps our copy
         // of any page the remote also changed, which may now be stale.
         if (!run('node', ['scripts/build-posts.mjs'], 'Rebuilding posts post-rebase')) process.exit(1);
