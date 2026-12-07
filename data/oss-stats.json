@@ -5,8 +5,8 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 500,
-    "repos": "124+",
+    "prsMerged": 503,
+    "repos": "125+",
     "languages": 11
   },
   "contributions": [
@@ -113,9 +113,15 @@
       "prs": 8
     },
     {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "stars": "61.7k",
+      "prs": 3
+    },
+    {
       "repo": "DioxusLabs/dioxus",
       "url": "https://github.com/DioxusLabs/dioxus",
-      "stars": "40k",
+      "stars": "40.1k",
       "prs": 7
     },
     {
