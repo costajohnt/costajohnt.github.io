@@ -11,6 +11,10 @@ updates:
     directory: /
     schedule:
       interval: monthly
+  # scripts/requirements.txt is a uv-compiled hashed lock of requirements.in.
+  # Treat a pip PR as a prompt: bump requirements.in and regenerate the lock
+  # with the command at the top of requirements.in rather than merging an
+  # edit that leaves the two files disagreeing.
   - package-ecosystem: pip
     directory: /scripts
     schedule:
