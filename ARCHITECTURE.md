@@ -130,13 +130,13 @@ Cross-post failures are collected and reported at the end with exit 1 rather tha
 
 ### Cross-post scripts (Python + venv)
 
-`cross-post-substack.py` posts one slug to Substack via `python-substack`, converting markdown to Substack's ProseMirror JSON with `md_to_prosemirror.py` (markdown-it-py token walk). It polls the live post URL first because GitHub Pages takes 30-90s to deploy and Substack fetches the cover from jcosta.tech. Dependencies live in `scripts/requirements.txt`, pinned exactly because `python-substack` handles the session cookie (a compromised auto-upgraded release could exfiltrate it); install into `.venv/` at the repo root, which `publish-post.mjs` prefers over system `python3`.
+`cross-post-substack.py` posts one slug to Substack via `python-substack`, converting markdown to Substack's ProseMirror JSON with `md_to_prosemirror.py` (markdown-it-py token walk). It polls the live post URL first because GitHub Pages takes 30-90s to deploy and Substack fetches the cover from jcosta.tech. Dependencies live in `scripts/requirements.txt`, pinned exactly because `python-substack` handles the session cookie (a compromised auto-upgraded release could exfiltrate it); install into `.venv/` at the repo root with Python >= 3.10 (`python3.12 -m venv .venv && .venv/bin/pip install -r scripts/requirements.txt`). `publish-post.mjs` runs the Substack step only from `.venv/bin/python` and exits before anything ships if it is missing; macOS system `python3` (3.9) is too old for the pins.
 
 **Two markdown parsers, accepted:** the Node side renders posts with `marked` (the only npm dependency); the Substack path parses the same markdown again with `markdown-it-py`. The ProseMirror conversion needs a token-stream AST and the Substack client is Python, so each runtime keeps its own parser rather than bridging runtimes. Rendering can theoretically diverge between the site and Substack; in practice the posts use a common subset.
 
 ### Other scripts
 
-- `scripts/optimize-covers.mjs` - converts `assets/covers/*.{png,jpeg,jpg}` to WebP (720px cover + 112px thumb) and writes `cover-meta.json`. Needs ImageMagick locally; outputs are committed, CI never runs it
+- `scripts/optimize-covers.mjs` - converts `assets/covers/*.{png,jpeg,jpg}` to WebP (720px cover + 112px thumb) and writes `cover-meta.json` for every cover. Encodes only covers missing an output plus any slugs named as arguments (`--all` re-encodes everything; `publish-post.mjs` passes its slug). Needs ImageMagick locally; outputs are committed, CI never runs it
 - `scripts/cross-post-devto.mjs` - Dev.to cross-post (single slug or `--all`, `--dry-run`)
 
 ### `scripts/lib/` modules

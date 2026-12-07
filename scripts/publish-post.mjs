@@ -9,6 +9,7 @@
  *   node scripts/publish-post.mjs <slug>                     # build + push + Substack draft
  *   node scripts/publish-post.mjs <slug> --publish           # build + push + Substack publish
  *   node scripts/publish-post.mjs <slug> --cross-post-all    # also post to Dev.to
+ *   node scripts/publish-post.mjs <slug> --devto             # same as --cross-post-all
  *   node scripts/publish-post.mjs <slug> --skip-push         # build only, no git push
  *   node scripts/publish-post.mjs <slug> --skip-substack     # build + push, no Substack
  *
@@ -66,13 +67,34 @@ function run(cmd, args, label) {
 
 const git = (args) => execFileSync('git', args, { cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
 
+// git exits 0 even when re-applying an autostash conflicts, leaving unmerged
+// files that the build and `git add` would ship.
+function exitIfUnmerged() {
+  const unmerged = git(['diff', '--name-only', '--diff-filter=U']).trim();
+  if (!unmerged) return;
+  console.error('  Re-applying local changes after the pull conflicted in:');
+  for (const file of unmerged.split('\n')) console.error(`    ${file}`);
+  console.error('  Resolve them (the changes are also kept in `git stash list`), then re-run.');
+  process.exit(1);
+}
+
 function main() {
   const args = process.argv.slice(2);
   const flags = args.filter((a) => a.startsWith('--'));
   const slug = args.find((a) => !a.startsWith('--'));
+  const usage = 'Usage: node scripts/publish-post.mjs <slug> [--publish] [--skip-push] [--skip-substack] [--cross-post-all | --devto]';
+
+  // A typo like --skip-pus used to be ignored, so the run pushed to main.
+  const known = ['--publish', '--skip-push', '--skip-substack', '--cross-post-all', '--devto'];
+  const unknown = flags.filter((f) => !known.includes(f));
+  if (unknown.length) {
+    console.error(`Unknown flag(s): ${unknown.join(' ')}`);
+    console.error(usage);
+    process.exit(1);
+  }
 
   if (!slug) {
-    console.error('Usage: node scripts/publish-post.mjs <slug> [--publish] [--skip-push] [--skip-substack]');
+    console.error(usage);
     process.exit(1);
   }
 
@@ -106,6 +128,11 @@ function main() {
   console.log(`  Push to GitHub: ${skipPush ? 'no' : 'yes'}`);
   console.log(`  Cross-post to Substack: ${skipSubstack ? 'no' : substackPublish ? 'publish' : 'draft'}`);
 
+  // The Substack scripts run only from the repo venv: every pin in
+  // scripts/requirements.txt needs Python >= 3.10, and macOS system python3 is
+  // 3.9, so a system-python fallback could never pass the pin check.
+  const pythonCmd = join(ROOT, '.venv', 'bin', 'python');
+
   // Check Substack auth before anything ships: an expired cookie used to be
   // found only after the site was already pushed, leaving a half-published post.
   if (!skipSubstack) {
@@ -114,8 +141,12 @@ function main() {
       console.error('  Set it, or re-run with --skip-substack to publish only to jcosta.tech.');
       process.exit(1);
     }
-    const venvPython = join(ROOT, '.venv', 'bin', 'python');
-    const pythonCmd = existsSync(venvPython) ? venvPython : 'python3';
+    if (!existsSync(pythonCmd)) {
+      console.error('\n  .venv/bin/python is missing. Create the venv with any Python >= 3.10 (e.g. Homebrew\'s):');
+      console.error('    python3.12 -m venv .venv && .venv/bin/pip install -r scripts/requirements.txt');
+      console.error('  or re-run with --skip-substack to publish only to jcosta.tech. Nothing was published.');
+      process.exit(1);
+    }
     // CI tests scripts/requirements.txt; the cookie goes through whatever is
     // installed here. Refuse to publish through versions nobody tested.
     const pins = parsePins(readFileSync(join(ROOT, 'scripts', 'requirements.txt'), 'utf8'));
@@ -138,6 +169,12 @@ function main() {
   // so a partially failed publish never looks like a clean run.
   const failures = [];
 
+  // A fresh checkout has no node_modules, and the build used to crash on
+  // `marked` only after the pull and cover steps had already run.
+  if (!existsSync(join(ROOT, 'node_modules', 'marked'))) {
+    if (!run('npm', ['ci'], 'Installing npm dependencies')) process.exit(1);
+  }
+
   // Step 0: Pre-sync with remote to reduce diverged-remote race at push time.
   // The daily build-site workflow pushes between local builds, so pulling
   // first bases the regenerated feed.xml/sitemap.xml on the latest remote state.
@@ -149,6 +186,7 @@ function main() {
       console.error('  Pre-sync failed. Resolve any local changes and re-run.');
       process.exit(1);
     }
+    exitIfUnmerged();
   }
 
   // Step 1: Build
@@ -156,6 +194,8 @@ function main() {
 
   // Covers: regenerate webp variants so a new cover can never ship unoptimized
   // (writing.html/index.html would otherwise lazy-load the full-size PNG).
+  // Only this slug is re-encoded: re-encoding is not byte-stable, and other
+  // posts' outputs would end up modified but never staged.
   const hasMagick = (() => {
     try {
       execFileSync('magick', ['-version'], { stdio: 'ignore' });
@@ -165,7 +205,7 @@ function main() {
     }
   })();
   if (hasMagick) {
-    if (!run('node', ['scripts/optimize-covers.mjs'], 'Optimizing cover images')) process.exit(1);
+    if (!run('node', ['scripts/optimize-covers.mjs', slug], 'Optimizing cover images')) process.exit(1);
   }
   const coverExt = ['png', 'jpeg', 'jpg'].find((ext) =>
     existsSync(join(ROOT, 'assets', 'covers', `${slug}.${ext}`)));
@@ -181,7 +221,7 @@ function main() {
     if (!coverMeta[slug]) {
       console.error(`\n  Cover for "${slug}" has no entry in data/cover-meta.json, so the site`);
       console.error('  would serve the full-size original as a thumbnail. Install ImageMagick');
-      console.error('  (`brew install imagemagick`) and re-run, or run `node scripts/optimize-covers.mjs`.');
+      console.error(`  (\`brew install imagemagick\`) and re-run, or run \`node scripts/optimize-covers.mjs ${slug}\`.`);
       process.exit(1);
     }
   }
@@ -263,6 +303,7 @@ function main() {
           console.error('  Rebase failed. Resolve manually then `git push`.');
           process.exit(1);
         }
+        exitIfUnmerged();
         // Rebuild everything the publish commit touched: -X theirs keeps our copy
         // of any page the remote also changed, which may now be stale.
         if (!run('node', ['scripts/build-posts.mjs'], 'Rebuilding posts post-rebase')) process.exit(1);
@@ -290,35 +331,30 @@ function main() {
       }
       console.log('  Site will be live on jcosta.tech shortly.');
     }
+  }
 
-    // Cross-posts link to jcosta.tech (Substack --publish emails subscribers),
-    // so never send them for a page that is not on the remote.
-    const reason = unpushedReason(git, slug);
-    if (reason) {
-      console.error(`  Not cross-posting: ${reason}. Push manually, then re-run.`);
-      process.exit(1);
+  // Cross-posts link to jcosta.tech (Substack --publish emails subscribers),
+  // so never send them, or file the vault draft as published, for a page that
+  // is not on the remote. Under --skip-push that is the expected build-only run.
+  const reason = unpushedReason(git, slug);
+  if (reason) {
+    if (skipPush) {
+      console.log(`\n── Done (build only): ${reason}, so no cross-posts or vault changes ──\n`);
+      process.exit(0);
     }
+    console.error(`  Not cross-posting: ${reason}. Push manually, then re-run.`);
+    process.exit(1);
   }
 
   // Step 3: Cross-post to Substack (draft by default, --publish to go live)
   if (!skipSubstack) {
     console.log('\n── Cross-posting to Substack ──');
-
-    if (!process.env.SUBSTACK_COOKIE) {
-      console.log('  Skipping: SUBSTACK_COOKIE not set.');
-    } else {
-      const venvPython = join(ROOT, '.venv', 'bin', 'python');
-      const pythonCmd = existsSync(venvPython) ? venvPython : 'python3';
-      const script = join(ROOT, 'scripts', 'cross-post-substack.py');
-
-      if (existsSync(script)) {
-        const substackArgs = substackPublish ? [script, slug, '--publish'] : [script, slug];
-        const label = substackPublish ? 'Publishing to Substack' : 'Creating Substack draft';
-        if (!run(pythonCmd, substackArgs, label)) failures.push('Substack cross-post');
-      } else {
-        console.log('  Skipping: cross-post-substack.py not found.');
-      }
-    }
+    // The preflight already exited without SUBSTACK_COOKIE and ran this script
+    // (--check-auth), so neither needs re-checking here.
+    const script = join(ROOT, 'scripts', 'cross-post-substack.py');
+    const substackArgs = substackPublish ? [script, slug, '--publish'] : [script, slug];
+    const label = substackPublish ? 'Publishing to Substack' : 'Creating Substack draft';
+    if (!run(pythonCmd, substackArgs, label)) failures.push('Substack cross-post');
   }
 
   // Step 4: Hashnode cross-post was removed 2026-05-14: Hashnode shut down

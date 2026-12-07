@@ -240,6 +240,14 @@ test('mergedRanges covers all time with no gaps: before 2026, each finished mont
   assert.deepEqual(y27.slice(-2), ['2026-12-01..2026-12-31', '>=2027-01-01']);
 });
 
+test('publish-post exits 1 on an unknown flag before doing anything', () => {
+  // A typo like --skip-pus used to be ignored, so the run pushed to main.
+  assert.throws(
+    () => execFileSync('node', [join(ROOT, 'scripts', 'publish-post.mjs'), 'no-such-slug', '--skip-pus'], { stdio: 'pipe' }),
+    (err) => err.status === 1 && /Unknown flag\(s\): --skip-pus/.test(err.stderr.toString()),
+  );
+});
+
 console.log('\nrenderWritingListHTML');
 test('renders a writing-item per post, escaped, with empty-thumb fallback', () => {
   const html = renderWritingListHTML([

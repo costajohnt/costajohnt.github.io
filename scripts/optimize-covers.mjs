@@ -11,7 +11,14 @@
  * Requires ImageMagick (`magick`) locally. Run when adding or changing a
  * cover, then commit the outputs; CI never needs the tooling.
  *
- * Usage: node scripts/optimize-covers.mjs
+ * Re-encoding is not byte-stable, so by default only covers missing an output
+ * are encoded; the rest keep their committed files. cover-meta.json is always
+ * rewritten for every cover.
+ *
+ * Usage:
+ *   node scripts/optimize-covers.mjs            # encode covers with missing outputs
+ *   node scripts/optimize-covers.mjs <slug>...  # also re-encode these (changed covers)
+ *   node scripts/optimize-covers.mjs --all      # re-encode every cover
  */
 
 import { readdirSync, mkdirSync, writeFileSync, existsSync } from 'fs';
@@ -36,6 +43,9 @@ function dims(path) {
 }
 
 function main() {
+  const args = process.argv.slice(2);
+  const all = args.includes('--all');
+  const slugs = new Set(args.filter((a) => !a.startsWith('--')));
   const sources = readdirSync(COVERS_DIR).filter((f) => /\.(png|jpe?g)$/i.test(f));
   if (sources.length === 0) {
     console.error('No cover images found.');
@@ -52,12 +62,15 @@ function main() {
     const thumb = join(OUT_DIR, `${name}-thumb.webp`);
     const og = join(OG_DIR, `${name}.jpg`);
 
-    // ">" only shrinks, never upscales
-    magick([src, '-resize', '720x>', '-quality', '82', cover]);
-    magick([src, '-resize', '112x>', '-quality', '80', thumb]);
-    // Share cards: JPEG because some crawlers still skip WebP, and the
-    // originals run to 6MB, past X's card image limit.
-    magick([src, '-resize', '1200x>', '-background', 'white', '-flatten', '-strip', '-quality', '82', og]);
+    // A cover with a missing output is always encoded: dims() below needs all three.
+    if (all || slugs.has(name) || ![cover, thumb, og].every(existsSync)) {
+      // ">" only shrinks, never upscales
+      magick([src, '-resize', '720x>', '-quality', '82', cover]);
+      magick([src, '-resize', '112x>', '-quality', '80', thumb]);
+      // Share cards: JPEG because some crawlers still skip WebP, and the
+      // originals run to 6MB, past X's card image limit.
+      magick([src, '-resize', '1200x>', '-background', 'white', '-flatten', '-strip', '-quality', '82', og]);
+    }
 
     const c = dims(cover);
     const t = dims(thumb);
