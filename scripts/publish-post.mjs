@@ -257,10 +257,15 @@ function main() {
         // generated files, then regenerate so feed.xml/sitemap.xml reflect the
         // merged state.
         console.log('\n  Push rejected. Pulling latest with rebase (taking our changes on conflicts)...');
-        if (!run('git', ['pull', '--rebase', '-X', 'theirs'], 'Pulling and rebasing')) {
+        // --autostash: the tree is dirty here (regenerated covers and the like
+        // that this publish never stages), and a plain rebase refuses to start.
+        if (!run('git', ['pull', '--rebase', '--autostash', '-X', 'theirs'], 'Pulling and rebasing')) {
           console.error('  Rebase failed. Resolve manually then `git push`.');
           process.exit(1);
         }
+        // Rebuild everything the publish commit touched: -X theirs keeps our copy
+        // of any page the remote also changed, which may now be stale.
+        if (!run('node', ['scripts/build-posts.mjs'], 'Rebuilding posts post-rebase')) process.exit(1);
         if (!run('node', ['scripts/generate-feed.mjs'], 'Regenerating feed post-rebase')) process.exit(1);
         if (!run('node', ['scripts/embed-data.mjs'], 'Re-embedding data post-rebase')) process.exit(1);
         // Re-gate: the rebase merged remote commits and -X theirs auto-resolved
@@ -268,18 +273,15 @@ function main() {
         if (!run('npm', ['test'], 'Re-running tests post-rebase')) {
           process.exit(1);
         }
-        const hasDrift = (() => {
-          try {
-            execFileSync('git', ['diff', '--quiet'], { cwd: ROOT });
-            return false;
-          } catch {
-            return true;
-          }
-        })();
-        if (hasDrift) {
-          if (!run('git', ['add', 'feed.xml', 'llms.txt', 'llms-full.txt', 'sitemap.xml', 'index.html', 'writing.html', 'contributions.html', 'about.html', 'now.html', 'contact.html', 'testimonials.html', '404.html', 'data/'], 'Staging post-rebase regen')) process.exit(1);
-          if (!run('git', ['commit', '-m', `${commitMsg} (post-rebase regen)`], 'Committing regen')) process.exit(1);
+        if (!run('git', ['add', 'writing/', 'feed.xml', 'llms.txt', 'llms-full.txt', 'sitemap.xml', 'index.html', 'writing.html', 'contributions.html', 'about.html', 'now.html', 'contact.html', 'testimonials.html', '404.html', 'data/'], 'Staging post-rebase regen')) process.exit(1);
+        // Commit only what was staged; unrelated dirt in the tree is not ours.
+        let staged = false;
+        try {
+          execFileSync('git', ['diff', '--staged', '--quiet'], { cwd: ROOT });
+        } catch {
+          staged = true;
         }
+        if (staged && !run('git', ['commit', '-m', `${commitMsg} (post-rebase regen)`], 'Committing regen')) process.exit(1);
         pushed = run('git', ['push'], 'Retry push');
         if (!pushed) {
           console.error('  Retry push failed. Resolve manually.');
