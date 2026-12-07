@@ -439,7 +439,7 @@ function buildPosts() {
     slug: p.slug,
     title: (p.meta.title || '').trim(),
     subtitle: p.meta.subtitle || '',
-    date: formatISODate(p.meta.date || ''),
+    date: p.meta.date ? formatISODate(p.meta.date) : '',
     readTime: p.meta.readTime ? `${p.meta.readTime} min` : '',
     url: `/writing/${p.slug}/`,
     coverImage: p.meta.cover || '',

@@ -40,7 +40,13 @@ function loadPosts() {
     if (flagIsTrue(meta.archived) || flagIsTrue(meta.draft)) continue;
 
     const slug = slugFromFilename(file);
-    posts.push({ ...meta, slug });
+    // Validate once here so feed, sitemap, sort, and llms.txt all see YYYY-MM-DD.
+    posts.push({
+      ...meta,
+      slug,
+      date: formatISODate(meta.date),
+      updated: meta.updated ? formatISODate(meta.updated) : null,
+    });
   }
 
   // Sort by date descending
