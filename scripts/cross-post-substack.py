@@ -217,6 +217,22 @@ def cover_url_of(fm_post):
     return f"https://jcosta.tech{cover}" if cover.startswith("/") else cover
 
 
+def live_post_url(pub_url, *responses):
+    """URL of a published post, from Substack's own response data.
+
+    Substack derives the post slug from the title, so a URL built from the
+    site slug 404s. Checks each response in order (publish response first,
+    then the draft) for canonical_url, then slug. None when none has either.
+    """
+    for data in responses:
+        if isinstance(data, dict):
+            if data.get("canonical_url"):
+                return data["canonical_url"]
+            if data.get("slug"):
+                return f"{pub_url}/p/{data['slug']}"
+    return None
+
+
 def create_draft(api, slug, fm_post):
     """Create a draft on Substack and return the draft info."""
     post, tags = build_substack_post(api, slug, fm_post)
@@ -343,8 +359,9 @@ def main():
                 print("Error: existing draft has no id; publish it manually in Substack.", file=sys.stderr)
                 sys.exit(1)
             api.prepublish_draft(draft_id)
-            api.publish_draft(draft_id)
-            print(f"\nPublished existing draft. View at: {pub_url}/p/{args.slug}")
+            published = api.publish_draft(draft_id)
+            url = live_post_url(pub_url, published, item) or f"{pub_url}/publish/post/{draft_id}"
+            print(f"\nPublished existing draft. View at: {url}")
             print("  Note: if the earlier run died mid-draft, cover/SEO/tags may be missing; verify in Substack.")
             return
         print(f'\nSkipping: a Substack draft titled "{title}" already exists.')
@@ -368,8 +385,9 @@ def main():
 
     if args.publish:
         api.prepublish_draft(draft_id)
-        api.publish_draft(draft_id)
-        print(f"\nPublished! View at: {pub_url}/p/{args.slug}")
+        published = api.publish_draft(draft_id)
+        url = live_post_url(pub_url, published, draft) or f"{pub_url}/publish/post/{draft_id}"
+        print(f"\nPublished! View at: {url}")
     else:
         print(f"\nDraft created! Edit at: {pub_url}/publish/post/{draft_id}")
         print("Review the draft in Substack and click Publish when ready.")
