@@ -4,7 +4,11 @@
  * cookie through a drifted .venv is testing one thing and shipping another.
  */
 
-/** Parse `name==version` lines; comments, blanks, and unpinned lines are ignored. */
+/**
+ * Parse `name==version` lines, including the hashed lock's `name==version \`
+ * form. Comments (`# via ...`), blanks, `--hash=` continuation lines, and
+ * unpinned lines are ignored.
+ */
 export function parsePins(requirementsText) {
   const pins = {};
   for (const line of requirementsText.split('\n')) {

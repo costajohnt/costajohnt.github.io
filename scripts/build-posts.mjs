@@ -15,9 +15,9 @@ import { marked } from 'marked';
 import { parseFrontmatter, flagIsTrue } from './lib/frontmatter.mjs';
 import { escapeHtml } from './lib/html.mjs';
 import { formatDate, formatISODate, slugifyTag } from './lib/format.mjs';
-import { loadCoverMeta, webpCover, webpThumb, ogCover } from './lib/covers.mjs';
+import { loadCoverMeta, webpCover, ogCover } from './lib/covers.mjs';
 import { createRenderer, compareDatesDesc, computeRelatedPosts, shouldPruneDir } from './lib/posts.mjs';
-import { renderWritingListHTML } from './lib/post-list.mjs';
+import { renderWritingListHTML, thumbHTML } from './lib/post-list.mjs';
 import { MIN_TAG_POSTS_FOR_INDEX, postTagSlugs } from './lib/tags.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -92,27 +92,15 @@ marked.setOptions({
   breaks: false,
 });
 
-// ── Helpers ─────────────────────────────────────────────────────────
-
-function slugFromFilename(filename) {
-  return basename(filename, '.md');
-}
-
 // ── Related posts ──────────────────────────────────────────────────
 
 function generateRelatedPostsHTML(relatedPosts) {
   if (relatedPosts.length === 0) return '';
 
   const items = relatedPosts.map(p => {
-    const thumbVariant = p.coverImage ? webpThumb(p.coverImage, COVER_META) : null;
-    const thumb = p.coverImage
-      ? (thumbVariant
-          ? `<img src="${escapeHtml(thumbVariant.src)}" alt="" class="related-post-thumb" loading="lazy" width="${thumbVariant.width}" height="${thumbVariant.height}">`
-          : `<img src="${escapeHtml(p.coverImage)}" alt="" class="related-post-thumb" loading="lazy">`)
-      : `<div class="related-post-thumb related-post-thumb-empty"></div>`;
     return [
       `          <a href="${escapeHtml(p.url)}" class="related-post-item">`,
-      `            ${thumb}`,
+      `            ${thumbHTML(p.coverImage, COVER_META, 'related-post-thumb')}`,
       `            <div>`,
       `              <h3>${escapeHtml(p.title)}</h3>`,
       `              <span class="related-post-time">${escapeHtml(p.readTime)}</span>`,
@@ -424,7 +412,7 @@ function buildPosts() {
   // First pass: parse all posts and collect metadata (needed for related posts)
   const allPosts = [];
   for (const file of files) {
-    const slug = slugFromFilename(file);
+    const slug = basename(file, '.md');
     const raw = readFileSync(join(POSTS_DIR, file), 'utf-8');
     const { meta, content } = parseFrontmatter(raw);
     const bodyHTML = marked(content);
@@ -523,11 +511,11 @@ function buildPosts() {
   // Prune tag pages whose tag disappeared from every visible post.
   if (existsSync(TAGS_DIR)) {
     for (const entry of readdirSync(TAGS_DIR, { withFileTypes: true })) {
-      if (!entry.isDirectory() || validTagSlugs.has(entry.name)) continue;
+      if (!entry.isDirectory()) continue;
       const dir = join(TAGS_DIR, entry.name);
-      const indexPath = join(dir, 'index.html');
-      const fingerprint = `<link rel="canonical" href="https://jcosta.tech/writing/tags/${entry.name}/">`;
-      if (!existsSync(indexPath) || !readFileSync(indexPath, 'utf-8').includes(fingerprint)) {
+      const decision = shouldPruneDir(dir, entry.name, validTagSlugs, 'writing/tags');
+      if (decision === 'skip') continue;
+      if (decision === 'keep-warn') {
         console.warn(`  warning: writing/tags/${entry.name}/ doesn't look generated; leaving it alone`);
         continue;
       }
