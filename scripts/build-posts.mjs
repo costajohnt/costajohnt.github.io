@@ -511,11 +511,11 @@ function buildPosts() {
   // Prune tag pages whose tag disappeared from every visible post.
   if (existsSync(TAGS_DIR)) {
     for (const entry of readdirSync(TAGS_DIR, { withFileTypes: true })) {
-      if (!entry.isDirectory() || validTagSlugs.has(entry.name)) continue;
+      if (!entry.isDirectory()) continue;
       const dir = join(TAGS_DIR, entry.name);
-      const indexPath = join(dir, 'index.html');
-      const fingerprint = `<link rel="canonical" href="https://jcosta.tech/writing/tags/${entry.name}/">`;
-      if (!existsSync(indexPath) || !readFileSync(indexPath, 'utf-8').includes(fingerprint)) {
+      const decision = shouldPruneDir(dir, entry.name, validTagSlugs, 'writing/tags');
+      if (decision === 'skip') continue;
+      if (decision === 'keep-warn') {
         console.warn(`  warning: writing/tags/${entry.name}/ doesn't look generated; leaving it alone`);
         continue;
       }

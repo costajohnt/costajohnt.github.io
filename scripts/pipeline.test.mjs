@@ -60,6 +60,21 @@ test('skips names in validSlugs', () => {
 test('skips the tags dir', () => {
   assert.equal(shouldPruneDir(join(TMP, 'tags'), 'tags', new Set()), 'skip');
 });
+test('tag dirs: deletes on the tag-page fingerprint, keep-warns on a post fingerprint, skips live tags', () => {
+  const tagsDir = join(TMP, 'tags-section');
+  mkdirSync(join(tagsDir, 'old-tag'), { recursive: true });
+  writeFileSync(join(tagsDir, 'old-tag', 'index.html'),
+    '<link rel="canonical" href="https://jcosta.tech/writing/tags/old-tag/">');
+  assert.equal(shouldPruneDir(join(tagsDir, 'old-tag'), 'old-tag', new Set(), 'writing/tags'), 'delete');
+  mkdirSync(join(tagsDir, 'odd'));
+  writeFileSync(join(tagsDir, 'odd', 'index.html'), '<link rel="canonical" href="https://jcosta.tech/writing/odd/">');
+  assert.equal(shouldPruneDir(join(tagsDir, 'odd'), 'odd', new Set(), 'writing/tags'), 'keep-warn');
+  assert.equal(shouldPruneDir(join(tagsDir, 'ai'), 'ai', new Set(['ai']), 'writing/tags'), 'skip');
+  // A tag literally named "tags" is a real tag page, not the tags root.
+  mkdirSync(join(tagsDir, 'tags'));
+  writeFileSync(join(tagsDir, 'tags', 'index.html'), '<link rel="canonical" href="https://jcosta.tech/writing/tags/tags/">');
+  assert.equal(shouldPruneDir(join(tagsDir, 'tags'), 'tags', new Set(), 'writing/tags'), 'delete');
+});
 rmSync(TMP, { recursive: true, force: true });
 
 console.log('\nmarkdown renderer');
