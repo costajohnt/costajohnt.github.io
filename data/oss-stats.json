@@ -43,7 +43,7 @@
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "154.6k"
+      "stars": "154.7k"
     },
     {
       "repo": "Homebrew/brew",
@@ -92,7 +92,7 @@
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "154.6k"
+      "stars": "154.7k"
     },
     {
       "repo": "Homebrew/brew",
@@ -188,15 +188,15 @@
       "prs": 5
     },
     {
+      "repo": "prettier/prettier",
+      "url": "https://github.com/prettier/prettier",
+      "stars": "52.8k"
+    },
+    {
       "repo": "EveryInc/compound-engineering-plugin",
       "url": "https://github.com/EveryInc/compound-engineering-plugin",
       "stars": "26.4k",
       "prs": 4
-    },
-    {
-      "repo": "prettier/prettier",
-      "url": "https://github.com/prettier/prettier",
-      "stars": "52.7k"
     },
     {
       "repo": "apple/container",
