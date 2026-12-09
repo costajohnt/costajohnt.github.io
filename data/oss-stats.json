@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 506,
+    "prsMerged": 507,
     "repos": "126+",
     "languages": 11
   },
@@ -37,7 +37,7 @@
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "78.5k",
+      "stars": "78.6k",
       "prs": 5
     },
     {
@@ -86,7 +86,7 @@
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "78.5k",
+      "stars": "78.6k",
       "prs": 5
     },
     {
@@ -115,7 +115,7 @@
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars": "62.4k",
+      "stars": "62.6k",
       "prs": 3
     },
     {
@@ -465,6 +465,12 @@
       "stars": "4.5k"
     },
     {
+      "repo": "grails-core",
+      "url": "https://github.com/apache/grails-core",
+      "stars": "2.9k",
+      "prs": 2
+    },
+    {
       "repo": "Terasology",
       "url": "https://github.com/MovingBlocks/Terasology",
       "stars": "3.9k"
@@ -484,11 +490,6 @@
       "repo": "nextflow",
       "url": "https://github.com/nextflow-io/nextflow",
       "stars": "3.6k"
-    },
-    {
-      "repo": "grails-core",
-      "url": "https://github.com/apache/grails-core",
-      "stars": "2.9k"
     },
     {
       "repo": "awesome-claude-code-toolkit",
@@ -619,7 +620,7 @@
     {
       "repo": "default",
       "url": "https://github.com/hacs/default",
-      "stars": "675"
+      "stars": "676"
     },
     {
       "repo": "agent-threat-rules",
@@ -700,7 +701,7 @@
     {
       "repo": "egui-charts",
       "url": "https://github.com/userFRM/egui-charts",
-      "stars": "102",
+      "stars": "103",
       "prs": 6
     },
     {
