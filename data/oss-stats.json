@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 507,
+    "prsMerged": 508,
     "repos": "126+",
     "languages": 11
   },
@@ -115,7 +115,7 @@
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars": "62.6k",
+      "stars": "62.7k",
       "prs": 3
     },
     {
@@ -160,7 +160,7 @@
     {
       "repo": "longbridge/gpui-kit",
       "url": "https://github.com/longbridge/gpui-kit",
-      "stars": "22.1k",
+      "stars": "22.2k",
       "prs": 9
     },
     {
@@ -206,7 +206,7 @@
     {
       "repo": "THU-MAIC/OpenMAIC",
       "url": "https://github.com/THU-MAIC/OpenMAIC",
-      "stars": "46.4k"
+      "stars": "46.5k"
     },
     {
       "repo": "refined-github/refined-github",
@@ -567,7 +567,7 @@
       "repo": "hostedgpt",
       "url": "https://github.com/AllYourBot/hostedgpt",
       "stars": "514",
-      "prs": 4
+      "prs": 5
     },
     {
       "repo": "crossfyre-toolchain",
@@ -583,7 +583,7 @@
     {
       "repo": "meshery.io",
       "url": "https://github.com/meshery/meshery.io",
-      "stars": "928"
+      "stars": "927"
     },
     {
       "repo": "dex",
