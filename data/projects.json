@@ -1,20 +1,20 @@
 {
   "projects": {
     "costajohnt/oss-autopilot": {
-      "stars": 31,
-      "pushedAt": "2026-12-06"
+      "stars": 32,
+      "pushedAt": "2026-12-09"
     },
     "costajohnt/rbcop": {
       "stars": 13,
-      "pushedAt": "2026-12-07"
+      "pushedAt": "2026-12-08"
     },
     "costajohnt/groovyfmt": {
-      "stars": 2,
+      "stars": 3,
       "pushedAt": "2026-11-23"
     },
     "costajohnt/fleetview": {
       "stars": 2,
-      "pushedAt": "2026-12-02"
+      "pushedAt": "2026-12-08"
     },
     "costajohnt/murmur": {
       "stars": 0,
@@ -22,7 +22,7 @@
     },
     "costajohnt/SoundCompass": {
       "stars": 2,
-      "pushedAt": "2026-11-29"
+      "pushedAt": "2026-12-08"
     }
   }
 }
