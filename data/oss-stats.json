@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 508,
+    "prsMerged": 509,
     "repos": "126+",
     "languages": 11
   },
@@ -19,7 +19,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "93.1k",
+      "stars": "93.2k",
       "prs": 9
     },
     {
@@ -68,7 +68,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "93.1k",
+      "stars": "93.2k",
       "prs": 9
     },
     {
@@ -250,7 +250,7 @@
     {
       "repo": "vorssaint/vorssaint-utils",
       "url": "https://github.com/vorssaint/vorssaint-utils",
-      "stars": "38.2k"
+      "stars": "38.3k"
     },
     {
       "repo": "adobe/react-spectrum",
@@ -492,6 +492,12 @@
       "stars": "3.6k"
     },
     {
+      "repo": "core",
+      "url": "https://github.com/openremote/core",
+      "stars": "2.2k",
+      "prs": 2
+    },
+    {
       "repo": "awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
       "stars": "2.9k"
@@ -506,11 +512,6 @@
       "repo": "hocuspocus",
       "url": "https://github.com/ueberdosis/hocuspocus",
       "stars": "2.7k"
-    },
-    {
-      "repo": "core",
-      "url": "https://github.com/openremote/core",
-      "stars": "2.2k"
     },
     {
       "repo": "ttt",
