@@ -31,19 +31,19 @@
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "122.6k",
+      "stars": "122.7k",
       "prs": 3
     },
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "79k",
+      "stars": "79.1k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "155.2k"
+      "stars": "155.3k"
     },
     {
       "repo": "Homebrew/brew",
@@ -80,19 +80,19 @@
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "122.6k",
+      "stars": "122.7k",
       "prs": 3
     },
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "79k",
+      "stars": "79.1k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "155.2k"
+      "stars": "155.3k"
     },
     {
       "repo": "Homebrew/brew",
@@ -115,7 +115,7 @@
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars": "63.4k",
+      "stars": "63.5k",
       "prs": 3
     },
     {
@@ -206,7 +206,7 @@
     {
       "repo": "THU-MAIC/OpenMAIC",
       "url": "https://github.com/THU-MAIC/OpenMAIC",
-      "stars": "46.9k"
+      "stars": "47k"
     },
     {
       "repo": "refined-github/refined-github",
@@ -250,7 +250,7 @@
     {
       "repo": "vorssaint/vorssaint-utils",
       "url": "https://github.com/vorssaint/vorssaint-utils",
-      "stars": "38.5k"
+      "stars": "38.6k"
     },
     {
       "repo": "adobe/react-spectrum",
@@ -261,7 +261,7 @@
     {
       "repo": "Twigpine/openclaude",
       "url": "https://github.com/Twigpine/openclaude",
-      "stars": "34.7k"
+      "stars": "34.8k"
     },
     {
       "repo": "yorukot/superfile",
@@ -362,7 +362,7 @@
     {
       "repo": "rust-lang/rust-clippy",
       "url": "https://github.com/rust-lang/rust-clippy",
-      "stars": "13.7k"
+      "stars": "13.8k"
     },
     {
       "repo": "seerr-team/seerr",
@@ -498,15 +498,15 @@
       "prs": 2
     },
     {
-      "repo": "awesome-claude-code-toolkit",
-      "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
-      "stars": "2.9k"
-    },
-    {
       "repo": "EchoMuse",
       "url": "https://github.com/wilbowes/EchoMuse",
       "stars": "1.7k",
       "prs": 3
+    },
+    {
+      "repo": "awesome-claude-code-toolkit",
+      "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
+      "stars": "2.9k"
     },
     {
       "repo": "hocuspocus",
@@ -552,16 +552,16 @@
       "prs": 5
     },
     {
+      "repo": "openboxes",
+      "url": "https://github.com/openboxes/openboxes",
+      "stars": "944",
+      "prs": 2
+    },
+    {
       "repo": "casa",
       "url": "https://github.com/rubyforgood/casa",
       "stars": "385",
       "prs": 12
-    },
-    {
-      "repo": "openboxes",
-      "url": "https://github.com/openboxes/openboxes",
-      "stars": "943",
-      "prs": 2
     },
     {
       "repo": "jupytergis",
@@ -626,7 +626,7 @@
     {
       "repo": "default",
       "url": "https://github.com/hacs/default",
-      "stars": "680"
+      "stars": "681"
     },
     {
       "repo": "agent-threat-rules",
