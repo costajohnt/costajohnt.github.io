@@ -1,6 +1,15 @@
 {
   "prs": [
     {
+      "url": "https://github.com/Cygnux-Labs/Tracekit/pull/1373",
+      "title": "Cursor and Open Interpreter: decide Fetch, List and list_dir by what they read",
+      "mergedAt": "2026-12-11T14:11:29Z",
+      "repo": "Cygnux-Labs/Tracekit",
+      "number": 1373,
+      "stars": 1015,
+      "language": "Python"
+    },
+    {
       "url": "https://github.com/roro2239/Stellar/pull/114",
       "title": "fix: run collapseReleaseResourceNames through ExecOperations",
       "mergedAt": "2026-12-10T15:05:12Z",
@@ -316,6 +325,24 @@
       "language": "Kotlin"
     },
     {
+      "url": "https://github.com/Cygnux-Labs/Tracekit/pull/1182",
+      "title": "Open Interpreter: record what the model said (#954)",
+      "mergedAt": "2026-11-28T08:33:20Z",
+      "repo": "Cygnux-Labs/Tracekit",
+      "number": 1182,
+      "stars": 1015,
+      "language": "Python"
+    },
+    {
+      "url": "https://github.com/Cygnux-Labs/Tracekit/pull/1180",
+      "title": "Haystack: test 3.5 and treat it as tested (#1095)",
+      "mergedAt": "2026-11-28T08:33:11Z",
+      "repo": "Cygnux-Labs/Tracekit",
+      "number": 1180,
+      "stars": 1015,
+      "language": "Python"
+    },
+    {
       "url": "https://github.com/rubyforgood/casa/pull/7438",
       "title": "Clear stored import CSV even when it fails to parse",
       "mergedAt": "2026-11-27T19:36:52Z",
@@ -332,6 +359,15 @@
       "number": 20980,
       "stars": 93576,
       "language": "TypeScript"
+    },
+    {
+      "url": "https://github.com/Cygnux-Labs/Tracekit/pull/1030",
+      "title": "Policy: TK-A075 holds macOS's account tools, TK-A077 more capabilities (#996)",
+      "mergedAt": "2026-11-26T02:51:45Z",
+      "repo": "Cygnux-Labs/Tracekit",
+      "number": 1030,
+      "stars": 1015,
+      "language": "Python"
     },
     {
       "url": "https://github.com/exmergo/dex/pull/1602",
@@ -359,6 +395,15 @@
       "number": 56,
       "stars": 264,
       "language": "Rust"
+    },
+    {
+      "url": "https://github.com/Cygnux-Labs/Tracekit/pull/1121",
+      "title": "Strands Agents: test 1.66 and treat it as tested (#1095)",
+      "mergedAt": "2026-11-25T00:16:23Z",
+      "repo": "Cygnux-Labs/Tracekit",
+      "number": 1121,
+      "stars": 1015,
+      "language": "Python"
     },
     {
       "url": "https://github.com/uutils/coreutils/pull/16670",
@@ -514,6 +559,33 @@
       "language": "Rust"
     },
     {
+      "url": "https://github.com/Cygnux-Labs/Tracekit/pull/1022",
+      "title": "Policy: TK-A058 and TK-A059 hold more weights formats and deletes (#999)",
+      "mergedAt": "2026-11-22T10:32:33Z",
+      "repo": "Cygnux-Labs/Tracekit",
+      "number": 1022,
+      "stars": 1015,
+      "language": "Python"
+    },
+    {
+      "url": "https://github.com/Cygnux-Labs/Tracekit/pull/1029",
+      "title": "Policy: hold PowerShell writes of harness settings, deny its credentials reads (#992)",
+      "mergedAt": "2026-11-22T10:32:33Z",
+      "repo": "Cygnux-Labs/Tracekit",
+      "number": 1029,
+      "stars": 1015,
+      "language": "Python"
+    },
+    {
+      "url": "https://github.com/Cygnux-Labs/Tracekit/pull/1036",
+      "title": "Kilo and OpenCode: decide browser_open, repo_clone, kilo_memory_save and http(s) images by what they do",
+      "mergedAt": "2026-11-22T10:32:33Z",
+      "repo": "Cygnux-Labs/Tracekit",
+      "number": 1036,
+      "stars": 1015,
+      "language": "Python"
+    },
+    {
       "url": "https://github.com/exmergo/dex/pull/1536",
       "title": "fix(declarations): render a declaration into an entry with indentless lists",
       "mergedAt": "2026-11-22T08:57:47Z",
@@ -539,6 +611,15 @@
       "number": 4071,
       "stars": 22326,
       "language": "Rust"
+    },
+    {
+      "url": "https://github.com/Cygnux-Labs/Tracekit/pull/923",
+      "title": "doctor: fail a Postgres signer role without the content vault grants (#899)",
+      "mergedAt": "2026-11-21T22:28:26Z",
+      "repo": "Cygnux-Labs/Tracekit",
+      "number": 923,
+      "stars": 1015,
+      "language": "Python"
     },
     {
       "url": "https://github.com/jk1/Gradle-License-Report/pull/434",
@@ -611,6 +692,15 @@
       "number": 16721,
       "stars": 24500,
       "language": "Rust"
+    },
+    {
+      "url": "https://github.com/Cygnux-Labs/Tracekit/pull/1037",
+      "title": "OpenCode 2.x: record the person's prompts and a deleted session's end",
+      "mergedAt": "2026-11-21T13:42:07Z",
+      "repo": "Cygnux-Labs/Tracekit",
+      "number": 1037,
+      "stars": 1015,
+      "language": "Python"
     },
     {
       "url": "https://github.com/eljulians/skillfile/pull/234",
@@ -757,6 +847,15 @@
       "language": "Python"
     },
     {
+      "url": "https://github.com/Cygnux-Labs/Tracekit/pull/1016",
+      "title": "Qwen Code and Gemini CLI: honour QWEN_HOME, warn on disableAllHooks, read folder trust",
+      "mergedAt": "2026-11-20T08:35:29Z",
+      "repo": "Cygnux-Labs/Tracekit",
+      "number": 1016,
+      "stars": 1015,
+      "language": "Python"
+    },
+    {
       "url": "https://github.com/uutils/coreutils/pull/16665",
       "title": "pr: do not count skipped pages for explicit --first-line-number",
       "mergedAt": "2026-11-20T08:32:57Z",
@@ -773,6 +872,15 @@
       "number": 692,
       "stars": 198,
       "language": "Go"
+    },
+    {
+      "url": "https://github.com/Cygnux-Labs/Tracekit/pull/1011",
+      "title": "TypeScript executor helpers: claudeAgentSdkTool for the Claude Agent SDK",
+      "mergedAt": "2026-11-20T03:13:18Z",
+      "repo": "Cygnux-Labs/Tracekit",
+      "number": 1011,
+      "stars": 1015,
+      "language": "Python"
     },
     {
       "url": "https://github.com/exmergo/dex/pull/1425",
@@ -800,6 +908,15 @@
       "number": 7416,
       "stars": 385,
       "language": "Ruby"
+    },
+    {
+      "url": "https://github.com/Cygnux-Labs/Tracekit/pull/857",
+      "title": "SDKs: say a write may not have been recorded when its outcome is unknown (#846)",
+      "mergedAt": "2026-11-19T22:03:40Z",
+      "repo": "Cygnux-Labs/Tracekit",
+      "number": 857,
+      "stars": 1015,
+      "language": "Python"
     },
     {
       "url": "https://github.com/akitaonrails/ai-memory/pull/2363",
@@ -1592,6 +1709,15 @@
       "number": 1373,
       "stars": 1278,
       "language": "Go"
+    },
+    {
+      "url": "https://github.com/Cygnux-Labs/Tracekit/pull/632",
+      "title": "TypeScript SDK: RunHandle.approvalConsume, and the README example consumes before it runs a call",
+      "mergedAt": "2026-11-06T11:09:40Z",
+      "repo": "Cygnux-Labs/Tracekit",
+      "number": 632,
+      "stars": 1015,
+      "language": "Python"
     },
     {
       "url": "https://github.com/yorukot/superfile/pull/1698",
