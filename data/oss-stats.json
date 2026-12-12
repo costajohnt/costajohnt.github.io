@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 512,
+    "prsMerged": 513,
     "repos": "128+",
     "languages": 11
   },
@@ -629,16 +629,16 @@
       "stars": "681"
     },
     {
+      "repo": "fog-aws",
+      "url": "https://github.com/fog/fog-aws",
+      "stars": "304",
+      "prs": 5
+    },
+    {
       "repo": "agent-threat-rules",
       "url": "https://github.com/Agent-Threat-Rule/agent-threat-rules",
       "stars": "450",
       "prs": 2
-    },
-    {
-      "repo": "fog-aws",
-      "url": "https://github.com/fog/fog-aws",
-      "stars": "304",
-      "prs": 4
     },
     {
       "repo": "8thwall",
