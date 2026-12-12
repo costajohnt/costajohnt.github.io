@@ -138,27 +138,22 @@ async function fetchAllMergedPRs() {
   return uniqueByUrl(nodes);
 }
 
-// Repos whose merged PRs vanished from the search because the maintainers
-// disabled pull requests there (has_pull_requests: false, e.g.
-// ChromeDevTools/chrome-devtools-mcp in 2026-12), mapped to their live star
-// count. A deleted or private repo (404) or one under the cutoff still drops.
-async function disabledPRRepos(previous, found) {
+// Live name and star count of each repo whose rows from the last run vanished
+// from the search, so carryOverPRs can follow a rename. A deleted or private
+// repo (404) gets no entry; its rows are kept as they were.
+async function vanishedRepos(previous, found) {
   const seen = new Set(found.map((p) => p.url));
   const repos = [...new Set(previous.filter((p) => !seen.has(p.url)).map((p) => p.repo))];
-  const keep = new Map();
+  const live = new Map();
   for (const repo of repos) {
-    let meta;
     try {
-      meta = await githubFetch(`https://api.github.com/repos/${repo}`);
+      const meta = await githubFetch(`https://api.github.com/repos/${repo}`);
+      live.set(repo, { repo: meta.full_name, stars: meta.stargazers_count });
     } catch (err) {
-      if (/GitHub API error: (404|451)\b/.test(err.message)) continue;
-      throw err;
+      if (!/GitHub API error: (404|451)\b/.test(err.message)) throw err;
     }
-    if (meta.has_pull_requests !== false || meta.stargazers_count < MIN_STARS) continue;
-    keep.set(repo, meta.stargazers_count);
-    console.log(`Keeping ${repo}'s merged PRs: pull requests are disabled there (${meta.stargazers_count} stars).`);
   }
-  return keep;
+  return live;
 }
 
 async function main() {
@@ -168,13 +163,13 @@ async function main() {
 
   const previousPRs = existsSync(prsPath) ? JSON.parse(readFileSync(prsPath, 'utf8')).prs ?? [] : [];
   const found = qualifyingPRs(await fetchAllMergedPRs());
-  const allPRs = carryOverPRs(previousPRs, found, await disabledPRRepos(previousPRs, found));
-  console.log(`${allPRs.length} merged PRs to ${MIN_STARS}+ star repos (all time)`);
+  const allPRs = carryOverPRs(previousPRs, found, await vanishedRepos(previousPRs, found));
+  console.log(`${allPRs.length} merged PRs to ${MIN_STARS}+ star repos (all time), ${allPRs.length - found.length} kept that the search no longer returns`);
 
-  // Truncated search or a bad token can return far fewer rows without an
-  // error. A real drop is a repo or two falling under the cutoff, never 10%.
+  // Rows are never dropped, so a lower count means data/merged-prs.json was
+  // lost or edited.
   const previous = existsSync(ossPath) ? JSON.parse(readFileSync(ossPath, 'utf8')).stats?.prsMerged ?? 0 : 0;
-  if (allPRs.length < previous * 0.9 && !process.env.FORCE) {
+  if (allPRs.length < previous && !process.env.FORCE) {
     throw new Error(`Count fell from ${previous} to ${allPRs.length}; refusing to publish. If real, run Build Site manually with force=true (FORCE=1 locally).`);
   }
 
