@@ -264,14 +264,16 @@ test('publish-post exits 1 on an unknown flag before doing anything', () => {
   );
 });
 
-test('carryOverPRs keeps vanished PRs only from repos with pull requests disabled', () => {
-  const row = (url, repo, mergedAt, stars = 500) => ({ url, repo, mergedAt, stars });
-  const previous = [row('a', 'o/disabled', '2026-11-03T00:00:00Z'), row('b', 'o/gone', '2026-11-04T00:00:00Z'), row('c', 'o/live', '2026-11-05T00:00:00Z')];
-  const current = [row('c', 'o/live', '2026-11-05T00:00:00Z'), row('d', 'o/live', '2026-12-01T00:00:00Z')];
-  const rows = carryOverPRs(previous, current, new Map([['o/disabled', 61452]]));
-  assert.deepEqual(rows.map((r) => r.url), ['d', 'c', 'a']);
-  assert.equal(rows[2].stars, 61452);
-  assert.deepEqual(carryOverPRs(previous, current, new Map()).map((r) => r.url), ['d', 'c']);
+test('carryOverPRs keeps every vanished PR and follows a renamed repo', () => {
+  const row = (repo, number, mergedAt, stars = 500) => ({ url: `https://github.com/${repo}/pull/${number}`, repo, number, mergedAt, stars });
+  const previous = [row('o/unindexed', 1, '2026-11-03T00:00:00Z'), row('o/gone', 2, '2026-11-04T00:00:00Z'), row('o/old', 3, '2026-11-05T00:00:00Z'), row('o/old', 4, '2026-11-06T00:00:00Z')];
+  const current = [row('o/new', 4, '2026-11-06T00:00:00Z', 900), row('o/live', 5, '2026-12-01T00:00:00Z')];
+  const live = new Map([['o/unindexed', { repo: 'o/unindexed', stars: 61452 }], ['o/old', { repo: 'o/new', stars: 40 }]]);
+  const rows = carryOverPRs(previous, current, live);
+  // o/old#4 is the search's o/new#4: one row, the search's. o/gone (404) stays as it was.
+  assert.deepEqual(rows.map((r) => `${r.repo}#${r.number}`), ['o/live#5', 'o/new#4', 'o/new#3', 'o/gone#2', 'o/unindexed#1']);
+  assert.deepEqual(rows.map((r) => r.stars), [500, 900, 40, 500, 61452]);
+  assert.equal(carryOverPRs(previous, []).length, previous.length);
 });
 
 console.log('\nrenderWritingListHTML');

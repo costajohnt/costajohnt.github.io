@@ -52,16 +52,22 @@ export function mergedRanges(now = new Date()) {
   return ranges;
 }
 
-// GitHub search stops returning a repo's PRs once its maintainers disable pull
-// requests (the API answers 410), though they stay merged. Rows from the last
-// run that vanished from the search are kept when their repo is in keepRepos
-// (repo -> live star count; the caller only adds repos still >= MIN_STARS).
-export function carryOverPRs(previous, current, keepRepos) {
+// The count only goes up: a row from the last run that the search no longer
+// returns is kept. GitHub search drops PRs that are still merged (pull requests
+// disabled repo-wide, e.g. ChromeDevTools/chrome-devtools-mcp; a partly indexed
+// repo, e.g. Cygnux-Labs/Tracekit on 2026-12-12). liveRepos (name in the row ->
+// { repo, stars } now) moves a kept row to its repo's current name, so a
+// renamed repo's PRs are not counted under both names.
+export function carryOverPRs(previous, current, liveRepos = new Map()) {
   const seen = new Set(current.map((p) => p.url));
   const kept = previous
-    .filter((p) => !seen.has(p.url) && keepRepos.has(p.repo))
-    .map((p) => ({ ...p, stars: keepRepos.get(p.repo) }));
-  return [...current, ...kept].sort((a, b) => new Date(b.mergedAt) - new Date(a.mergedAt));
+    .filter((p) => !seen.has(p.url))
+    .map((p) => {
+      const live = liveRepos.get(p.repo);
+      return live ? { ...p, ...live, url: `https://github.com/${live.repo}/pull/${p.number}` } : p;
+    });
+  // current last: its row wins when a kept row moved onto a URL the search has.
+  return uniqueByUrl([...kept, ...current]).sort((a, b) => new Date(b.mergedAt) - new Date(a.mergedAt));
 }
 
 export function deriveOssStats(prs) {
