@@ -5,8 +5,8 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 511,
-    "repos": "128+",
+    "prsMerged": 498,
+    "repos": "127+",
     "languages": 11
   },
   "contributions": [
@@ -19,7 +19,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "93.4k",
+      "stars": "93.6k",
       "prs": 9
     },
     {
@@ -31,19 +31,19 @@
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "122.5k",
+      "stars": "122.6k",
       "prs": 3
     },
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "78.9k",
+      "stars": "79k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "155k"
+      "stars": "155.2k"
     },
     {
       "repo": "Homebrew/brew",
@@ -54,7 +54,7 @@
     {
       "repo": "super-productivity/super-productivity",
       "url": "https://github.com/super-productivity/super-productivity",
-      "stars": "24.5k",
+      "stars": "24.6k",
       "prs": 32
     }
   ],
@@ -68,7 +68,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "93.4k",
+      "stars": "93.6k",
       "prs": 9
     },
     {
@@ -80,19 +80,19 @@
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "122.5k",
+      "stars": "122.6k",
       "prs": 3
     },
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "78.9k",
+      "stars": "79k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "155k"
+      "stars": "155.2k"
     },
     {
       "repo": "Homebrew/brew",
@@ -103,19 +103,19 @@
     {
       "repo": "super-productivity/super-productivity",
       "url": "https://github.com/super-productivity/super-productivity",
-      "stars": "24.5k",
+      "stars": "24.6k",
       "prs": 32
     },
     {
       "repo": "directus/directus",
       "url": "https://github.com/directus/directus",
-      "stars": "39.1k",
+      "stars": "39k",
       "prs": 8
     },
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars": "63.3k",
+      "stars": "63.4k",
       "prs": 3
     },
     {
@@ -127,7 +127,7 @@
     {
       "repo": "punkpeye/awesome-mcp-servers",
       "url": "https://github.com/punkpeye/awesome-mcp-servers",
-      "stars": "99k"
+      "stars": "99.1k"
     },
     {
       "repo": "uutils/coreutils",
@@ -143,12 +143,12 @@
     {
       "repo": "grafana/grafana",
       "url": "https://github.com/grafana/grafana",
-      "stars": "78.6k"
+      "stars": "78.5k"
     },
     {
       "repo": "schollz/croc",
       "url": "https://github.com/schollz/croc",
-      "stars": "41.1k",
+      "stars": "41.2k",
       "prs": 3
     },
     {
@@ -206,7 +206,7 @@
     {
       "repo": "THU-MAIC/OpenMAIC",
       "url": "https://github.com/THU-MAIC/OpenMAIC",
-      "stars": "46.7k"
+      "stars": "46.9k"
     },
     {
       "repo": "refined-github/refined-github",
@@ -240,7 +240,7 @@
     {
       "repo": "nushell/nushell",
       "url": "https://github.com/nushell/nushell",
-      "stars": "41.4k"
+      "stars": "41.3k"
     },
     {
       "repo": "tailscale/tailscale",
@@ -250,7 +250,7 @@
     {
       "repo": "vorssaint/vorssaint-utils",
       "url": "https://github.com/vorssaint/vorssaint-utils",
-      "stars": "38.4k"
+      "stars": "38.5k"
     },
     {
       "repo": "adobe/react-spectrum",
@@ -481,12 +481,6 @@
       "stars": "3.7k"
     },
     {
-      "repo": "Tracekit",
-      "url": "https://github.com/Cygnux-Labs/Tracekit",
-      "stars": "1k",
-      "prs": 13
-    },
-    {
       "repo": "nextflow",
       "url": "https://github.com/nextflow-io/nextflow",
       "stars": "3.6k"
@@ -522,7 +516,7 @@
     {
       "repo": "Stellar",
       "url": "https://github.com/roro2239/Stellar",
-      "stars": "2.1k"
+      "stars": "2.2k"
     },
     {
       "repo": "solr",
@@ -560,7 +554,7 @@
     {
       "repo": "openboxes",
       "url": "https://github.com/openboxes/openboxes",
-      "stars": "940",
+      "stars": "943",
       "prs": 2
     },
     {
@@ -589,7 +583,7 @@
     {
       "repo": "meshery.io",
       "url": "https://github.com/meshery/meshery.io",
-      "stars": "929"
+      "stars": "930"
     },
     {
       "repo": "dex",
@@ -626,7 +620,7 @@
     {
       "repo": "default",
       "url": "https://github.com/hacs/default",
-      "stars": "677"
+      "stars": "680"
     },
     {
       "repo": "agent-threat-rules",
@@ -705,15 +699,15 @@
       "prs": 2
     },
     {
+      "repo": "egui-charts",
+      "url": "https://github.com/userFRM/egui-charts",
+      "stars": "105",
+      "prs": 6
+    },
+    {
       "repo": "safari-mcp",
       "url": "https://github.com/achiya-automation/safari-mcp",
       "stars": "255"
-    },
-    {
-      "repo": "egui-charts",
-      "url": "https://github.com/userFRM/egui-charts",
-      "stars": "104",
-      "prs": 6
     },
     {
       "repo": "conda-libmamba-solver",
