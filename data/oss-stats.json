@@ -19,7 +19,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "93.6k",
+      "stars": "93.8k",
       "prs": 9
     },
     {
@@ -37,13 +37,13 @@
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "79.1k",
+      "stars": "79.2k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "155.3k"
+      "stars": "155.4k"
     },
     {
       "repo": "Homebrew/brew",
@@ -68,7 +68,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "93.6k",
+      "stars": "93.8k",
       "prs": 9
     },
     {
@@ -86,13 +86,13 @@
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "79.1k",
+      "stars": "79.2k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "155.3k"
+      "stars": "155.4k"
     },
     {
       "repo": "Homebrew/brew",
@@ -160,7 +160,7 @@
     {
       "repo": "longbridge/gpui-kit",
       "url": "https://github.com/longbridge/gpui-kit",
-      "stars": "22.3k",
+      "stars": "22.4k",
       "prs": 9
     },
     {
@@ -178,7 +178,7 @@
     {
       "repo": "nautechsystems/nautilus_trader",
       "url": "https://github.com/nautechsystems/nautilus_trader",
-      "stars": "32.2k",
+      "stars": "32.3k",
       "prs": 3
     },
     {
@@ -206,7 +206,7 @@
     {
       "repo": "THU-MAIC/OpenMAIC",
       "url": "https://github.com/THU-MAIC/OpenMAIC",
-      "stars": "47k"
+      "stars": "47.1k"
     },
     {
       "repo": "refined-github/refined-github",
@@ -229,7 +229,7 @@
     {
       "repo": "owncast/owncast",
       "url": "https://github.com/owncast/owncast",
-      "stars": "11.7k",
+      "stars": "11.8k",
       "prs": 13
     },
     {
@@ -348,16 +348,16 @@
       "stars": "14.7k"
     },
     {
-      "repo": "sindresorhus/eslint-plugin-unicorn",
-      "url": "https://github.com/sindresorhus/eslint-plugin-unicorn",
-      "stars": "5.3k",
-      "prs": 7
-    },
-    {
       "repo": "sysadminsmedia/homebox",
       "url": "https://github.com/sysadminsmedia/homebox",
       "stars": "8.1k",
       "prs": 3
+    },
+    {
+      "repo": "sindresorhus/eslint-plugin-unicorn",
+      "url": "https://github.com/sindresorhus/eslint-plugin-unicorn",
+      "stars": "5.3k",
+      "prs": 7
     },
     {
       "repo": "rust-lang/rust-clippy",
@@ -589,7 +589,7 @@
     {
       "repo": "meshery.io",
       "url": "https://github.com/meshery/meshery.io",
-      "stars": "930"
+      "stars": "931"
     },
     {
       "repo": "dex",
@@ -600,7 +600,7 @@
     {
       "repo": "cve-lite-cli",
       "url": "https://github.com/OWASP/cve-lite-cli",
-      "stars": "817"
+      "stars": "818"
     },
     {
       "repo": "serenity-core",
@@ -637,13 +637,13 @@
     {
       "repo": "agent-threat-rules",
       "url": "https://github.com/Agent-Threat-Rule/agent-threat-rules",
-      "stars": "450",
+      "stars": "451",
       "prs": 2
     },
     {
       "repo": "8thwall",
       "url": "https://github.com/8thwall/8thwall",
-      "stars": "533"
+      "stars": "534"
     },
     {
       "repo": "developers.home-assistant",
@@ -707,7 +707,7 @@
     {
       "repo": "egui-charts",
       "url": "https://github.com/userFRM/egui-charts",
-      "stars": "105",
+      "stars": "107",
       "prs": 6
     },
     {
@@ -759,7 +759,7 @@
     {
       "repo": "asm3",
       "url": "https://github.com/sheltermanager/asm3",
-      "stars": "150"
+      "stars": "151"
     }
   ]
 }
