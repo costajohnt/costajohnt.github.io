@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 520,
+    "prsMerged": 521,
     "repos": "128+",
     "languages": 11
   },
@@ -405,7 +405,7 @@
       "repo": "hacs_waste_collection_schedule",
       "url": "https://github.com/mampfes/hacs_waste_collection_schedule",
       "stars": "2.4k",
-      "prs": 11
+      "prs": 12
     },
     {
       "repo": "conda/conda",
