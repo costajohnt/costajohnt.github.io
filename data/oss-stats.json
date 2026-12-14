@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 523,
+    "prsMerged": 524,
     "repos": "128+",
     "languages": 11
   },
@@ -184,7 +184,7 @@
     {
       "repo": "oxc-project/oxc",
       "url": "https://github.com/oxc-project/oxc",
-      "stars": "23.9k",
+      "stars": "23.8k",
       "prs": 5
     },
     {
@@ -266,7 +266,7 @@
     {
       "repo": "yorukot/superfile",
       "url": "https://github.com/yorukot/superfile",
-      "stars": "24.2k",
+      "stars": "24.3k",
       "prs": 2
     },
     {
@@ -395,7 +395,7 @@
       "repo": "hacs_waste_collection_schedule",
       "url": "https://github.com/mampfes/hacs_waste_collection_schedule",
       "stars": "2.4k",
-      "prs": 14
+      "prs": 15
     },
     {
       "repo": "apache/beam",
