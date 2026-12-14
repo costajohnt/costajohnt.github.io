@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 513,
+    "prsMerged": 514,
     "repos": "128+",
     "languages": 11
   },
@@ -19,7 +19,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "93.8k",
+      "stars": "94k",
       "prs": 9
     },
     {
@@ -31,19 +31,19 @@
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "122.7k",
+      "stars": "122.8k",
       "prs": 3
     },
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "79.2k",
+      "stars": "79.4k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "155.4k"
+      "stars": "155.5k"
     },
     {
       "repo": "Homebrew/brew",
@@ -68,7 +68,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "93.8k",
+      "stars": "94k",
       "prs": 9
     },
     {
@@ -80,19 +80,19 @@
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "122.7k",
+      "stars": "122.8k",
       "prs": 3
     },
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "79.2k",
+      "stars": "79.4k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "155.4k"
+      "stars": "155.5k"
     },
     {
       "repo": "Homebrew/brew",
@@ -115,19 +115,19 @@
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars": "63.5k",
+      "stars": "63.6k",
       "prs": 3
     },
     {
       "repo": "DioxusLabs/dioxus",
       "url": "https://github.com/DioxusLabs/dioxus",
-      "stars": "40.1k",
+      "stars": "40.2k",
       "prs": 7
     },
     {
       "repo": "punkpeye/awesome-mcp-servers",
       "url": "https://github.com/punkpeye/awesome-mcp-servers",
-      "stars": "99.1k"
+      "stars": "99.2k"
     },
     {
       "repo": "uutils/coreutils",
@@ -190,7 +190,7 @@
     {
       "repo": "EveryInc/compound-engineering-plugin",
       "url": "https://github.com/EveryInc/compound-engineering-plugin",
-      "stars": "26.4k",
+      "stars": "26.5k",
       "prs": 4
     },
     {
@@ -206,7 +206,7 @@
     {
       "repo": "THU-MAIC/OpenMAIC",
       "url": "https://github.com/THU-MAIC/OpenMAIC",
-      "stars": "47.1k"
+      "stars": "47.2k"
     },
     {
       "repo": "refined-github/refined-github",
@@ -245,12 +245,12 @@
     {
       "repo": "tailscale/tailscale",
       "url": "https://github.com/tailscale/tailscale",
-      "stars": "40.7k"
+      "stars": "40.8k"
     },
     {
       "repo": "vorssaint/vorssaint-utils",
       "url": "https://github.com/vorssaint/vorssaint-utils",
-      "stars": "38.6k"
+      "stars": "38.7k"
     },
     {
       "repo": "adobe/react-spectrum",
@@ -272,13 +272,13 @@
     {
       "repo": "1jehuang/jcode",
       "url": "https://github.com/1jehuang/jcode",
-      "stars": "22.5k",
+      "stars": "22.6k",
       "prs": 2
     },
     {
       "repo": "Automattic/harper",
       "url": "https://github.com/Automattic/harper",
-      "stars": "18.3k",
+      "stars": "18.4k",
       "prs": 3
     },
     {
@@ -537,7 +537,7 @@
     {
       "repo": "activist",
       "url": "https://github.com/activist-org/activist",
-      "stars": "782",
+      "stars": "781",
       "prs": 4
     },
     {
@@ -589,13 +589,13 @@
     {
       "repo": "meshery.io",
       "url": "https://github.com/meshery/meshery.io",
-      "stars": "931"
+      "stars": "933"
     },
     {
       "repo": "dex",
       "url": "https://github.com/exmergo/dex",
       "stars": "166",
-      "prs": 28
+      "prs": 29
     },
     {
       "repo": "cve-lite-cli",
@@ -610,7 +610,7 @@
     {
       "repo": "WikiEduDashboard",
       "url": "https://github.com/WikiEducationFoundation/WikiEduDashboard",
-      "stars": "434",
+      "stars": "435",
       "prs": 3
     },
     {
@@ -664,7 +664,7 @@
     {
       "repo": "zanadir",
       "url": "https://github.com/MustacheCase/zanadir",
-      "stars": "198",
+      "stars": "200",
       "prs": 6
     },
     {
@@ -691,7 +691,7 @@
     {
       "repo": "Supersymmetry",
       "url": "https://github.com/SymmetricDevs/Supersymmetry",
-      "stars": "303"
+      "stars": "304"
     },
     {
       "repo": "gradle-dependency-lock-plugin",
@@ -713,7 +713,7 @@
     {
       "repo": "safari-mcp",
       "url": "https://github.com/achiya-automation/safari-mcp",
-      "stars": "255"
+      "stars": "256"
     },
     {
       "repo": "conda-libmamba-solver",
