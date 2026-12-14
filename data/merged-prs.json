@@ -1,6 +1,15 @@
 {
   "prs": [
     {
+      "url": "https://github.com/mampfes/hacs_waste_collection_schedule/pull/8324",
+      "title": "fix(bsr_de): map commercial and public BSR waste categories",
+      "mergedAt": "2026-12-14T21:47:37Z",
+      "repo": "mampfes/hacs_waste_collection_schedule",
+      "number": 8324,
+      "stars": 2366,
+      "language": "Python"
+    },
+    {
       "url": "https://github.com/mampfes/hacs_waste_collection_schedule/pull/8301",
       "title": "fix(bsr_de): map commercial and public BSR waste categories (#8291)",
       "mergedAt": "2026-12-14T21:27:12Z",
@@ -222,7 +231,7 @@
       "mergedAt": "2026-12-04T18:18:34Z",
       "repo": "cheaper-inference/OmniRoute",
       "number": 20985,
-      "stars": 94089,
+      "stars": 94090,
       "language": "TypeScript"
     },
     {
@@ -231,7 +240,7 @@
       "mergedAt": "2026-12-04T18:16:31Z",
       "repo": "cheaper-inference/OmniRoute",
       "number": 20977,
-      "stars": 94089,
+      "stars": 94090,
       "language": "TypeScript"
     },
     {
@@ -402,7 +411,7 @@
       "mergedAt": "2026-11-26T07:51:05Z",
       "repo": "cheaper-inference/OmniRoute",
       "number": 20980,
-      "stars": 94089,
+      "stars": 94090,
       "language": "TypeScript"
     },
     {
@@ -546,7 +555,7 @@
       "mergedAt": "2026-11-23T06:37:21Z",
       "repo": "longbridge/gpui-kit",
       "number": 4074,
-      "stars": 22664,
+      "stars": 22668,
       "language": "Rust"
     },
     {
@@ -654,7 +663,7 @@
       "mergedAt": "2026-11-22T00:16:55Z",
       "repo": "longbridge/gpui-kit",
       "number": 4071,
-      "stars": 22664,
+      "stars": 22668,
       "language": "Rust"
     },
     {
@@ -726,7 +735,7 @@
       "mergedAt": "2026-11-21T15:08:23Z",
       "repo": "cheaper-inference/OmniRoute",
       "number": 20167,
-      "stars": 94089,
+      "stars": 94090,
       "language": "TypeScript"
     },
     {
@@ -987,7 +996,7 @@
       "mergedAt": "2026-11-19T15:49:54Z",
       "repo": "longbridge/gpui-kit",
       "number": 4039,
-      "stars": 22664,
+      "stars": 22668,
       "language": "Rust"
     },
     {
@@ -1032,7 +1041,7 @@
       "mergedAt": "2026-11-18T22:48:14Z",
       "repo": "longbridge/gpui-kit",
       "number": 4038,
-      "stars": 22664,
+      "stars": 22668,
       "language": "Rust"
     },
     {
@@ -1140,7 +1149,7 @@
       "mergedAt": "2026-11-17T05:03:42Z",
       "repo": "Automattic/harper",
       "number": 4786,
-      "stars": 18374,
+      "stars": 18375,
       "language": "Rust"
     },
     {
@@ -1275,7 +1284,7 @@
       "mergedAt": "2026-11-14T02:27:32Z",
       "repo": "longbridge/gpui-kit",
       "number": 3972,
-      "stars": 22664,
+      "stars": 22668,
       "language": "Rust"
     },
     {
@@ -1473,7 +1482,7 @@
       "mergedAt": "2026-11-12T21:55:14Z",
       "repo": "grafana/grafana",
       "number": 137130,
-      "stars": 78550,
+      "stars": 78552,
       "language": "Go"
     },
     {
@@ -1599,7 +1608,7 @@
       "mergedAt": "2026-11-10T16:10:48Z",
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "number": 3433,
-      "stars": 63637,
+      "stars": 63639,
       "language": "TypeScript"
     },
     {
@@ -1698,7 +1707,7 @@
       "mergedAt": "2026-11-09T12:13:18Z",
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "number": 3428,
-      "stars": 63637,
+      "stars": 63639,
       "language": "TypeScript"
     },
     {
@@ -1815,7 +1824,7 @@
       "mergedAt": "2026-11-03T14:42:42Z",
       "repo": "cheaper-inference/OmniRoute",
       "number": 18792,
-      "stars": 94089,
+      "stars": 94090,
       "language": "TypeScript"
     },
     {
@@ -1833,7 +1842,7 @@
       "mergedAt": "2026-11-03T11:05:18Z",
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "number": 3068,
-      "stars": 63637,
+      "stars": 63639,
       "language": "TypeScript"
     },
     {
@@ -1851,7 +1860,7 @@
       "mergedAt": "2026-11-02T23:09:36Z",
       "repo": "actualbudget/actual",
       "number": 9172,
-      "stars": 30854,
+      "stars": 30855,
       "language": "TypeScript"
     },
     {
@@ -1968,7 +1977,7 @@
       "mergedAt": "2026-11-01T01:29:47Z",
       "repo": "nautechsystems/nautilus_trader",
       "number": 5523,
-      "stars": 32324,
+      "stars": 32325,
       "language": "Rust"
     },
     {
@@ -2058,7 +2067,7 @@
       "mergedAt": "2026-10-30T20:18:54Z",
       "repo": "Automattic/harper",
       "number": 4763,
-      "stars": 18374,
+      "stars": 18375,
       "language": "Rust"
     },
     {
@@ -2202,7 +2211,7 @@
       "mergedAt": "2026-10-29T20:26:04Z",
       "repo": "thedotmack/claude-mem",
       "number": 5191,
-      "stars": 122915,
+      "stars": 122918,
       "language": "TypeScript"
     },
     {
@@ -2319,7 +2328,7 @@
       "mergedAt": "2026-10-28T01:50:19Z",
       "repo": "longbridge/gpui-kit",
       "number": 3699,
-      "stars": 22664,
+      "stars": 22667,
       "language": "Rust"
     },
     {
@@ -2373,7 +2382,7 @@
       "mergedAt": "2026-10-26T20:52:35Z",
       "repo": "github/spec-kit",
       "number": 5131,
-      "stars": 155553,
+      "stars": 155554,
       "language": "Python"
     },
     {
@@ -2427,7 +2436,7 @@
       "mergedAt": "2026-10-26T03:42:54Z",
       "repo": "longbridge/gpui-kit",
       "number": 3684,
-      "stars": 22664,
+      "stars": 22667,
       "language": "Rust"
     },
     {
@@ -2553,7 +2562,7 @@
       "mergedAt": "2026-10-16T07:09:22Z",
       "repo": "THU-MAIC/OpenMAIC",
       "number": 1874,
-      "stars": 47306,
+      "stars": 47309,
       "language": "TypeScript"
     },
     {
@@ -2607,7 +2616,7 @@
       "mergedAt": "2026-10-11T04:34:40Z",
       "repo": "longbridge/gpui-kit",
       "number": 3432,
-      "stars": 22664,
+      "stars": 22667,
       "language": "Rust"
     },
     {
@@ -2616,7 +2625,7 @@
       "mergedAt": "2026-10-11T04:33:24Z",
       "repo": "longbridge/gpui-kit",
       "number": 3433,
-      "stars": 22664,
+      "stars": 22667,
       "language": "Rust"
     },
     {
@@ -2643,7 +2652,7 @@
       "mergedAt": "2026-10-06T18:00:45Z",
       "repo": "actualbudget/actual",
       "number": 8950,
-      "stars": 30854,
+      "stars": 30855,
       "language": "TypeScript"
     },
     {
@@ -2661,7 +2670,7 @@
       "mergedAt": "2026-10-05T16:15:31Z",
       "repo": "Automattic/harper",
       "number": 4029,
-      "stars": 18374,
+      "stars": 18375,
       "language": "Rust"
     },
     {
@@ -2706,7 +2715,7 @@
       "mergedAt": "2026-09-30T10:05:27Z",
       "repo": "thedotmack/claude-mem",
       "number": 4113,
-      "stars": 122915,
+      "stars": 122918,
       "language": "TypeScript"
     },
     {
@@ -2715,7 +2724,7 @@
       "mergedAt": "2026-09-30T09:58:42Z",
       "repo": "thedotmack/claude-mem",
       "number": 4123,
-      "stars": 122915,
+      "stars": 122918,
       "language": "TypeScript"
     },
     {
@@ -2769,7 +2778,7 @@
       "mergedAt": "2026-09-29T03:26:30Z",
       "repo": "cheaper-inference/OmniRoute",
       "number": 14273,
-      "stars": 94089,
+      "stars": 94090,
       "language": "TypeScript"
     },
     {
@@ -2832,7 +2841,7 @@
       "mergedAt": "2026-09-25T10:23:55Z",
       "repo": "vorssaint/vorssaint-utils",
       "number": 2042,
-      "stars": 38789,
+      "stars": 38790,
       "language": "Swift"
     },
     {
@@ -2913,7 +2922,7 @@
       "mergedAt": "2026-09-22T20:53:58Z",
       "repo": "tailscale/tailscale",
       "number": 21414,
-      "stars": 40793,
+      "stars": 40794,
       "language": "Go"
     },
     {
@@ -2967,7 +2976,7 @@
       "mergedAt": "2026-09-21T22:25:36Z",
       "repo": "actualbudget/actual",
       "number": 8973,
-      "stars": 30854,
+      "stars": 30855,
       "language": "TypeScript"
     },
     {
@@ -2976,7 +2985,7 @@
       "mergedAt": "2026-09-21T19:05:36Z",
       "repo": "actualbudget/actual",
       "number": 8957,
-      "stars": 30854,
+      "stars": 30855,
       "language": "TypeScript"
     },
     {
@@ -3156,7 +3165,7 @@
       "mergedAt": "2026-09-19T03:05:08Z",
       "repo": "cheaper-inference/OmniRoute",
       "number": 13895,
-      "stars": 94089,
+      "stars": 94090,
       "language": "TypeScript"
     },
     {
@@ -3174,7 +3183,7 @@
       "mergedAt": "2026-09-18T14:35:06Z",
       "repo": "cheaper-inference/OmniRoute",
       "number": 14010,
-      "stars": 94089,
+      "stars": 94090,
       "language": "TypeScript"
     },
     {
@@ -3183,7 +3192,7 @@
       "mergedAt": "2026-09-18T14:34:57Z",
       "repo": "cheaper-inference/OmniRoute",
       "number": 14009,
-      "stars": 94089,
+      "stars": 94090,
       "language": "TypeScript"
     },
     {
@@ -3201,7 +3210,7 @@
       "mergedAt": "2026-09-18T08:20:15Z",
       "repo": "nautechsystems/nautilus_trader",
       "number": 5014,
-      "stars": 32324,
+      "stars": 32325,
       "language": "Rust"
     },
     {
@@ -3696,7 +3705,7 @@
       "mergedAt": "2026-04-19T04:41:20Z",
       "repo": "nautechsystems/nautilus_trader",
       "number": 3895,
-      "stars": 32324,
+      "stars": 32325,
       "language": "Rust"
     },
     {
@@ -4047,7 +4056,7 @@
       "mergedAt": "2026-03-24T01:48:13Z",
       "repo": "punkpeye/awesome-mcp-servers",
       "number": 3788,
-      "stars": 99180,
+      "stars": 99181,
       "language": ""
     },
     {
