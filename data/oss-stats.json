@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 522,
+    "prsMerged": 523,
     "repos": "128+",
     "languages": 11
   },
@@ -115,7 +115,7 @@
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars": "63.6k",
+      "stars": "63.7k",
       "prs": 3
     },
     {
@@ -392,15 +392,15 @@
       "prs": 3
     },
     {
-      "repo": "apache/beam",
-      "url": "https://github.com/apache/beam",
-      "stars": "8.7k"
-    },
-    {
       "repo": "hacs_waste_collection_schedule",
       "url": "https://github.com/mampfes/hacs_waste_collection_schedule",
       "stars": "2.4k",
-      "prs": 13
+      "prs": 14
+    },
+    {
+      "repo": "apache/beam",
+      "url": "https://github.com/apache/beam",
+      "stars": "8.7k"
     },
     {
       "repo": "isomorphic-git/isomorphic-git",
@@ -589,7 +589,7 @@
     {
       "repo": "meshery.io",
       "url": "https://github.com/meshery/meshery.io",
-      "stars": "935"
+      "stars": "936"
     },
     {
       "repo": "dex",
@@ -603,15 +603,15 @@
       "stars": "818"
     },
     {
+      "repo": "WikiEduDashboard",
+      "url": "https://github.com/WikiEducationFoundation/WikiEduDashboard",
+      "stars": "436",
+      "prs": 3
+    },
+    {
       "repo": "serenity-core",
       "url": "https://github.com/serenity-bdd/serenity-core",
       "stars": "754"
-    },
-    {
-      "repo": "WikiEduDashboard",
-      "url": "https://github.com/WikiEducationFoundation/WikiEduDashboard",
-      "stars": "435",
-      "prs": 3
     },
     {
       "repo": "pilot",
@@ -626,7 +626,7 @@
     {
       "repo": "default",
       "url": "https://github.com/hacs/default",
-      "stars": "682"
+      "stars": "683"
     },
     {
       "repo": "fog-aws",
