@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 517,
+    "prsMerged": 518,
     "repos": "128+",
     "languages": 11
   },
@@ -423,15 +423,15 @@
       "stars": "7.3k"
     },
     {
-      "repo": "Andyyyy64/whichllm",
-      "url": "https://github.com/Andyyyy64/whichllm",
-      "stars": "6.9k"
-    },
-    {
       "repo": "hacs_waste_collection_schedule",
       "url": "https://github.com/mampfes/hacs_waste_collection_schedule",
       "stars": "2.4k",
-      "prs": 8
+      "prs": 9
+    },
+    {
+      "repo": "Andyyyy64/whichllm",
+      "url": "https://github.com/Andyyyy64/whichllm",
+      "stars": "6.9k"
     },
     {
       "repo": "graphql-java/graphql-java",
