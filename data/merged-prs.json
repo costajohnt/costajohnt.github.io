@@ -1,6 +1,15 @@
 {
   "prs": [
     {
+      "url": "https://github.com/mampfes/hacs_waste_collection_schedule/pull/8325",
+      "title": "fix(ceb_coburg_de): resolve streets listed once per year",
+      "mergedAt": "2026-12-14T22:15:04Z",
+      "repo": "mampfes/hacs_waste_collection_schedule",
+      "number": 8325,
+      "stars": 2366,
+      "language": "Python"
+    },
+    {
       "url": "https://github.com/mampfes/hacs_waste_collection_schedule/pull/8326",
       "title": "fix(abfallwirtschaft_vechta_de): use the new Joomla calendar endpoints",
       "mergedAt": "2026-12-14T22:10:08Z",
@@ -258,7 +267,7 @@
       "mergedAt": "2026-12-04T18:18:34Z",
       "repo": "cheaper-inference/OmniRoute",
       "number": 20985,
-      "stars": 94090,
+      "stars": 94091,
       "language": "TypeScript"
     },
     {
@@ -267,7 +276,7 @@
       "mergedAt": "2026-12-04T18:16:31Z",
       "repo": "cheaper-inference/OmniRoute",
       "number": 20977,
-      "stars": 94090,
+      "stars": 94091,
       "language": "TypeScript"
     },
     {
@@ -438,7 +447,7 @@
       "mergedAt": "2026-11-26T07:51:05Z",
       "repo": "cheaper-inference/OmniRoute",
       "number": 20980,
-      "stars": 94090,
+      "stars": 94091,
       "language": "TypeScript"
     },
     {
@@ -582,7 +591,7 @@
       "mergedAt": "2026-11-23T06:37:21Z",
       "repo": "longbridge/gpui-kit",
       "number": 4074,
-      "stars": 22676,
+      "stars": 22677,
       "language": "Rust"
     },
     {
@@ -690,7 +699,7 @@
       "mergedAt": "2026-11-22T00:16:55Z",
       "repo": "longbridge/gpui-kit",
       "number": 4071,
-      "stars": 22676,
+      "stars": 22677,
       "language": "Rust"
     },
     {
@@ -762,7 +771,7 @@
       "mergedAt": "2026-11-21T15:08:23Z",
       "repo": "cheaper-inference/OmniRoute",
       "number": 20167,
-      "stars": 94090,
+      "stars": 94091,
       "language": "TypeScript"
     },
     {
@@ -1023,7 +1032,7 @@
       "mergedAt": "2026-11-19T15:49:54Z",
       "repo": "longbridge/gpui-kit",
       "number": 4039,
-      "stars": 22676,
+      "stars": 22677,
       "language": "Rust"
     },
     {
@@ -1068,7 +1077,7 @@
       "mergedAt": "2026-11-18T22:48:14Z",
       "repo": "longbridge/gpui-kit",
       "number": 4038,
-      "stars": 22676,
+      "stars": 22677,
       "language": "Rust"
     },
     {
@@ -1311,7 +1320,7 @@
       "mergedAt": "2026-11-14T02:27:32Z",
       "repo": "longbridge/gpui-kit",
       "number": 3972,
-      "stars": 22676,
+      "stars": 22677,
       "language": "Rust"
     },
     {
@@ -1635,7 +1644,7 @@
       "mergedAt": "2026-11-10T16:10:48Z",
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "number": 3433,
-      "stars": 63644,
+      "stars": 63646,
       "language": "TypeScript"
     },
     {
@@ -1734,7 +1743,7 @@
       "mergedAt": "2026-11-09T12:13:18Z",
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "number": 3428,
-      "stars": 63644,
+      "stars": 63646,
       "language": "TypeScript"
     },
     {
@@ -1851,7 +1860,7 @@
       "mergedAt": "2026-11-03T14:42:42Z",
       "repo": "cheaper-inference/OmniRoute",
       "number": 18792,
-      "stars": 94090,
+      "stars": 94091,
       "language": "TypeScript"
     },
     {
@@ -1869,7 +1878,7 @@
       "mergedAt": "2026-11-03T11:05:18Z",
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "number": 3068,
-      "stars": 63644,
+      "stars": 63646,
       "language": "TypeScript"
     },
     {
@@ -2238,7 +2247,7 @@
       "mergedAt": "2026-10-29T20:26:04Z",
       "repo": "thedotmack/claude-mem",
       "number": 5191,
-      "stars": 122918,
+      "stars": 122919,
       "language": "TypeScript"
     },
     {
@@ -2355,7 +2364,7 @@
       "mergedAt": "2026-10-28T01:50:19Z",
       "repo": "longbridge/gpui-kit",
       "number": 3699,
-      "stars": 22676,
+      "stars": 22677,
       "language": "Rust"
     },
     {
@@ -2463,7 +2472,7 @@
       "mergedAt": "2026-10-26T03:42:54Z",
       "repo": "longbridge/gpui-kit",
       "number": 3684,
-      "stars": 22676,
+      "stars": 22677,
       "language": "Rust"
     },
     {
@@ -2643,7 +2652,7 @@
       "mergedAt": "2026-10-11T04:34:40Z",
       "repo": "longbridge/gpui-kit",
       "number": 3432,
-      "stars": 22676,
+      "stars": 22677,
       "language": "Rust"
     },
     {
@@ -2652,7 +2661,7 @@
       "mergedAt": "2026-10-11T04:33:24Z",
       "repo": "longbridge/gpui-kit",
       "number": 3433,
-      "stars": 22676,
+      "stars": 22677,
       "language": "Rust"
     },
     {
@@ -2742,7 +2751,7 @@
       "mergedAt": "2026-09-30T10:05:27Z",
       "repo": "thedotmack/claude-mem",
       "number": 4113,
-      "stars": 122918,
+      "stars": 122919,
       "language": "TypeScript"
     },
     {
@@ -2751,7 +2760,7 @@
       "mergedAt": "2026-09-30T09:58:42Z",
       "repo": "thedotmack/claude-mem",
       "number": 4123,
-      "stars": 122918,
+      "stars": 122919,
       "language": "TypeScript"
     },
     {
@@ -2805,7 +2814,7 @@
       "mergedAt": "2026-09-29T03:26:30Z",
       "repo": "cheaper-inference/OmniRoute",
       "number": 14273,
-      "stars": 94090,
+      "stars": 94091,
       "language": "TypeScript"
     },
     {
@@ -2868,7 +2877,7 @@
       "mergedAt": "2026-09-25T10:23:55Z",
       "repo": "vorssaint/vorssaint-utils",
       "number": 2042,
-      "stars": 38791,
+      "stars": 38792,
       "language": "Swift"
     },
     {
@@ -2886,7 +2895,7 @@
       "mergedAt": "2026-09-25T06:00:43Z",
       "repo": "oxc-project/oxc",
       "number": 26861,
-      "stars": 23855,
+      "stars": 23856,
       "language": "Rust"
     },
     {
@@ -3192,7 +3201,7 @@
       "mergedAt": "2026-09-19T03:05:08Z",
       "repo": "cheaper-inference/OmniRoute",
       "number": 13895,
-      "stars": 94090,
+      "stars": 94091,
       "language": "TypeScript"
     },
     {
@@ -3210,7 +3219,7 @@
       "mergedAt": "2026-09-18T14:35:06Z",
       "repo": "cheaper-inference/OmniRoute",
       "number": 14010,
-      "stars": 94090,
+      "stars": 94091,
       "language": "TypeScript"
     },
     {
@@ -3219,7 +3228,7 @@
       "mergedAt": "2026-09-18T14:34:57Z",
       "repo": "cheaper-inference/OmniRoute",
       "number": 14009,
-      "stars": 94090,
+      "stars": 94091,
       "language": "TypeScript"
     },
     {
@@ -3750,7 +3759,7 @@
       "mergedAt": "2026-04-17T00:02:58Z",
       "repo": "oxc-project/oxc",
       "number": 21487,
-      "stars": 23855,
+      "stars": 23856,
       "language": "Rust"
     },
     {
@@ -3804,7 +3813,7 @@
       "mergedAt": "2026-04-15T09:51:10Z",
       "repo": "oxc-project/oxc",
       "number": 21406,
-      "stars": 23855,
+      "stars": 23856,
       "language": "Rust"
     },
     {
@@ -3876,7 +3885,7 @@
       "mergedAt": "2026-04-03T22:51:35Z",
       "repo": "seerr-team/seerr",
       "number": 2776,
-      "stars": 13528,
+      "stars": 13529,
       "language": "TypeScript"
     },
     {
@@ -4083,7 +4092,7 @@
       "mergedAt": "2026-03-24T01:48:13Z",
       "repo": "punkpeye/awesome-mcp-servers",
       "number": 3788,
-      "stars": 99181,
+      "stars": 99182,
       "language": ""
     },
     {
@@ -4092,7 +4101,7 @@
       "mergedAt": "2026-03-23T15:58:11Z",
       "repo": "oxc-project/oxc",
       "number": 20594,
-      "stars": 23855,
+      "stars": 23856,
       "language": "Rust"
     },
     {
@@ -4281,7 +4290,7 @@
       "mergedAt": "2026-03-10T11:36:19Z",
       "repo": "oxc-project/oxc",
       "number": 20158,
-      "stars": 23855,
+      "stars": 23856,
       "language": "Rust"
     },
     {

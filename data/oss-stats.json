@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 521,
+    "prsMerged": 522,
     "repos": "128+",
     "languages": 11
   },
@@ -397,15 +397,15 @@
       "stars": "8.7k"
     },
     {
-      "repo": "isomorphic-git/isomorphic-git",
-      "url": "https://github.com/isomorphic-git/isomorphic-git",
-      "stars": "8.4k"
-    },
-    {
       "repo": "hacs_waste_collection_schedule",
       "url": "https://github.com/mampfes/hacs_waste_collection_schedule",
       "stars": "2.4k",
-      "prs": 12
+      "prs": 13
+    },
+    {
+      "repo": "isomorphic-git/isomorphic-git",
+      "url": "https://github.com/isomorphic-git/isomorphic-git",
+      "stars": "8.4k"
     },
     {
       "repo": "conda/conda",
