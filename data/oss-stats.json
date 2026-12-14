@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 514,
+    "prsMerged": 517,
     "repos": "128+",
     "languages": 11
   },
@@ -19,31 +19,31 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "94k",
+      "stars": "94.1k",
       "prs": 9
     },
     {
       "repo": "home-assistant/core",
       "url": "https://github.com/home-assistant/core",
-      "stars": "92.8k",
+      "stars": "92.9k",
       "prs": 7
     },
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "122.8k",
+      "stars": "122.9k",
       "prs": 3
     },
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "79.4k",
+      "stars": "79.5k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "155.5k"
+      "stars": "155.6k"
     },
     {
       "repo": "Homebrew/brew",
@@ -68,31 +68,31 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "94k",
+      "stars": "94.1k",
       "prs": 9
     },
     {
       "repo": "home-assistant/core",
       "url": "https://github.com/home-assistant/core",
-      "stars": "92.8k",
+      "stars": "92.9k",
       "prs": 7
     },
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "122.8k",
+      "stars": "122.9k",
       "prs": 3
     },
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "79.4k",
+      "stars": "79.5k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "155.5k"
+      "stars": "155.6k"
     },
     {
       "repo": "Homebrew/brew",
@@ -138,12 +138,12 @@
     {
       "repo": "shareAI-lab/learn-claude-code",
       "url": "https://github.com/shareAI-lab/learn-claude-code",
-      "stars": "81.6k"
+      "stars": "81.7k"
     },
     {
       "repo": "grafana/grafana",
       "url": "https://github.com/grafana/grafana",
-      "stars": "78.5k"
+      "stars": "78.6k"
     },
     {
       "repo": "schollz/croc",
@@ -160,7 +160,7 @@
     {
       "repo": "longbridge/gpui-kit",
       "url": "https://github.com/longbridge/gpui-kit",
-      "stars": "22.4k",
+      "stars": "22.7k",
       "prs": 9
     },
     {
@@ -172,7 +172,7 @@
     {
       "repo": "actualbudget/actual",
       "url": "https://github.com/actualbudget/actual",
-      "stars": "30.8k",
+      "stars": "30.9k",
       "prs": 4
     },
     {
@@ -206,7 +206,7 @@
     {
       "repo": "THU-MAIC/OpenMAIC",
       "url": "https://github.com/THU-MAIC/OpenMAIC",
-      "stars": "47.2k"
+      "stars": "47.3k"
     },
     {
       "repo": "refined-github/refined-github",
@@ -250,7 +250,7 @@
     {
       "repo": "vorssaint/vorssaint-utils",
       "url": "https://github.com/vorssaint/vorssaint-utils",
-      "stars": "38.7k"
+      "stars": "38.8k"
     },
     {
       "repo": "adobe/react-spectrum",
@@ -294,7 +294,7 @@
     {
       "repo": "semantica-agi/semantica",
       "url": "https://github.com/semantica-agi/semantica",
-      "stars": "15k",
+      "stars": "15.1k",
       "prs": 3
     },
     {
@@ -335,7 +335,7 @@
     {
       "repo": "cactus-compute/cactus",
       "url": "https://github.com/cactus-compute/cactus",
-      "stars": "15.4k"
+      "stars": "15.5k"
     },
     {
       "repo": "kopia/kopia",
@@ -428,6 +428,12 @@
       "stars": "6.9k"
     },
     {
+      "repo": "hacs_waste_collection_schedule",
+      "url": "https://github.com/mampfes/hacs_waste_collection_schedule",
+      "stars": "2.4k",
+      "prs": 8
+    },
+    {
       "repo": "graphql-java/graphql-java",
       "url": "https://github.com/graphql-java/graphql-java",
       "stars": "6.2k"
@@ -442,12 +448,6 @@
       "repo": "liquibase/liquibase",
       "url": "https://github.com/liquibase/liquibase",
       "stars": "5.7k"
-    },
-    {
-      "repo": "hacs_waste_collection_schedule",
-      "url": "https://github.com/mampfes/hacs_waste_collection_schedule",
-      "stars": "2.4k",
-      "prs": 5
     },
     {
       "repo": "flipt",
@@ -537,7 +537,7 @@
     {
       "repo": "activist",
       "url": "https://github.com/activist-org/activist",
-      "stars": "781",
+      "stars": "782",
       "prs": 4
     },
     {
@@ -554,7 +554,7 @@
     {
       "repo": "openboxes",
       "url": "https://github.com/openboxes/openboxes",
-      "stars": "944",
+      "stars": "945",
       "prs": 2
     },
     {
@@ -589,7 +589,7 @@
     {
       "repo": "meshery.io",
       "url": "https://github.com/meshery/meshery.io",
-      "stars": "933"
+      "stars": "935"
     },
     {
       "repo": "dex",
@@ -626,7 +626,7 @@
     {
       "repo": "default",
       "url": "https://github.com/hacs/default",
-      "stars": "681"
+      "stars": "682"
     },
     {
       "repo": "fog-aws",
@@ -643,7 +643,7 @@
     {
       "repo": "8thwall",
       "url": "https://github.com/8thwall/8thwall",
-      "stars": "534"
+      "stars": "535"
     },
     {
       "repo": "developers.home-assistant",
@@ -699,16 +699,16 @@
       "stars": "302"
     },
     {
+      "repo": "egui-charts",
+      "url": "https://github.com/userFRM/egui-charts",
+      "stars": "108",
+      "prs": 6
+    },
+    {
       "repo": "skillfile",
       "url": "https://github.com/eljulians/skillfile",
       "stars": "186",
       "prs": 2
-    },
-    {
-      "repo": "egui-charts",
-      "url": "https://github.com/userFRM/egui-charts",
-      "stars": "107",
-      "prs": 6
     },
     {
       "repo": "safari-mcp",
