@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 518,
+    "prsMerged": 520,
     "repos": "128+",
     "languages": 11
   },
@@ -402,6 +402,12 @@
       "stars": "8.4k"
     },
     {
+      "repo": "hacs_waste_collection_schedule",
+      "url": "https://github.com/mampfes/hacs_waste_collection_schedule",
+      "stars": "2.4k",
+      "prs": 11
+    },
+    {
       "repo": "conda/conda",
       "url": "https://github.com/conda/conda",
       "stars": "7.6k"
@@ -421,12 +427,6 @@
       "repo": "adbar/trafilatura",
       "url": "https://github.com/adbar/trafilatura",
       "stars": "7.3k"
-    },
-    {
-      "repo": "hacs_waste_collection_schedule",
-      "url": "https://github.com/mampfes/hacs_waste_collection_schedule",
-      "stars": "2.4k",
-      "prs": 9
     },
     {
       "repo": "Andyyyy64/whichllm",
