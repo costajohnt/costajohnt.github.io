@@ -5,8 +5,8 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 524,
-    "repos": "128+",
+    "prsMerged": 528,
+    "repos": "129+",
     "languages": 11
   },
   "contributions": [
@@ -37,7 +37,7 @@
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "79.5k",
+      "stars": "79.6k",
       "prs": 5
     },
     {
@@ -86,7 +86,7 @@
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "79.5k",
+      "stars": "79.6k",
       "prs": 5
     },
     {
@@ -143,7 +143,7 @@
     {
       "repo": "grafana/grafana",
       "url": "https://github.com/grafana/grafana",
-      "stars": "78.6k"
+      "stars": "78.5k"
     },
     {
       "repo": "schollz/croc",
@@ -160,7 +160,7 @@
     {
       "repo": "longbridge/gpui-kit",
       "url": "https://github.com/longbridge/gpui-kit",
-      "stars": "22.7k",
+      "stars": "22.8k",
       "prs": 9
     },
     {
@@ -184,7 +184,7 @@
     {
       "repo": "oxc-project/oxc",
       "url": "https://github.com/oxc-project/oxc",
-      "stars": "23.8k",
+      "stars": "23.9k",
       "prs": 5
     },
     {
@@ -206,7 +206,7 @@
     {
       "repo": "THU-MAIC/OpenMAIC",
       "url": "https://github.com/THU-MAIC/OpenMAIC",
-      "stars": "47.3k"
+      "stars": "47.4k"
     },
     {
       "repo": "refined-github/refined-github",
@@ -330,7 +330,7 @@
     {
       "repo": "coder/coder",
       "url": "https://github.com/coder/coder",
-      "stars": "17.6k"
+      "stars": "17.7k"
     },
     {
       "repo": "cactus-compute/cactus",
@@ -600,7 +600,7 @@
     {
       "repo": "cve-lite-cli",
       "url": "https://github.com/OWASP/cve-lite-cli",
-      "stars": "818"
+      "stars": "819"
     },
     {
       "repo": "WikiEduDashboard",
@@ -616,7 +616,7 @@
     {
       "repo": "pilot",
       "url": "https://github.com/qf-studio/pilot",
-      "stars": "749"
+      "stars": "748"
     },
     {
       "repo": "jPOS",
@@ -637,7 +637,7 @@
     {
       "repo": "agent-threat-rules",
       "url": "https://github.com/Agent-Threat-Rule/agent-threat-rules",
-      "stars": "451",
+      "stars": "452",
       "prs": 2
     },
     {
@@ -701,7 +701,7 @@
     {
       "repo": "egui-charts",
       "url": "https://github.com/userFRM/egui-charts",
-      "stars": "108",
+      "stars": "109",
       "prs": 6
     },
     {
@@ -745,6 +745,12 @@
       "repo": "muwire",
       "url": "https://github.com/zlatinb/muwire",
       "stars": "208"
+    },
+    {
+      "repo": "leetrs",
+      "url": "https://github.com/shadowmkj/leetrs",
+      "stars": "100",
+      "prs": 4
     },
     {
       "repo": "mpl",
