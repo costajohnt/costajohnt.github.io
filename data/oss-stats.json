@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 532,
+    "prsMerged": 533,
     "repos": "129+",
     "languages": 11
   },
@@ -19,7 +19,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "94.4k",
+      "stars": "94.5k",
       "prs": 10
     },
     {
@@ -37,13 +37,13 @@
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "79.8k",
+      "stars": "79.9k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "155.8k"
+      "stars": "155.9k"
     },
     {
       "repo": "Homebrew/brew",
@@ -68,7 +68,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "94.4k",
+      "stars": "94.5k",
       "prs": 10
     },
     {
@@ -86,13 +86,13 @@
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "79.8k",
+      "stars": "79.9k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "155.8k"
+      "stars": "155.9k"
     },
     {
       "repo": "Homebrew/brew",
@@ -138,7 +138,7 @@
     {
       "repo": "shareAI-lab/learn-claude-code",
       "url": "https://github.com/shareAI-lab/learn-claude-code",
-      "stars": "81.7k"
+      "stars": "81.8k"
     },
     {
       "repo": "grafana/grafana",
@@ -227,6 +227,12 @@
       "prs": 7
     },
     {
+      "repo": "adobe/react-spectrum",
+      "url": "https://github.com/adobe/react-spectrum",
+      "stars": "16.1k",
+      "prs": 7
+    },
+    {
       "repo": "owncast/owncast",
       "url": "https://github.com/owncast/owncast",
       "stars": "11.8k",
@@ -246,12 +252,6 @@
       "repo": "tailscale/tailscale",
       "url": "https://github.com/tailscale/tailscale",
       "stars": "40.9k"
-    },
-    {
-      "repo": "adobe/react-spectrum",
-      "url": "https://github.com/adobe/react-spectrum",
-      "stars": "16.1k",
-      "prs": 6
     },
     {
       "repo": "vorssaint/vorssaint-utils",
@@ -367,7 +367,7 @@
     {
       "repo": "seerr-team/seerr",
       "url": "https://github.com/seerr-team/seerr",
-      "stars": "13.5k"
+      "stars": "13.6k"
     },
     {
       "repo": "NG-ZORRO/ng-zorro-antd",
@@ -600,7 +600,7 @@
     {
       "repo": "cve-lite-cli",
       "url": "https://github.com/OWASP/cve-lite-cli",
-      "stars": "821"
+      "stars": "822"
     },
     {
       "repo": "WikiEduDashboard",
@@ -713,7 +713,7 @@
     {
       "repo": "safari-mcp",
       "url": "https://github.com/achiya-automation/safari-mcp",
-      "stars": "257"
+      "stars": "258"
     },
     {
       "repo": "conda-libmamba-solver",
