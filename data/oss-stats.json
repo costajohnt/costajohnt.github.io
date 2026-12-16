@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 531,
+    "prsMerged": 532,
     "repos": "129+",
     "languages": 11
   },
@@ -127,7 +127,7 @@
     {
       "repo": "punkpeye/awesome-mcp-servers",
       "url": "https://github.com/punkpeye/awesome-mcp-servers",
-      "stars": "99.2k"
+      "stars": "99.3k"
     },
     {
       "repo": "uutils/coreutils",
@@ -154,7 +154,7 @@
     {
       "repo": "longbridge/gpui-kit",
       "url": "https://github.com/longbridge/gpui-kit",
-      "stars": "23k",
+      "stars": "23.1k",
       "prs": 9
     },
     {
@@ -223,7 +223,7 @@
     {
       "repo": "akitaonrails/ai-memory",
       "url": "https://github.com/akitaonrails/ai-memory",
-      "stars": "17k",
+      "stars": "17.1k",
       "prs": 7
     },
     {
@@ -248,15 +248,15 @@
       "stars": "40.9k"
     },
     {
-      "repo": "vorssaint/vorssaint-utils",
-      "url": "https://github.com/vorssaint/vorssaint-utils",
-      "stars": "38.9k"
-    },
-    {
       "repo": "adobe/react-spectrum",
       "url": "https://github.com/adobe/react-spectrum",
       "stars": "16.1k",
-      "prs": 5
+      "prs": 6
+    },
+    {
+      "repo": "vorssaint/vorssaint-utils",
+      "url": "https://github.com/vorssaint/vorssaint-utils",
+      "stars": "39k"
     },
     {
       "repo": "Twigpine/openclaude",
@@ -378,7 +378,7 @@
     {
       "repo": "cocoindex-io/cocoindex",
       "url": "https://github.com/cocoindex-io/cocoindex",
-      "stars": "12k"
+      "stars": "12.1k"
     },
     {
       "repo": "mui/mui-x",
@@ -584,12 +584,12 @@
     {
       "repo": "live-plugin",
       "url": "https://github.com/dkandalov/live-plugin",
-      "stars": "953"
+      "stars": "952"
     },
     {
       "repo": "meshery.io",
       "url": "https://github.com/meshery/meshery.io",
-      "stars": "938"
+      "stars": "940"
     },
     {
       "repo": "dex",
@@ -600,7 +600,7 @@
     {
       "repo": "cve-lite-cli",
       "url": "https://github.com/OWASP/cve-lite-cli",
-      "stars": "820"
+      "stars": "821"
     },
     {
       "repo": "WikiEduDashboard",
@@ -611,7 +611,7 @@
     {
       "repo": "serenity-core",
       "url": "https://github.com/serenity-bdd/serenity-core",
-      "stars": "754"
+      "stars": "755"
     },
     {
       "repo": "pilot",
@@ -626,7 +626,7 @@
     {
       "repo": "default",
       "url": "https://github.com/hacs/default",
-      "stars": "685"
+      "stars": "686"
     },
     {
       "repo": "fog-aws",
@@ -643,7 +643,7 @@
     {
       "repo": "8thwall",
       "url": "https://github.com/8thwall/8thwall",
-      "stars": "536"
+      "stars": "537"
     },
     {
       "repo": "developers.home-assistant",
@@ -683,15 +683,15 @@
       "stars": "385"
     },
     {
-      "repo": "planner",
-      "url": "https://github.com/codebar/planner",
-      "stars": "108",
-      "prs": 8
-    },
-    {
       "repo": "Supersymmetry",
       "url": "https://github.com/SymmetricDevs/Supersymmetry",
       "stars": "304"
+    },
+    {
+      "repo": "planner",
+      "url": "https://github.com/codebar/planner",
+      "stars": "107",
+      "prs": 8
     },
     {
       "repo": "gradle-dependency-lock-plugin",
@@ -701,7 +701,7 @@
     {
       "repo": "egui-charts",
       "url": "https://github.com/userFRM/egui-charts",
-      "stars": "111",
+      "stars": "112",
       "prs": 6
     },
     {
