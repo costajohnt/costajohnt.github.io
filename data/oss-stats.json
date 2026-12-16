@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 530,
+    "prsMerged": 531,
     "repos": "129+",
     "languages": 11
   },
@@ -19,7 +19,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "94.3k",
+      "stars": "94.4k",
       "prs": 10
     },
     {
@@ -37,13 +37,13 @@
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "79.7k",
+      "stars": "79.8k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "155.7k"
+      "stars": "155.8k"
     },
     {
       "repo": "Homebrew/brew",
@@ -68,7 +68,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "94.3k",
+      "stars": "94.4k",
       "prs": 10
     },
     {
@@ -86,13 +86,13 @@
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "79.7k",
+      "stars": "79.8k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "155.7k"
+      "stars": "155.8k"
     },
     {
       "repo": "Homebrew/brew",
@@ -206,7 +206,7 @@
     {
       "repo": "THU-MAIC/OpenMAIC",
       "url": "https://github.com/THU-MAIC/OpenMAIC",
-      "stars": "47.5k"
+      "stars": "47.6k"
     },
     {
       "repo": "refined-github/refined-github",
@@ -381,15 +381,15 @@
       "stars": "12k"
     },
     {
-      "repo": "kyutai-labs/pocket-tts",
-      "url": "https://github.com/kyutai-labs/pocket-tts",
-      "stars": "10.6k"
-    },
-    {
       "repo": "mui/mui-x",
       "url": "https://github.com/mui/mui-x",
       "stars": "5.9k",
-      "prs": 3
+      "prs": 4
+    },
+    {
+      "repo": "kyutai-labs/pocket-tts",
+      "url": "https://github.com/kyutai-labs/pocket-tts",
+      "stars": "10.6k"
     },
     {
       "repo": "hacs_waste_collection_schedule",
@@ -589,7 +589,7 @@
     {
       "repo": "meshery.io",
       "url": "https://github.com/meshery/meshery.io",
-      "stars": "937"
+      "stars": "938"
     },
     {
       "repo": "dex",
@@ -749,7 +749,7 @@
     {
       "repo": "leetrs",
       "url": "https://github.com/shadowmkj/leetrs",
-      "stars": "100",
+      "stars": "101",
       "prs": 4
     },
     {
