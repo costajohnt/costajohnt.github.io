@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 529,
+    "prsMerged": 530,
     "repos": "129+",
     "languages": 11
   },
@@ -546,6 +546,12 @@
       "stars": "1.4k"
     },
     {
+      "repo": "casa",
+      "url": "https://github.com/rubyforgood/casa",
+      "stars": "385",
+      "prs": 13
+    },
+    {
       "repo": "human-essentials",
       "url": "https://github.com/rubyforgood/human-essentials",
       "stars": "602",
@@ -556,12 +562,6 @@
       "url": "https://github.com/openboxes/openboxes",
       "stars": "945",
       "prs": 2
-    },
-    {
-      "repo": "casa",
-      "url": "https://github.com/rubyforgood/casa",
-      "stars": "385",
-      "prs": 12
     },
     {
       "repo": "jupytergis",
