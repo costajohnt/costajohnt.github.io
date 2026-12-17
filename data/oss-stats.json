@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 535,
+    "prsMerged": 536,
     "repos": "129+",
     "languages": 11
   },
@@ -19,7 +19,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "94.6k",
+      "stars": "94.7k",
       "prs": 10
     },
     {
@@ -68,7 +68,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "94.6k",
+      "stars": "94.7k",
       "prs": 10
     },
     {
@@ -154,7 +154,7 @@
     {
       "repo": "longbridge/gpui-kit",
       "url": "https://github.com/longbridge/gpui-kit",
-      "stars": "23.2k",
+      "stars": "23.3k",
       "prs": 9
     },
     {
@@ -389,7 +389,7 @@
     {
       "repo": "kyutai-labs/pocket-tts",
       "url": "https://github.com/kyutai-labs/pocket-tts",
-      "stars": "10.6k"
+      "stars": "10.7k"
     },
     {
       "repo": "hacs_waste_collection_schedule",
@@ -530,6 +530,12 @@
       "stars": "1.7k"
     },
     {
+      "repo": "openboxes",
+      "url": "https://github.com/openboxes/openboxes",
+      "stars": "947",
+      "prs": 3
+    },
+    {
       "repo": "javers",
       "url": "https://github.com/javers/javers",
       "stars": "1.6k"
@@ -564,12 +570,6 @@
       "prs": 5
     },
     {
-      "repo": "openboxes",
-      "url": "https://github.com/openboxes/openboxes",
-      "stars": "947",
-      "prs": 2
-    },
-    {
       "repo": "hostedgpt",
       "url": "https://github.com/AllYourBot/hostedgpt",
       "stars": "514",
@@ -600,7 +600,7 @@
     {
       "repo": "cve-lite-cli",
       "url": "https://github.com/OWASP/cve-lite-cli",
-      "stars": "828"
+      "stars": "830"
     },
     {
       "repo": "WikiEduDashboard",
@@ -637,7 +637,7 @@
     {
       "repo": "agent-threat-rules",
       "url": "https://github.com/Agent-Threat-Rule/agent-threat-rules",
-      "stars": "455",
+      "stars": "456",
       "prs": 2
     },
     {
@@ -648,7 +648,7 @@
     {
       "repo": "developers.home-assistant",
       "url": "https://github.com/home-assistant/developers.home-assistant",
-      "stars": "526"
+      "stars": "525"
     },
     {
       "repo": "limoni",
