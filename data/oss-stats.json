@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 533,
+    "prsMerged": 534,
     "repos": "129+",
     "languages": 11
   },
@@ -19,13 +19,13 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "94.5k",
+      "stars": "94.6k",
       "prs": 10
     },
     {
       "repo": "home-assistant/core",
       "url": "https://github.com/home-assistant/core",
-      "stars": "92.9k",
+      "stars": "93k",
       "prs": 7
     },
     {
@@ -37,13 +37,13 @@
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "79.9k",
+      "stars": "80k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "155.9k"
+      "stars": "156k"
     },
     {
       "repo": "Homebrew/brew",
@@ -68,13 +68,13 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "94.5k",
+      "stars": "94.6k",
       "prs": 10
     },
     {
       "repo": "home-assistant/core",
       "url": "https://github.com/home-assistant/core",
-      "stars": "92.9k",
+      "stars": "93k",
       "prs": 7
     },
     {
@@ -86,13 +86,13 @@
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "79.9k",
+      "stars": "80k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "155.9k"
+      "stars": "156k"
     },
     {
       "repo": "Homebrew/brew",
@@ -546,6 +546,12 @@
       "stars": "1.4k"
     },
     {
+      "repo": "jupytergis",
+      "url": "https://github.com/geojupyter/jupytergis",
+      "stars": "529",
+      "prs": 7
+    },
+    {
       "repo": "casa",
       "url": "https://github.com/rubyforgood/casa",
       "stars": "385",
@@ -560,14 +566,8 @@
     {
       "repo": "openboxes",
       "url": "https://github.com/openboxes/openboxes",
-      "stars": "945",
+      "stars": "947",
       "prs": 2
-    },
-    {
-      "repo": "jupytergis",
-      "url": "https://github.com/geojupyter/jupytergis",
-      "stars": "529",
-      "prs": 6
     },
     {
       "repo": "hostedgpt",
@@ -589,7 +589,7 @@
     {
       "repo": "meshery.io",
       "url": "https://github.com/meshery/meshery.io",
-      "stars": "945"
+      "stars": "946"
     },
     {
       "repo": "dex",
@@ -600,7 +600,7 @@
     {
       "repo": "cve-lite-cli",
       "url": "https://github.com/OWASP/cve-lite-cli",
-      "stars": "824"
+      "stars": "826"
     },
     {
       "repo": "WikiEduDashboard",
@@ -626,7 +626,7 @@
     {
       "repo": "default",
       "url": "https://github.com/hacs/default",
-      "stars": "686"
+      "stars": "687"
     },
     {
       "repo": "fog-aws",
@@ -637,7 +637,7 @@
     {
       "repo": "agent-threat-rules",
       "url": "https://github.com/Agent-Threat-Rule/agent-threat-rules",
-      "stars": "454",
+      "stars": "455",
       "prs": 2
     },
     {
@@ -701,7 +701,7 @@
     {
       "repo": "egui-charts",
       "url": "https://github.com/userFRM/egui-charts",
-      "stars": "112",
+      "stars": "113",
       "prs": 6
     },
     {
