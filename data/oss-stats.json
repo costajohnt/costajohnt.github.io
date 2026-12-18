@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 537,
+    "prsMerged": 538,
     "repos": "129+",
     "languages": 11
   },
@@ -19,7 +19,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "94.7k",
+      "stars": "94.8k",
       "prs": 11
     },
     {
@@ -37,13 +37,13 @@
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "80.1k",
+      "stars": "80.2k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "156.1k"
+      "stars": "156.2k"
     },
     {
       "repo": "Homebrew/brew",
@@ -54,7 +54,7 @@
     {
       "repo": "super-productivity/super-productivity",
       "url": "https://github.com/super-productivity/super-productivity",
-      "stars": "24.7k",
+      "stars": "24.8k",
       "prs": 32
     }
   ],
@@ -68,7 +68,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "94.7k",
+      "stars": "94.8k",
       "prs": 11
     },
     {
@@ -86,13 +86,13 @@
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "80.1k",
+      "stars": "80.2k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "156.1k"
+      "stars": "156.2k"
     },
     {
       "repo": "Homebrew/brew",
@@ -103,7 +103,7 @@
     {
       "repo": "super-productivity/super-productivity",
       "url": "https://github.com/super-productivity/super-productivity",
-      "stars": "24.7k",
+      "stars": "24.8k",
       "prs": 32
     },
     {
@@ -206,7 +206,7 @@
     {
       "repo": "THU-MAIC/OpenMAIC",
       "url": "https://github.com/THU-MAIC/OpenMAIC",
-      "stars": "47.8k"
+      "stars": "47.9k"
     },
     {
       "repo": "refined-github/refined-github",
@@ -215,16 +215,16 @@
       "prs": 2
     },
     {
-      "repo": "codex-team/editor.js",
-      "url": "https://github.com/codex-team/editor.js",
-      "stars": "32k",
-      "prs": 2
-    },
-    {
       "repo": "akitaonrails/ai-memory",
       "url": "https://github.com/akitaonrails/ai-memory",
       "stars": "17.1k",
       "prs": 7
+    },
+    {
+      "repo": "codex-team/editor.js",
+      "url": "https://github.com/codex-team/editor.js",
+      "stars": "32k",
+      "prs": 2
     },
     {
       "repo": "adobe/react-spectrum",
@@ -251,12 +251,12 @@
     {
       "repo": "tailscale/tailscale",
       "url": "https://github.com/tailscale/tailscale",
-      "stars": "41k"
+      "stars": "41.1k"
     },
     {
       "repo": "vorssaint/vorssaint-utils",
       "url": "https://github.com/vorssaint/vorssaint-utils",
-      "stars": "39.1k"
+      "stars": "39.2k"
     },
     {
       "repo": "Twigpine/openclaude",
@@ -298,6 +298,12 @@
       "prs": 3
     },
     {
+      "repo": "coder/coder",
+      "url": "https://github.com/coder/coder",
+      "stars": "17.7k",
+      "prs": 2
+    },
+    {
       "repo": "py-pdf/pypdf",
       "url": "https://github.com/py-pdf/pypdf",
       "stars": "10.3k",
@@ -326,11 +332,6 @@
       "url": "https://github.com/home-assistant/home-assistant.io",
       "stars": "10.4k",
       "prs": 3
-    },
-    {
-      "repo": "coder/coder",
-      "url": "https://github.com/coder/coder",
-      "stars": "17.7k"
     },
     {
       "repo": "cactus-compute/cactus",
@@ -522,7 +523,7 @@
     {
       "repo": "Stellar",
       "url": "https://github.com/roro2239/Stellar",
-      "stars": "2.2k"
+      "stars": "2.3k"
     },
     {
       "repo": "solr",
@@ -600,7 +601,7 @@
     {
       "repo": "cve-lite-cli",
       "url": "https://github.com/OWASP/cve-lite-cli",
-      "stars": "830"
+      "stars": "835"
     },
     {
       "repo": "WikiEduDashboard",
@@ -621,7 +622,7 @@
     {
       "repo": "jPOS",
       "url": "https://github.com/jpos/jPOS",
-      "stars": "740"
+      "stars": "741"
     },
     {
       "repo": "default",
@@ -664,7 +665,7 @@
     {
       "repo": "zanadir",
       "url": "https://github.com/MustacheCase/zanadir",
-      "stars": "199",
+      "stars": "200",
       "prs": 6
     },
     {
@@ -733,7 +734,7 @@
     {
       "repo": "lifelib",
       "url": "https://github.com/lifelib-dev/lifelib",
-      "stars": "232"
+      "stars": "233"
     },
     {
       "repo": "Aegis",
@@ -744,7 +745,7 @@
     {
       "repo": "muwire",
       "url": "https://github.com/zlatinb/muwire",
-      "stars": "208"
+      "stars": "209"
     },
     {
       "repo": "leetrs",
