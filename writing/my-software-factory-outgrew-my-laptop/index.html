@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-T38Z7YLEET"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-T38Z7YLEET');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>My Software Factory Outgrew My Laptop: Running Parallel Dev Environments on a Lab VM</title>
+
+  <meta name="description" content="My agent factory spends most of its time waiting on builds and tests. Running isolated environments in parallel maxed out my laptop, so I moved them onto a lab VM.">
+  <link rel="canonical" href="https://jcosta.tech/writing/my-software-factory-outgrew-my-laptop/">
+  <meta property="og:title" content="My Software Factory Outgrew My Laptop: Running Parallel Dev Environments on a Lab VM">
+  <meta property="og:description" content="My agent factory spends most of its time waiting on builds and tests. Running isolated environments in parallel maxed out my laptop, so I moved them onto a lab VM.">
+  <meta property="og:image" content="https://jcosta.tech/assets/covers/og/my-software-factory-outgrew-my-laptop.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="My Software Factory Outgrew My Laptop">
+  <meta property="og:url" content="https://jcosta.tech/writing/my-software-factory-outgrew-my-laptop/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="John Costa">
+  <meta property="article:published_time" content="2026-12-17">
+  <meta property="article:modified_time" content="2026-12-17">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="My Software Factory Outgrew My Laptop: Running Parallel Dev Environments on a Lab VM">
+  <meta name="twitter:description" content="My agent factory spends most of its time waiting on builds and tests. Running isolated environments in parallel maxed out my laptop, so I moved them onto a lab VM.">
+  <meta name="twitter:image" content="https://jcosta.tech/assets/covers/og/my-software-factory-outgrew-my-laptop.jpg">
+
+  <script type="application/ld+json">
+  [
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "My Software Factory Outgrew My Laptop",
+    "description": "My agent factory spends most of its time waiting on builds and tests. Running isolated environments in parallel maxed out my laptop, so I moved them onto a lab VM.",
+    "image": "https://jcosta.tech/assets/covers/og/my-software-factory-outgrew-my-laptop.jpg",
+    "datePublished": "2026-12-17",
+    "dateModified": "2026-12-17",
+    "author": {
+      "@type": "Person",
+      "@id": "https://jcosta.tech/#person",
+      "name": "John Costa",
+      "url": "https://jcosta.tech"
+    },
+    "publisher": {
+      "@type": "Person",
+      "@id": "https://jcosta.tech/#person",
+      "name": "John Costa",
+      "url": "https://jcosta.tech"
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://jcosta.tech/writing/my-software-factory-outgrew-my-laptop/"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://jcosta.tech/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Writing",
+        "item": "https://jcosta.tech/writing.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "My Software Factory Outgrew My Laptop",
+        "item": "https://jcosta.tech/writing/my-software-factory-outgrew-my-laptop/"
+      }
+    ]
+  }
+]
+  </script>
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="John Costa" href="/feed.xml">
+  <link rel="alternate" type="text/markdown" href="index.md">
+  <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/styles/post.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <nav>
+    <a href="/" class="nav-name">John Costa</a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="/writing.html"><svg class="nav-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.376 3.622a1 1 0 0 1 3.002 3.002L7.368 18.635a2 2 0 0 1-.855.506l-2.872.838a.5.5 0 0 1-.62-.62l.838-2.872a2 2 0 0 1 .506-.854z"/></svg>Writing</a></li>
+      <li><a href="/contributions.html"><svg class="nav-icon" aria-hidden="true" focusable="false" viewBox="-13.28 -21.779 32 32" fill="currentColor"><path d="M2.72-20.806c-8.572 0-15.52 6.95-15.52 15.52 0 6.653 4.188 12.327 10.07 14.534L.845-.29c-2.022-.76-3.462-2.71-3.462-4.996 0-2.946 2.39-5.335 5.335-5.335s5.335 2.39 5.335 5.335c0 2.287-1.44 4.237-3.462 4.996L8.17 9.25c5.883-2.207 10.07-7.88 10.07-14.534 0-8.57-6.95-15.52-15.52-15.52z"/></svg>Open Source</a></li>
+      <li><a href="https://github.com/costajohnt"><svg class="nav-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>GitHub</a></li>
+      <li><a href="/testimonials.html"><svg class="nav-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Testimonials</a></li>
+      <li><a href="/about.html"><svg class="nav-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>About</a></li>
+      <li><a href="/contact.html" class="nav-cta"><svg class="nav-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>Get in touch</a></li>
+    </ul>
+    <button class="hamburger" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+    </button>
+  </nav>
+  <script>
+    (function () {
+      var hamburger = document.querySelector('.hamburger');
+      var navLinks = document.querySelector('.nav-links');
+      if (!hamburger || !navLinks) return;
+
+      function open() {
+        hamburger.classList.add('active');
+        hamburger.setAttribute('aria-expanded', 'true');
+        hamburger.setAttribute('aria-label', 'Close menu');
+        navLinks.classList.add('open');
+        document.body.style.overflow = 'hidden';
+        if (window.lenis) window.lenis.stop();
+      }
+
+      function close() {
+        hamburger.classList.remove('active');
+        hamburger.setAttribute('aria-expanded', 'false');
+        hamburger.setAttribute('aria-label', 'Open menu');
+        navLinks.classList.remove('open');
+        document.body.style.overflow = '';
+        if (window.lenis) window.lenis.start();
+      }
+
+      hamburger.addEventListener('click', function () {
+        document.body.classList.add('menu-ready');
+        var isOpen = hamburger.classList.contains('active');
+        isOpen ? close() : open();
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && hamburger.classList.contains('active')) {
+          close();
+          hamburger.focus();
+        }
+      });
+
+      navLinks.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', close);
+      });
+    })();
+  </script>
+
+  <main id="main-content" class="container">
+    <article>
+      <header class="post-hero">
+        <img class="post-cover" src="/assets/covers/webp/my-software-factory-outgrew-my-laptop.webp" alt="My Software Factory Outgrew My Laptop" width="720" height="378" fetchpriority="high">
+        <div class="post-meta">
+          <a class="post-author" href="/about.html" rel="author">John Costa</a>
+          <span class="post-meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-12-17">Dec 17, 2026</time>
+          <span class="post-meta-sep">&middot;</span>
+          <span class="post-read-time">2 min read</span>
+        </div>
+        <h1 class="post-title">My Software Factory Outgrew My Laptop</h1>
+        <p class="post-subtitle">The bottleneck moved from my attention to my CPU, and then back to me</p>
+        <div class="post-tags"><a class="post-tag" href="/writing/tags/ai/">ai</a>
+          <a class="post-tag" href="/writing/tags/coding-agents/">coding-agents</a>
+          <a class="post-tag" href="/writing/tags/developer-tools/">developer-tools</a>
+          <a class="post-tag" href="/writing/tags/automation/">automation</a></div>
+      </header>
+
+      <div class="post-body">
+        <p class="post-lede">My agent factory spends most of its time waiting on builds and tests. Running isolated environments in parallel maxed out my laptop, so I moved them onto a lab VM.</p>
+        <p>I&#39;m building a software factory at work. Agents pick up Jira cards, write the fix, review it, test it, and open the PR. It works well. Its main cost is time.</p>
+<p>Most of that time goes to waiting. The factory does a lot of deterministic checking. It builds the app, runs the test suites, starts a real environment and clicks through the change, and it does all of that again after every fix and every round of review. That&#39;s the point, because <strong>a check that runs every time is what makes the output trustworthy</strong>. But one card at a time meant I spent much of my day watching builds.</p>
+<p>So I ran more of them at once. I built a tool that runs several complete development environments side by side on my work laptop. Each one has its own app, database and ports, so <strong>agent sessions can&#39;t step on each other, and they can&#39;t step on my work</strong>. I could work on more cards in parallel, and test and review more PRs at the same time.</p>
+<p>Then I hit the hardware. CPU ran out first, then memory. A few app builds at once will saturate a laptop.</p>
+<p>Luckily, we have some compute in the lab. I built a virtual machine there just for development environments. The same tool that runs environments on my laptop now runs them there too. It powers the VM on when I need it and off when it sits idle. Now my factory runs environments on my laptop and in the lab at once.</p>
+<p>The limit is still CPU. Two builds starting together on the lab VM still take every core. The other limit is me. Keeping track of several long-running sessions is real work.</p>
+<h2>Where this is going</h2>
+<p>AI-assisted coding is moving to always-on machines. The laptop becomes where I steer, and the work runs somewhere else. We&#39;re pushing in that direction at work too, toward factories that run mostly on their own in the cloud, pick up Jira cards and ship software, while people decide what matters and check what comes back.</p>
+<h2>The job is the factory</h2>
+<p>Most of my work code is in a language I&#39;m not spending my time learning. I spend it on the factory. The cards I close and the PRs I push are a byproduct of <a href="/writing/500-merged-prs-no-ide/">dogfooding the factory</a>.</p>
+<p>Every time it makes a mistake, a new capability shows up, or I see a step I could take myself out of, that&#39;s the next thing to improve. Running out of CPU was the latest one.</p>
+
+      </div>
+    </article>
+
+    <div class="post-endmatter">
+      <div class="post-share">
+        <button type="button" class="copy-link-btn" id="copy-link-btn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+          <span>Copy link</span>
+        </button>
+      </div>
+
+      <div class="subscribe-embed">
+        <p class="subscribe-desc">Enjoyed this? Get new posts by email:</p>
+        <form class="subscribe-form" action="https://johncosta514750.substack.com/subscribe" method="get" target="_blank" rel="noopener">
+          <input type="email" name="email" required placeholder="you@example.com" autocomplete="email" aria-label="Email address">
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+        <p class="subscribe-note">Delivered via Substack. Unsubscribe anytime.</p>
+      </div>
+
+      <div class="related-posts">
+        <h2 class="related-posts-heading">Keep reading</h2>
+        <div class="related-posts-list">
+          <a href="/writing/500-merged-prs-no-ide/" class="related-post-item">
+            <img src="/assets/covers/webp/500-merged-prs-no-ide-thumb.webp" alt="" class="related-post-thumb" loading="lazy" width="112" height="59">
+            <div>
+              <h3>500 Merged PRs Without Opening an IDE</h3>
+              <span class="related-post-time">4 min</span>
+            </div>
+          </a>
+          <a href="/writing/top-oss-contributor/" class="related-post-item">
+            <img src="/assets/covers/webp/top-oss-contributor-thumb.webp" alt="" class="related-post-thumb" loading="lazy" width="112" height="59">
+            <div>
+              <h3>How to Become a Top Contributor to an Open Source Project</h3>
+              <span class="related-post-time">4 min</span>
+            </div>
+          </a>
+          <a href="/writing/era-of-rust-rewrites/" class="related-post-item">
+            <img src="/assets/covers/webp/era-of-rust-rewrites-thumb.webp" alt="" class="related-post-thumb" loading="lazy" width="112" height="72">
+            <div>
+              <h3>The Era of Rust Rewrites</h3>
+              <span class="related-post-time">3 min</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="post-footer">
+      <a href="/writing.html" class="post-back-link">&larr; All writing</a>
+    </div>
+    <footer>
+      <p class="footer-copy"><a href="/">Home</a> &middot; <a href="/writing.html">Writing</a> &middot; <a href="/about.html">About</a> &middot; <a href="/now.html">Now</a> &middot; <a href="/contributions.html">Open Source</a> &middot; <a href="/testimonials.html">Testimonials</a> &middot; <a href="/contact.html">Contact</a></p>
+      <p class="footer-copy">&copy; 2026 John Costa</p>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('copy-link-btn');
+      if (!btn) return;
+      var label = btn.querySelector('span');
+      btn.addEventListener('click', function () {
+        if (!navigator.clipboard || !navigator.clipboard.writeText) {
+          label.textContent = 'Copy failed';
+          setTimeout(function () { label.textContent = 'Copy link'; }, 2000);
+          return;
+        }
+        navigator.clipboard.writeText(window.location.href).then(function () {
+          label.textContent = 'Copied!';
+          setTimeout(function () { label.textContent = 'Copy link'; }, 2000);
+        }).catch(function () {
+          label.textContent = 'Copy failed';
+          setTimeout(function () { label.textContent = 'Copy link'; }, 2000);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

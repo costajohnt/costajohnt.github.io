@@ -1,6 +1,14 @@
 {
   "posts": [
     {
+      "title": "My Software Factory Outgrew My Laptop",
+      "subtitle": "The bottleneck moved from my attention to my CPU, and then back to me",
+      "date": "2026-12-17",
+      "readTime": "2 min",
+      "url": "/writing/my-software-factory-outgrew-my-laptop/",
+      "coverImage": "/assets/covers/my-software-factory-outgrew-my-laptop.png"
+    },
+    {
       "title": "500 Merged PRs Without Opening an IDE",
       "subtitle": "My job moved a level above the code, into the factory that writes it",
       "date": "2026-12-06",

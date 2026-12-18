@@ -5,8 +5,16 @@
     <link>https://jcosta.tech</link>
     <description>Writing on AI-augmented engineering, open source, and building in public.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 03:27:55 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 03:15:44 GMT</lastBuildDate>
     <atom:link href="https://jcosta.tech/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>My Software Factory Outgrew My Laptop</title>
+      <link>https://jcosta.tech/writing/my-software-factory-outgrew-my-laptop/</link>
+      <guid isPermaLink="true">https://jcosta.tech/writing/my-software-factory-outgrew-my-laptop/</guid>
+      <description>The bottleneck moved from my attention to my CPU, and then back to me</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://jcosta.tech/assets/covers/og/my-software-factory-outgrew-my-laptop.jpg" type="image/jpeg" length="38630" />
+    </item>
     <item>
       <title>500 Merged PRs Without Opening an IDE</title>
       <link>https://jcosta.tech/writing/500-merged-prs-no-ide/</link>
