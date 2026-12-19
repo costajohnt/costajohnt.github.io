@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 538,
+    "prsMerged": 539,
     "repos": "129+",
     "languages": 11
   },
@@ -19,7 +19,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "94.9k",
+      "stars": "95k",
       "prs": 11
     },
     {
@@ -68,7 +68,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "94.9k",
+      "stars": "95k",
       "prs": 11
     },
     {
@@ -109,7 +109,7 @@
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars": "63.9k",
+      "stars": "64k",
       "prs": 3
     },
     {
@@ -178,7 +178,7 @@
     {
       "repo": "nautechsystems/nautilus_trader",
       "url": "https://github.com/nautechsystems/nautilus_trader",
-      "stars": "32.4k",
+      "stars": "32.5k",
       "prs": 3
     },
     {
@@ -204,21 +204,21 @@
       "stars": "52.4k"
     },
     {
+      "repo": "akitaonrails/ai-memory",
+      "url": "https://github.com/akitaonrails/ai-memory",
+      "stars": "17.2k",
+      "prs": 8
+    },
+    {
       "repo": "THU-MAIC/OpenMAIC",
       "url": "https://github.com/THU-MAIC/OpenMAIC",
-      "stars": "47.9k"
+      "stars": "48k"
     },
     {
       "repo": "refined-github/refined-github",
       "url": "https://github.com/refined-github/refined-github",
       "stars": "32.7k",
       "prs": 2
-    },
-    {
-      "repo": "akitaonrails/ai-memory",
-      "url": "https://github.com/akitaonrails/ai-memory",
-      "stars": "17.1k",
-      "prs": 7
     },
     {
       "repo": "codex-team/editor.js",
@@ -251,7 +251,7 @@
     {
       "repo": "tailscale/tailscale",
       "url": "https://github.com/tailscale/tailscale",
-      "stars": "41.1k"
+      "stars": "41.2k"
     },
     {
       "repo": "vorssaint/vorssaint-utils",
@@ -458,7 +458,7 @@
     {
       "repo": "agent-sandbox",
       "url": "https://github.com/kubernetes-sigs/agent-sandbox",
-      "stars": "4.9k"
+      "stars": "5k"
     },
     {
       "repo": "ruby_llm",
@@ -644,7 +644,7 @@
     {
       "repo": "8thwall",
       "url": "https://github.com/8thwall/8thwall",
-      "stars": "537"
+      "stars": "538"
     },
     {
       "repo": "developers.home-assistant",
@@ -665,7 +665,7 @@
     {
       "repo": "zanadir",
       "url": "https://github.com/MustacheCase/zanadir",
-      "stars": "200",
+      "stars": "201",
       "prs": 6
     },
     {
@@ -745,7 +745,7 @@
     {
       "repo": "muwire",
       "url": "https://github.com/zlatinb/muwire",
-      "stars": "209"
+      "stars": "208"
     },
     {
       "repo": "leetrs",
