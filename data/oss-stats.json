@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 540,
+    "prsMerged": 541,
     "repos": "129+",
     "languages": 11
   },
@@ -176,6 +176,12 @@
       "prs": 4
     },
     {
+      "repo": "EveryInc/compound-engineering-plugin",
+      "url": "https://github.com/EveryInc/compound-engineering-plugin",
+      "stars": "26.5k",
+      "prs": 5
+    },
+    {
       "repo": "nautechsystems/nautilus_trader",
       "url": "https://github.com/nautechsystems/nautilus_trader",
       "stars": "32.5k",
@@ -186,12 +192,6 @@
       "url": "https://github.com/oxc-project/oxc",
       "stars": "23.9k",
       "prs": 5
-    },
-    {
-      "repo": "EveryInc/compound-engineering-plugin",
-      "url": "https://github.com/EveryInc/compound-engineering-plugin",
-      "stars": "26.5k",
-      "prs": 4
     },
     {
       "repo": "prettier/prettier",
@@ -272,7 +272,7 @@
     {
       "repo": "1jehuang/jcode",
       "url": "https://github.com/1jehuang/jcode",
-      "stars": "23.1k",
+      "stars": "23.2k",
       "prs": 2
     },
     {
@@ -654,7 +654,7 @@
     {
       "repo": "limoni",
       "url": "https://github.com/thebanri/limoni",
-      "stars": "198",
+      "stars": "197",
       "prs": 7
     },
     {
