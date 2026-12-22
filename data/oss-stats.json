@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 543,
+    "prsMerged": 549,
     "repos": "129+",
     "languages": 11
   },
@@ -201,7 +201,7 @@
     {
       "repo": "apple/container",
       "url": "https://github.com/apple/container",
-      "stars": "52.6k"
+      "stars": "52.7k"
     },
     {
       "repo": "akitaonrails/ai-memory",
@@ -272,7 +272,7 @@
     {
       "repo": "1jehuang/jcode",
       "url": "https://github.com/1jehuang/jcode",
-      "stars": "23.5k",
+      "stars": "23.6k",
       "prs": 2
     },
     {
@@ -591,7 +591,7 @@
     {
       "repo": "live-plugin",
       "url": "https://github.com/dkandalov/live-plugin",
-      "stars": "951"
+      "stars": "952"
     },
     {
       "repo": "meshery.io",
@@ -679,6 +679,12 @@
       "stars": "433"
     },
     {
+      "repo": "egui-charts",
+      "url": "https://github.com/userFRM/egui-charts",
+      "stars": "115",
+      "prs": 12
+    },
+    {
       "repo": "Gradle-License-Report",
       "url": "https://github.com/jk1/Gradle-License-Report",
       "stars": "385"
@@ -698,12 +704,6 @@
       "repo": "gradle-dependency-lock-plugin",
       "url": "https://github.com/nebula-plugins/gradle-dependency-lock-plugin",
       "stars": "302"
-    },
-    {
-      "repo": "egui-charts",
-      "url": "https://github.com/userFRM/egui-charts",
-      "stars": "115",
-      "prs": 6
     },
     {
       "repo": "skillfile",
