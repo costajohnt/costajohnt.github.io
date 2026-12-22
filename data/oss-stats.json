@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 542,
+    "prsMerged": 543,
     "repos": "129+",
     "languages": 11
   },
@@ -109,7 +109,7 @@
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars": "64k",
+      "stars": "64.1k",
       "prs": 3
     },
     {
@@ -548,6 +548,12 @@
       "prs": 4
     },
     {
+      "repo": "casa",
+      "url": "https://github.com/rubyforgood/casa",
+      "stars": "386",
+      "prs": 14
+    },
+    {
       "repo": "libredb-studio",
       "url": "https://github.com/libredb/libredb-studio",
       "stars": "1.4k"
@@ -557,12 +563,6 @@
       "url": "https://github.com/geojupyter/jupytergis",
       "stars": "530",
       "prs": 7
-    },
-    {
-      "repo": "casa",
-      "url": "https://github.com/rubyforgood/casa",
-      "stars": "386",
-      "prs": 13
     },
     {
       "repo": "human-essentials",
