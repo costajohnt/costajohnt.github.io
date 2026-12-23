@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 549,
+    "prsMerged": 550,
     "repos": "129+",
     "languages": 11
   },
@@ -19,7 +19,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "95.8k",
+      "stars": "95.9k",
       "prs": 11
     },
     {
@@ -37,13 +37,13 @@
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "81k",
+      "stars": "81.1k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "156.6k"
+      "stars": "156.7k"
     },
     {
       "repo": "Homebrew/brew",
@@ -55,7 +55,7 @@
       "repo": "super-productivity/super-productivity",
       "url": "https://github.com/super-productivity/super-productivity",
       "stars": "24.9k",
-      "prs": 32
+      "prs": 33
     }
   ],
   "allContributions": [
@@ -68,7 +68,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "95.8k",
+      "stars": "95.9k",
       "prs": 11
     },
     {
@@ -86,13 +86,13 @@
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "81k",
+      "stars": "81.1k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "156.6k"
+      "stars": "156.7k"
     },
     {
       "repo": "Homebrew/brew",
@@ -104,7 +104,7 @@
       "repo": "super-productivity/super-productivity",
       "url": "https://github.com/super-productivity/super-productivity",
       "stars": "24.9k",
-      "prs": 32
+      "prs": 33
     },
     {
       "repo": "directus/directus",
@@ -115,7 +115,7 @@
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars": "64.1k",
+      "stars": "64.2k",
       "prs": 3
     },
     {
@@ -138,7 +138,7 @@
     {
       "repo": "shareAI-lab/learn-claude-code",
       "url": "https://github.com/shareAI-lab/learn-claude-code",
-      "stars": "81.9k"
+      "stars": "82k"
     },
     {
       "repo": "grafana/grafana",
@@ -184,7 +184,7 @@
     {
       "repo": "nautechsystems/nautilus_trader",
       "url": "https://github.com/nautechsystems/nautilus_trader",
-      "stars": "32.6k",
+      "stars": "32.7k",
       "prs": 3
     },
     {
@@ -204,15 +204,15 @@
       "stars": "52.8k"
     },
     {
+      "repo": "THU-MAIC/OpenMAIC",
+      "url": "https://github.com/THU-MAIC/OpenMAIC",
+      "stars": "48.9k"
+    },
+    {
       "repo": "akitaonrails/ai-memory",
       "url": "https://github.com/akitaonrails/ai-memory",
       "stars": "17.3k",
       "prs": 8
-    },
-    {
-      "repo": "THU-MAIC/OpenMAIC",
-      "url": "https://github.com/THU-MAIC/OpenMAIC",
-      "stars": "48.8k"
     },
     {
       "repo": "refined-github/refined-github",
@@ -256,7 +256,7 @@
     {
       "repo": "vorssaint/vorssaint-utils",
       "url": "https://github.com/vorssaint/vorssaint-utils",
-      "stars": "39.7k"
+      "stars": "39.8k"
     },
     {
       "repo": "Twigpine/openclaude",
@@ -272,7 +272,7 @@
     {
       "repo": "1jehuang/jcode",
       "url": "https://github.com/1jehuang/jcode",
-      "stars": "23.8k",
+      "stars": "23.9k",
       "prs": 2
     },
     {
@@ -330,7 +330,7 @@
     {
       "repo": "home-assistant/home-assistant.io",
       "url": "https://github.com/home-assistant/home-assistant.io",
-      "stars": "10.4k",
+      "stars": "10.5k",
       "prs": 3
     },
     {
@@ -501,7 +501,7 @@
     {
       "repo": "EchoMuse",
       "url": "https://github.com/wilbowes/EchoMuse",
-      "stars": "1.7k",
+      "stars": "1.8k",
       "prs": 3
     },
     {
@@ -544,7 +544,7 @@
     {
       "repo": "activist",
       "url": "https://github.com/activist-org/activist",
-      "stars": "783",
+      "stars": "782",
       "prs": 4
     },
     {
@@ -591,7 +591,7 @@
     {
       "repo": "live-plugin",
       "url": "https://github.com/dkandalov/live-plugin",
-      "stars": "952"
+      "stars": "953"
     },
     {
       "repo": "meshery.io",
@@ -627,7 +627,7 @@
     {
       "repo": "default",
       "url": "https://github.com/hacs/default",
-      "stars": "689"
+      "stars": "690"
     },
     {
       "repo": "fog-aws",
@@ -638,7 +638,7 @@
     {
       "repo": "agent-threat-rules",
       "url": "https://github.com/Agent-Threat-Rule/agent-threat-rules",
-      "stars": "458",
+      "stars": "459",
       "prs": 2
     },
     {
@@ -649,12 +649,12 @@
     {
       "repo": "developers.home-assistant",
       "url": "https://github.com/home-assistant/developers.home-assistant",
-      "stars": "525"
+      "stars": "526"
     },
     {
       "repo": "limoni",
       "url": "https://github.com/thebanri/limoni",
-      "stars": "197",
+      "stars": "198",
       "prs": 7
     },
     {
@@ -665,7 +665,7 @@
     {
       "repo": "zanadir",
       "url": "https://github.com/MustacheCase/zanadir",
-      "stars": "203",
+      "stars": "204",
       "prs": 6
     },
     {
@@ -681,7 +681,7 @@
     {
       "repo": "egui-charts",
       "url": "https://github.com/userFRM/egui-charts",
-      "stars": "115",
+      "stars": "117",
       "prs": 12
     },
     {
