@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 552,
+    "prsMerged": 553,
     "repos": "130+",
     "languages": 11
   },
@@ -19,7 +19,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "96k",
+      "stars": "96.1k",
       "prs": 11
     },
     {
@@ -37,13 +37,13 @@
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "81.2k",
+      "stars": "81.3k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "156.7k"
+      "stars": "156.8k"
     },
     {
       "repo": "Homebrew/brew",
@@ -68,7 +68,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "96k",
+      "stars": "96.1k",
       "prs": 11
     },
     {
@@ -86,13 +86,13 @@
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "81.2k",
+      "stars": "81.3k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "156.7k"
+      "stars": "156.8k"
     },
     {
       "repo": "Homebrew/brew",
@@ -109,7 +109,7 @@
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars": "64.4k",
+      "stars": "64.6k",
       "prs": 3
     },
     {
@@ -127,7 +127,7 @@
     {
       "repo": "punkpeye/awesome-mcp-servers",
       "url": "https://github.com/punkpeye/awesome-mcp-servers",
-      "stars": "99.5k"
+      "stars": "99.6k"
     },
     {
       "repo": "uutils/coreutils",
@@ -146,16 +146,16 @@
       "stars": "78.6k"
     },
     {
+      "repo": "longbridge/gpui-kit",
+      "url": "https://github.com/longbridge/gpui-kit",
+      "stars": "23.9k",
+      "prs": 9
+    },
+    {
       "repo": "schollz/croc",
       "url": "https://github.com/schollz/croc",
       "stars": "41.3k",
       "prs": 3
-    },
-    {
-      "repo": "longbridge/gpui-kit",
-      "url": "https://github.com/longbridge/gpui-kit",
-      "stars": "23.8k",
-      "prs": 9
     },
     {
       "repo": "rapid7/metasploit-framework",
@@ -178,13 +178,13 @@
     {
       "repo": "EveryInc/compound-engineering-plugin",
       "url": "https://github.com/EveryInc/compound-engineering-plugin",
-      "stars": "26.5k",
+      "stars": "26.6k",
       "prs": 5
     },
     {
       "repo": "nautechsystems/nautilus_trader",
       "url": "https://github.com/nautechsystems/nautilus_trader",
-      "stars": "32.7k",
+      "stars": "32.8k",
       "prs": 3
     },
     {
@@ -206,7 +206,7 @@
     {
       "repo": "THU-MAIC/OpenMAIC",
       "url": "https://github.com/THU-MAIC/OpenMAIC",
-      "stars": "49k"
+      "stars": "49.1k"
     },
     {
       "repo": "akitaonrails/ai-memory",
@@ -241,7 +241,7 @@
     {
       "repo": "tailscale/tailscale",
       "url": "https://github.com/tailscale/tailscale",
-      "stars": "41.5k"
+      "stars": "41.6k"
     },
     {
       "repo": "remoteintech/remote-jobs",
@@ -379,7 +379,7 @@
     {
       "repo": "datahub-project/datahub",
       "url": "https://github.com/datahub-project/datahub",
-      "stars": "13.1k"
+      "stars": "13.2k"
     },
     {
       "repo": "NG-ZORRO/ng-zorro-antd",
@@ -407,7 +407,7 @@
     {
       "repo": "apache/beam",
       "url": "https://github.com/apache/beam",
-      "stars": "8.7k"
+      "stars": "8.8k"
     },
     {
       "repo": "isomorphic-git/isomorphic-git",
@@ -539,7 +539,7 @@
     {
       "repo": "openboxes",
       "url": "https://github.com/openboxes/openboxes",
-      "stars": "948",
+      "stars": "950",
       "prs": 3
     },
     {
@@ -592,7 +592,7 @@
       "repo": "dex",
       "url": "https://github.com/exmergo/dex",
       "stars": "169",
-      "prs": 32
+      "prs": 33
     },
     {
       "repo": "live-plugin",
@@ -655,7 +655,7 @@
     {
       "repo": "limoni",
       "url": "https://github.com/thebanri/limoni",
-      "stars": "199",
+      "stars": "200",
       "prs": 7
     },
     {
@@ -671,7 +671,7 @@
     {
       "repo": "zanadir",
       "url": "https://github.com/MustacheCase/zanadir",
-      "stars": "204",
+      "stars": "205",
       "prs": 6
     },
     {
@@ -682,7 +682,7 @@
     {
       "repo": "community-plugins",
       "url": "https://github.com/backstage/community-plugins",
-      "stars": "434"
+      "stars": "436"
     },
     {
       "repo": "egui-charts",
@@ -720,7 +720,7 @@
     {
       "repo": "safari-mcp",
       "url": "https://github.com/achiya-automation/safari-mcp",
-      "stars": "258"
+      "stars": "259"
     },
     {
       "repo": "conda-libmamba-solver",
