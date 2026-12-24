@@ -5,8 +5,8 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 551,
-    "repos": "129+",
+    "prsMerged": 552,
+    "repos": "130+",
     "languages": 11
   },
   "contributions": [
@@ -19,7 +19,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "95.9k",
+      "stars": "96k",
       "prs": 11
     },
     {
@@ -48,7 +48,7 @@
     {
       "repo": "Homebrew/brew",
       "url": "https://github.com/Homebrew/brew",
-      "stars": "50.7k",
+      "stars": "50.6k",
       "prs": 9
     },
     {
@@ -68,7 +68,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "95.9k",
+      "stars": "96k",
       "prs": 11
     },
     {
@@ -97,7 +97,7 @@
     {
       "repo": "Homebrew/brew",
       "url": "https://github.com/Homebrew/brew",
-      "stars": "50.7k",
+      "stars": "50.6k",
       "prs": 9
     },
     {
@@ -107,21 +107,21 @@
       "prs": 33
     },
     {
-      "repo": "directus/directus",
-      "url": "https://github.com/directus/directus",
-      "stars": "39.4k",
-      "prs": 8
-    },
-    {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "stars": "64.3k",
       "prs": 3
     },
     {
+      "repo": "directus/directus",
+      "url": "https://github.com/directus/directus",
+      "stars": "39.4k",
+      "prs": 8
+    },
+    {
       "repo": "DioxusLabs/dioxus",
       "url": "https://github.com/DioxusLabs/dioxus",
-      "stars": "40.2k",
+      "stars": "40.3k",
       "prs": 7
     },
     {
@@ -206,7 +206,7 @@
     {
       "repo": "THU-MAIC/OpenMAIC",
       "url": "https://github.com/THU-MAIC/OpenMAIC",
-      "stars": "48.9k"
+      "stars": "49k"
     },
     {
       "repo": "akitaonrails/ai-memory",
@@ -256,7 +256,7 @@
     {
       "repo": "vorssaint/vorssaint-utils",
       "url": "https://github.com/vorssaint/vorssaint-utils",
-      "stars": "39.8k"
+      "stars": "39.9k"
     },
     {
       "repo": "Twigpine/openclaude",
@@ -375,6 +375,11 @@
       "repo": "seerr-team/seerr",
       "url": "https://github.com/seerr-team/seerr",
       "stars": "13.6k"
+    },
+    {
+      "repo": "datahub-project/datahub",
+      "url": "https://github.com/datahub-project/datahub",
+      "stars": "13.1k"
     },
     {
       "repo": "NG-ZORRO/ng-zorro-antd",
@@ -597,7 +602,7 @@
     {
       "repo": "meshery.io",
       "url": "https://github.com/meshery/meshery.io",
-      "stars": "950"
+      "stars": "951"
     },
     {
       "repo": "cve-lite-cli",
