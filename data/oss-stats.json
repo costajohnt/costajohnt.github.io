@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 555,
+    "prsMerged": 556,
     "repos": "131+",
     "languages": 11
   },
@@ -19,7 +19,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "96.5k",
+      "stars": "96.7k",
       "prs": 11
     },
     {
@@ -37,13 +37,13 @@
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "81.6k",
+      "stars": "81.7k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "157k"
+      "stars": "157.1k"
     },
     {
       "repo": "Homebrew/brew",
@@ -54,7 +54,7 @@
     {
       "repo": "super-productivity/super-productivity",
       "url": "https://github.com/super-productivity/super-productivity",
-      "stars": "24.9k",
+      "stars": "25k",
       "prs": 33
     }
   ],
@@ -68,7 +68,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "96.5k",
+      "stars": "96.7k",
       "prs": 11
     },
     {
@@ -86,13 +86,13 @@
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "81.6k",
+      "stars": "81.7k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "157k"
+      "stars": "157.1k"
     },
     {
       "repo": "Homebrew/brew",
@@ -103,13 +103,13 @@
     {
       "repo": "super-productivity/super-productivity",
       "url": "https://github.com/super-productivity/super-productivity",
-      "stars": "24.9k",
+      "stars": "25k",
       "prs": 33
     },
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars": "64.7k",
+      "stars": "64.8k",
       "prs": 3
     },
     {
@@ -138,7 +138,7 @@
     {
       "repo": "shareAI-lab/learn-claude-code",
       "url": "https://github.com/shareAI-lab/learn-claude-code",
-      "stars": "82k"
+      "stars": "82.1k"
     },
     {
       "repo": "grafana/grafana",
@@ -184,7 +184,7 @@
     {
       "repo": "nautechsystems/nautilus_trader",
       "url": "https://github.com/nautechsystems/nautilus_trader",
-      "stars": "32.8k",
+      "stars": "32.9k",
       "prs": 3
     },
     {
@@ -206,7 +206,7 @@
     {
       "repo": "THU-MAIC/OpenMAIC",
       "url": "https://github.com/THU-MAIC/OpenMAIC",
-      "stars": "49.2k"
+      "stars": "49.3k"
     },
     {
       "repo": "akitaonrails/ai-memory",
@@ -256,7 +256,7 @@
     {
       "repo": "vorssaint/vorssaint-utils",
       "url": "https://github.com/vorssaint/vorssaint-utils",
-      "stars": "40k"
+      "stars": "40.1k"
     },
     {
       "repo": "Twigpine/openclaude",
@@ -289,7 +289,7 @@
     {
       "repo": "biomejs/biome",
       "url": "https://github.com/biomejs/biome",
-      "stars": "26.5k"
+      "stars": "26.6k"
     },
     {
       "repo": "semantica-agi/semantica",
@@ -438,7 +438,7 @@
     {
       "repo": "Andyyyy64/whichllm",
       "url": "https://github.com/Andyyyy64/whichllm",
-      "stars": "6.9k"
+      "stars": "7k"
     },
     {
       "repo": "sooperset/mcp-atlassian",
@@ -544,7 +544,7 @@
     {
       "repo": "openboxes",
       "url": "https://github.com/openboxes/openboxes",
-      "stars": "950",
+      "stars": "951",
       "prs": 3
     },
     {
@@ -588,21 +588,21 @@
       "prs": 5
     },
     {
+      "repo": "dex",
+      "url": "https://github.com/exmergo/dex",
+      "stars": "169",
+      "prs": 35
+    },
+    {
       "repo": "crossfyre-toolchain",
       "url": "https://github.com/clickswave/crossfyre-toolchain",
       "stars": "266",
       "prs": 14
     },
     {
-      "repo": "dex",
-      "url": "https://github.com/exmergo/dex",
-      "stars": "169",
-      "prs": 34
-    },
-    {
       "repo": "meshery.io",
       "url": "https://github.com/meshery/meshery.io",
-      "stars": "954"
+      "stars": "955"
     },
     {
       "repo": "live-plugin",
@@ -612,7 +612,7 @@
     {
       "repo": "cve-lite-cli",
       "url": "https://github.com/OWASP/cve-lite-cli",
-      "stars": "844"
+      "stars": "847"
     },
     {
       "repo": "WikiEduDashboard",
@@ -676,7 +676,7 @@
     {
       "repo": "zanadir",
       "url": "https://github.com/MustacheCase/zanadir",
-      "stars": "205",
+      "stars": "206",
       "prs": 6
     },
     {
