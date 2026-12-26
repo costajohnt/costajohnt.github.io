@@ -5,8 +5,8 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 554,
-    "repos": "130+",
+    "prsMerged": 555,
+    "repos": "131+",
     "languages": 11
   },
   "contributions": [
@@ -19,31 +19,31 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "96.2k",
+      "stars": "96.5k",
       "prs": 11
     },
     {
       "repo": "home-assistant/core",
       "url": "https://github.com/home-assistant/core",
-      "stars": "93.2k",
+      "stars": "93.3k",
       "prs": 7
     },
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "124.1k",
+      "stars": "124.2k",
       "prs": 3
     },
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "81.4k",
+      "stars": "81.6k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "156.9k"
+      "stars": "157k"
     },
     {
       "repo": "Homebrew/brew",
@@ -68,31 +68,31 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "96.2k",
+      "stars": "96.5k",
       "prs": 11
     },
     {
       "repo": "home-assistant/core",
       "url": "https://github.com/home-assistant/core",
-      "stars": "93.2k",
+      "stars": "93.3k",
       "prs": 7
     },
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "124.1k",
+      "stars": "124.2k",
       "prs": 3
     },
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "81.4k",
+      "stars": "81.6k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "156.9k"
+      "stars": "157k"
     },
     {
       "repo": "Homebrew/brew",
@@ -115,7 +115,7 @@
     {
       "repo": "directus/directus",
       "url": "https://github.com/directus/directus",
-      "stars": "39.4k",
+      "stars": "39.5k",
       "prs": 8
     },
     {
@@ -132,7 +132,7 @@
     {
       "repo": "uutils/coreutils",
       "url": "https://github.com/uutils/coreutils",
-      "stars": "24.5k",
+      "stars": "24.6k",
       "prs": 13
     },
     {
@@ -148,7 +148,7 @@
     {
       "repo": "longbridge/gpui-kit",
       "url": "https://github.com/longbridge/gpui-kit",
-      "stars": "23.9k",
+      "stars": "24k",
       "prs": 9
     },
     {
@@ -172,7 +172,7 @@
     {
       "repo": "actualbudget/actual",
       "url": "https://github.com/actualbudget/actual",
-      "stars": "31k",
+      "stars": "31.1k",
       "prs": 4
     },
     {
@@ -206,7 +206,7 @@
     {
       "repo": "THU-MAIC/OpenMAIC",
       "url": "https://github.com/THU-MAIC/OpenMAIC",
-      "stars": "49.1k"
+      "stars": "49.2k"
     },
     {
       "repo": "akitaonrails/ai-memory",
@@ -241,7 +241,7 @@
     {
       "repo": "tailscale/tailscale",
       "url": "https://github.com/tailscale/tailscale",
-      "stars": "41.6k"
+      "stars": "41.7k"
     },
     {
       "repo": "remoteintech/remote-jobs",
@@ -256,7 +256,7 @@
     {
       "repo": "vorssaint/vorssaint-utils",
       "url": "https://github.com/vorssaint/vorssaint-utils",
-      "stars": "39.9k"
+      "stars": "40k"
     },
     {
       "repo": "Twigpine/openclaude",
@@ -272,7 +272,7 @@
     {
       "repo": "1jehuang/jcode",
       "url": "https://github.com/1jehuang/jcode",
-      "stars": "24k",
+      "stars": "24.1k",
       "prs": 2
     },
     {
@@ -441,6 +441,11 @@
       "stars": "6.9k"
     },
     {
+      "repo": "sooperset/mcp-atlassian",
+      "url": "https://github.com/sooperset/mcp-atlassian",
+      "stars": "6.2k"
+    },
+    {
       "repo": "graphql-java/graphql-java",
       "url": "https://github.com/graphql-java/graphql-java",
       "stars": "6.2k"
@@ -457,7 +462,7 @@
       "stars": "5.7k"
     },
     {
-      "repo": "agent-sandbox",
+      "repo": "kubernetes-sigs/agent-sandbox",
       "url": "https://github.com/kubernetes-sigs/agent-sandbox",
       "stars": "5k"
     },
@@ -469,7 +474,7 @@
     {
       "repo": "ruby_llm",
       "url": "https://github.com/crmne/ruby_llm",
-      "stars": "4.5k"
+      "stars": "4.6k"
     },
     {
       "repo": "grails-core",
@@ -573,7 +578,7 @@
     {
       "repo": "human-essentials",
       "url": "https://github.com/rubyforgood/human-essentials",
-      "stars": "604",
+      "stars": "603",
       "prs": 5
     },
     {
@@ -595,19 +600,19 @@
       "prs": 34
     },
     {
+      "repo": "meshery.io",
+      "url": "https://github.com/meshery/meshery.io",
+      "stars": "954"
+    },
+    {
       "repo": "live-plugin",
       "url": "https://github.com/dkandalov/live-plugin",
       "stars": "953"
     },
     {
-      "repo": "meshery.io",
-      "url": "https://github.com/meshery/meshery.io",
-      "stars": "952"
-    },
-    {
       "repo": "cve-lite-cli",
       "url": "https://github.com/OWASP/cve-lite-cli",
-      "stars": "847"
+      "stars": "844"
     },
     {
       "repo": "WikiEduDashboard",
@@ -687,7 +692,7 @@
     {
       "repo": "egui-charts",
       "url": "https://github.com/userFRM/egui-charts",
-      "stars": "117",
+      "stars": "118",
       "prs": 12
     },
     {
@@ -696,15 +701,15 @@
       "stars": "385"
     },
     {
+      "repo": "planner",
+      "url": "https://github.com/codebar/planner",
+      "stars": "108",
+      "prs": 8
+    },
+    {
       "repo": "Supersymmetry",
       "url": "https://github.com/SymmetricDevs/Supersymmetry",
       "stars": "305"
-    },
-    {
-      "repo": "planner",
-      "url": "https://github.com/codebar/planner",
-      "stars": "107",
-      "prs": 8
     },
     {
       "repo": "gradle-dependency-lock-plugin",
@@ -720,7 +725,7 @@
     {
       "repo": "safari-mcp",
       "url": "https://github.com/achiya-automation/safari-mcp",
-      "stars": "259"
+      "stars": "260"
     },
     {
       "repo": "conda-libmamba-solver",
@@ -745,7 +750,7 @@
     {
       "repo": "Aegis",
       "url": "https://github.com/antropos17/Aegis",
-      "stars": "161",
+      "stars": "163",
       "prs": 2
     },
     {
