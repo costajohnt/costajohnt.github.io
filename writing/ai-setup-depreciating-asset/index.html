@@ -91,8 +91,8 @@
   <link rel="alternate" type="text/markdown" href="index.md">
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/styles/post.css">
+  <link rel="stylesheet" href="/styles.css?v=73a7aa35f8">
+  <link rel="stylesheet" href="/styles/post.css?v=abfaa26d3f">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -149,6 +149,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -175,7 +181,7 @@
       </header>
 
       <div class="post-body">
-        <p class="post-lede">Every model release quietly retires part of your AI workflow. The durable skill is being willing to delete the setup you have. Here's how I decide what to keep.</p>
+        <!--email_off--><p class="post-lede">Every model release quietly retires part of your AI workflow. The durable skill is being willing to delete the setup you have. Here's how I decide what to keep.</p>
         <p>A new model shipped last month, so I did the thing I now do on every release: I asked Claude to audit my own setup. Which of my skills and plugins am I actually using, and which am I not? It came back with a list of dead weight, things I had built or installed months earlier that the base model had quietly grown good enough to handle on its own. I spent the afternoon switching them off. A couple I deleted outright.</p>
 <p>Some of it I had been quietly proud of building. It stung a little to turn it off. It also wasn&#39;t the first time.</p>
 <p>I&#39;ve come to think of my AI setup the way an accountant thinks of equipment. It&#39;s an asset, it produces value, and it depreciates. Every model release writes down part of its value. Some of it goes to zero. The mistake isn&#39;t building the setup. The mistake is treating it like it&#39;s permanent, and holding onto it long after the model started doing the same thing for free.</p>
@@ -201,7 +207,7 @@
 <p>You&#39;re not building a cathedral here. You&#39;re building scaffolding. It holds something up while you work, and then it comes down. A setup is worth roughly the effort it saves you between now and the next release that makes it redundant, and that release is closer than it feels. Over-engineer it and you&#39;ve poured hours into something with a shelf life of weeks.</p>
 <p>So build enough to get real leverage, then stop and go make the thing you actually wanted to make. The point of the tooling was never the tooling. A workflow you&#39;d cheerfully throw away next month means you&#39;re holding it at the right altitude. One you&#39;d defend to the death is usually one that&#39;s already started to cost you.</p>
 <p>The models are improving so fast that the highest-leverage move most weeks isn&#39;t a better setup. It&#39;s refusing to over-invest in the one you have.</p>
-
+<!--/email_off-->
       </div>
     </article>
 

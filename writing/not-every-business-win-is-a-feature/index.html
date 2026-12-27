@@ -91,8 +91,8 @@
   <link rel="alternate" type="text/markdown" href="index.md">
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/styles/post.css">
+  <link rel="stylesheet" href="/styles.css?v=73a7aa35f8">
+  <link rel="stylesheet" href="/styles/post.css?v=abfaa26d3f">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -149,6 +149,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -174,7 +180,7 @@
       </header>
 
       <div class="post-body">
-        <p class="post-lede">At a mature B2B company the biggest wins live outside the product. Four real engineering projects in the systems around sales, CS, and operations.</p>
+        <!--email_off--><p class="post-lede">At a mature B2B company the biggest wins live outside the product. Four real engineering projects in the systems around sales, CS, and operations.</p>
         <p>There&#39;s an assumption engineers pick up early. The way you create value is by shipping something into the product: a feature, a fix, an improvement to something users see every day. That&#39;s the roadmap, that&#39;s the sprint board, and that&#39;s where engineering time goes.</p>
 <p>At a mature B2B company, this starts to run out of road. The product works. It has the capabilities it needs. The next increment of business upside probably isn&#39;t hiding behind another feature, because the product already does most of what customers want it to do. You can keep grinding on the roadmap looking for the next win, or you can step back and ask where value is actually being left on the table.</p>
 <p>Usually it&#39;s not in the product. It&#39;s in everything around it.</p>
@@ -195,7 +201,7 @@
 <h2>What to Look For</h2>
 <p>The kinds of problems worth looking at aren&#39;t usually feature problems. They&#39;re operations problems, sales-efficiency problems, handoff problems. Each is still an engineering problem, just one most engineering teams aren&#39;t set up to see.</p>
 <p>The engineers who stand out at mature companies aren&#39;t always the ones who ship the most features. They&#39;re often the ones who look at the whole business and find the engineering work nobody else is doing, because nobody else recognized it was engineering work.</p>
-
+<!--/email_off-->
       </div>
     </article>
 

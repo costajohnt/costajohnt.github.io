@@ -91,8 +91,8 @@
   <link rel="alternate" type="text/markdown" href="index.md">
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/styles/post.css">
+  <link rel="stylesheet" href="/styles.css?v=73a7aa35f8">
+  <link rel="stylesheet" href="/styles/post.css?v=abfaa26d3f">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -149,6 +149,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -174,7 +180,7 @@
       </header>
 
       <div class="post-body">
-        <p class="post-lede">How I use Claude Code and Home Assistant to build smart home automations with natural language instead of editing YAML by hand. Full stack and setup included.</p>
+        <!--email_off--><p class="post-lede">How I use Claude Code and Home Assistant to build smart home automations with natural language instead of editing YAML by hand. Full stack and setup included.</p>
         <p>Home automation is a lot of fun, but once it becomes a serious hobby, you start running into some challenging problems.</p>
 <p>Device fragmentation, for one. Ring app for the alarm. Hue app for lights. Aqara app for the lock. SwitchBot app for curtains. My wife&#39;s not going to download a dozen apps on her phone to control the house.</p>
 <p>Then there&#39;s automation complexity. Most smart home platforms make simple things easy and complex things impossible. &quot;Turn on lights at sunset&quot; is fine. &quot;Turn on lights at sunset, but only if someone&#39;s home, unless the alarm is armed, and also dim them if the TV is on&quot; requires either a PhD in YAML or a tangled mess of node-red flows.</p>
@@ -258,16 +264,16 @@
 <pre data-lang="yaml"><code>- alias: &quot;Lock All Doors When Alarm Armed&quot;
   trigger:
     - platform: state
-      entity_id: alarm_control_panel.oakland_alarm
+      entity_id: alarm_control_panel.home_alarm
       to: &quot;armed_home&quot;
     - platform: state
-      entity_id: alarm_control_panel.oakland_alarm
+      entity_id: alarm_control_panel.home_alarm
       to: &quot;armed_away&quot;
   action:
     - service: lock.lock
       target:
         entity_id:
-          - lock.aqara_smart_lock_u100
+          - lock.front_door
           - lock.back_door
           - lock.side_gate</code></pre>
 <h2>What This Changes</h2>
@@ -278,8 +284,8 @@
 <p>[1] The hardware doesn&#39;t matter much. An old laptop, a Raspberry Pi, or any always-on computer will work. I went with a mini PC for the performance headroom, but Home Assistant runs fine on minimal hardware.</p>
 <p>[2] Proxmox lets you run multiple isolated environments on one machine. I can run Home Assistant in one container, Pi-hole in another, and spin up test environments without affecting production. If something breaks, I can snapshot and restore. Overkill for some, but nice to have.</p>
 <p>[3] Why containers instead of bare metal? I can run multiple services on the same hardware without them stepping on each other. Home Assistant, Pi-hole, a media server, whatever. Each runs in its own container with its own dependencies. Updates are clean, backups are simple, and if a container misbehaves, you restart it without touching anything else.</p>
-<p>[4] Voice-to-text options: <a href="https://www.wispr.ai/">Wispr Flow</a> and <a href="https://www.voiceink.app/">VoiceInk</a> both work well. They transcribe in real-time as you speak, so you can dictate directly into the terminal.</p>
-
+<p>[4] Voice-to-text options: <a href="https://www.wispr.ai/">Wispr Flow</a> and <a href="https://tryvoiceink.com/">VoiceInk</a> both work well. They transcribe in real-time as you speak, so you can dictate directly into the terminal.</p>
+<!--/email_off-->
       </div>
     </article>
 

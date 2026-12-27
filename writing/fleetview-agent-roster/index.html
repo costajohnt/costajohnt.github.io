@@ -91,8 +91,8 @@
   <link rel="alternate" type="text/markdown" href="index.md">
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/styles/post.css">
+  <link rel="stylesheet" href="/styles.css?v=73a7aa35f8">
+  <link rel="stylesheet" href="/styles/post.css?v=abfaa26d3f">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -149,6 +149,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -177,7 +183,7 @@
       </header>
 
       <div class="post-body">
-        <p class="post-lede">fleetview ports Claude Code's agent view to a terminal roster for opencode, Claude Code, and Copilot CLI sessions that keep running after you close it.</p>
+        <!--email_off--><p class="post-lede">fleetview ports Claude Code's agent view to a terminal roster for opencode, Claude Code, and Copilot CLI sessions that keep running after you close it.</p>
         <p>I run a lot of coding agents in the background, and I kept losing track of them. I&#39;d miss which session was waiting on a question, which one had finished, and which one was stuck on a permission prompt.</p>
 <p>Claude Code solves this with agent view, a roster of every background session and what each one needs from you. Agent view only exists inside Claude Code, though, and at work I use a GitHub Copilot seat.</p>
 <p>So I built <a href="https://github.com/costajohnt/fleetview">fleetview</a>, a port of agent view that puts sessions from <a href="https://opencode.ai">opencode</a>, Claude Code, and GitHub Copilot CLI on one screen. It&#39;s one of a set of tools I build for working with agents. fleetview runs several agents at once, and <a href="https://github.com/costajohnt/simon-dash">simon-dash</a>, a local dashboard for my Jira cards and pull requests, shows me what they produce.</p>
@@ -197,7 +203,7 @@
 <pre><code>npx fleetview</code></pre>
 <p>That runs it without installing, and <code>npm i -g fleetview</code> installs it. It needs Node 24 or newer on macOS or Linux, plus at least one of opencode, Claude Code or Copilot CLI. opencode unlocks the most features, but the roster runs on Claude Code or Copilot alone. At work I run it both ways, through opencode with Copilot as the model provider and with Copilot CLI sessions directly. The browse view (<code>^b</code>) lists every opencode project and session you already have.</p>
 <p>fleetview is at version 0.10.0 under the <a href="https://github.com/costajohnt/fleetview/blob/main/LICENSE">ISC license</a>. If you run several agents at once, tell me what&#39;s missing in the <a href="https://github.com/costajohnt/fleetview/issues">issues</a>.</p>
-
+<!--/email_off-->
       </div>
     </article>
 

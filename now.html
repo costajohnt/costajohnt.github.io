@@ -48,7 +48,7 @@
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
   <!-- END:HEAD_FONTS -->
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=73a7aa35f8">
 
   <style>
     .about-page {
@@ -150,6 +150,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -160,14 +166,14 @@
   <div class="container">
     <main id="main-content" class="about-page">
       <h1>Now</h1>
-      <p class="now-updated"><time datetime="2026-12-23">Updated December 23, 2026</time></p>
+      <p class="now-updated"><time datetime="2026-12-27">Updated December 27, 2026</time></p>
 
       <p>
         What I'm focused on at the moment. My day job is principal cloud engineer at HPE, working on Morpheus. Outside work:
       </p>
 
       <p>
-        <strong>Building <a href="https://github.com/costajohnt/rbcop">rbcop</a>.</strong> RuboCop rewritten in Rust, aiming for byte-identical output. It ships as a gem with a prebuilt binary. In CI it runs 2.4 to 25 times faster than <code>rubocop --parallel</code>, depending on how many of a project's cops it implements. It reports the same offenses as RuboCop on eight large codebases with zero differences. Version 0.5.0 came out this month and lets a project add its own cops in Rust.
+        <strong>Building <a href="https://github.com/costajohnt/rbcop">rbcop</a>.</strong> RuboCop rewritten in Rust, aiming for byte-identical output. It ships as a gem with a prebuilt binary. In CI it runs 2.4 to 25 times faster than <code>rubocop --parallel</code>, depending on how many of a project's cops it implements. It reports the same offenses as RuboCop on eight large codebases with zero differences. This month's releases let a project add its own cops in Rust and brought Windows support.
       </p>
 
       <p>
@@ -202,6 +208,6 @@
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/gsap.min.js" integrity="sha384-pEQB1h4Zmn9xhS6jotzltHSIQq6N0Oh3BXkCNOH5LKI81R2NRbb9efarAJYw9gTY" crossorigin="anonymous"></script>
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/ScrollTrigger.min.js" integrity="sha384-TgZ1GoXcDnrw/czNfaiSZSFV1zgIRv8aQOevBA8ppS4SkNONmzYfjARpXsDfdnUE" crossorigin="anonymous"></script>
   <script defer src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js" integrity="sha384-tKsJDT6PlUI0pSBt9/sBKJluKgA19/a6mBrDsZaXotLB4ZYfMGM6xt6/WgGpYhTm" crossorigin="anonymous"></script>
-  <script defer src="animations.js"></script>
+  <script defer src="animations.js?v=d53b16d7c9"></script>
 </body>
 </html>

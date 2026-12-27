@@ -66,7 +66,7 @@
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
   <!-- END:HEAD_FONTS -->
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=73a7aa35f8">
 
   <style>
     .contact-page {
@@ -116,18 +116,6 @@
 
     .contact-email a:hover {
       color: var(--accent-text);
-    }
-
-    .contact-links {
-      display: flex;
-      gap: 1.5rem;
-      margin-top: 2.5rem;
-    }
-
-    .contact-links a {
-      font-family: 'Outfit', -apple-system, sans-serif;
-      font-size: 0.9rem;
-      font-weight: 500;
     }
   </style>
 </head>
@@ -187,6 +175,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -199,7 +193,7 @@
       <h1>Get in touch</h1>
 
       <p>
-        I'm a principal cloud engineer at HPE, working on Morpheus, and before that I spent over a decade at startups as an IC, tech lead, and engineering director. I'm always happy to talk about open source collaboration, AI-assisted development, or anything I've written here.
+        I'm a principal cloud engineer at HPE, working on Morpheus, and before that I spent a decade at startups as an IC, tech lead, and engineering director. I'm always happy to talk about open source collaboration, AI-assisted development, or anything I've written here.
       </p>
 
       <p>
@@ -207,7 +201,7 @@
       </p>
 
       <div class="contact-email">
-        <a href="mailto:costajohnt@gmail.com">costajohnt@gmail.com</a>
+        <!--email_off--><a href="mailto:costajohnt@gmail.com">costajohnt@gmail.com</a><!--/email_off-->
       </div>
 
       <p>
@@ -223,9 +217,5 @@
     </footer>
     <!-- END:FOOTER -->
   </div>
-  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/gsap.min.js" integrity="sha384-pEQB1h4Zmn9xhS6jotzltHSIQq6N0Oh3BXkCNOH5LKI81R2NRbb9efarAJYw9gTY" crossorigin="anonymous"></script>
-  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/ScrollTrigger.min.js" integrity="sha384-TgZ1GoXcDnrw/czNfaiSZSFV1zgIRv8aQOevBA8ppS4SkNONmzYfjARpXsDfdnUE" crossorigin="anonymous"></script>
-  <script defer src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js" integrity="sha384-tKsJDT6PlUI0pSBt9/sBKJluKgA19/a6mBrDsZaXotLB4ZYfMGM6xt6/WgGpYhTm" crossorigin="anonymous"></script>
-  <script defer src="animations.js"></script>
 </body>
 </html>

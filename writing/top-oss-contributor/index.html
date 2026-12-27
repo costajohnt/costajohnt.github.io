@@ -91,8 +91,8 @@
   <link rel="alternate" type="text/markdown" href="index.md">
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/styles/post.css">
+  <link rel="stylesheet" href="/styles.css?v=73a7aa35f8">
+  <link rel="stylesheet" href="/styles/post.css?v=abfaa26d3f">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -149,6 +149,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -176,7 +182,7 @@
       </header>
 
       <div class="post-body">
-        <p class="post-lede">How I became Ink's second-largest contributor: pick projects for the reviewer, earn trust with small PRs, turn review feedback into guardrails, widen scope.</p>
+        <!--email_off--><p class="post-lede">How I became Ink's second-largest contributor: pick projects for the reviewer, earn trust with small PRs, turn review feedback into guardrails, widen scope.</p>
         <p>In April I wrote about <a href="https://jcosta.tech/writing/100-merged-prs-what-i-learned-contributing-to-open-source-with-ai/">my first 100 merged open source PRs</a>. Ink had 18 of them, and I was its third most active contributor.</p>
 <p>It has 60 now. That makes me the second-largest contributor in the project&#39;s history, behind Sindre Sorhus and just ahead of Vadim Demedes, who created it. Ink is React for the terminal. It runs underneath Claude Code, Gemini CLI, GitHub Copilot CLI, and Shopify&#39;s CLI, and it gets downloaded about 9.9 million times a week.</p>
 <p>The path there is repeatable.</p>
@@ -200,7 +206,7 @@
 <p>Fixes help users. Upkeep helps the maintainer, whose time is the scarcest thing in any popular project.</p>
 <p>Getting your first PR into a project is hard. Getting your sixtieth is a partnership.</p>
 <p><a href="https://github.com/costajohnt/oss-autopilot">oss-autopilot</a> and <a href="https://github.com/costajohnt/prlore">prlore</a> are open source, and everything that shipped in the latest Ink major is in the <a href="https://github.com/vadimdemedes/ink/releases/tag/v8.0.0">8.0.0 release notes</a>.</p>
-
+<!--/email_off-->
       </div>
     </article>
 

@@ -91,8 +91,8 @@
   <link rel="alternate" type="text/markdown" href="index.md">
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/styles/post.css">
+  <link rel="stylesheet" href="/styles.css?v=73a7aa35f8">
+  <link rel="stylesheet" href="/styles/post.css?v=abfaa26d3f">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -149,6 +149,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -174,7 +180,7 @@
       </header>
 
       <div class="post-body">
-        <p class="post-lede">Enterprise projects move slowly because of coordination, not engineering. AI lets one developer work across Salesforce, Terraform, and Rails without waiting.</p>
+        <!--email_off--><p class="post-lede">Enterprise projects move slowly because of coordination, not engineering. AI lets one developer work across Salesforce, Terraform, and Rails without waiting.</p>
         <p>Enterprise projects don&#39;t move slowly because the engineering is hard. They move slowly because of coordination.</p>
 <p>You know the pattern. You&#39;re building a feature that touches three systems. You own one of them. The other two are managed by developers with their own priorities, their own sprints, their own backlogs. So you schedule a meeting. You explain what you need. They agree it&#39;s important but can&#39;t get to it for two weeks. You context-switch to something else. Two weeks later, that piece is done but now you need infrastructure changes, and that developer is mid-sprint on something else. Another meeting. Another wait.</p>
 <p>The engineering work might take two weeks. The coordination adds months.</p>
@@ -203,7 +209,7 @@
 <p>The coordination tax is one of the main reasons enterprise software moves slowly. When a single developer can work across stack boundaries, you don&#39;t just save that developer&#39;s time. You eliminate the meetings. You eliminate the prioritization discussions. You eliminate the context-switching for everyone involved. The Salesforce developer stays focused on his priorities. The platform engineer stays focused on hers. And the feature ships anyway.</p>
 <p>This favors a certain kind of developer. Generalists who think in systems. Developers who are product-minded, who understand the full pipeline from sales call to user experience, and who are willing to step into unfamiliar territory. AI doesn&#39;t make you an expert in every tool. But it makes you productive enough in unfamiliar tools that you can stop waiting and start building.</p>
 <p>The bottleneck in most organizations was never the engineering. It was the coordination. And that bottleneck is starting to disappear.</p>
-
+<!--/email_off-->
       </div>
     </article>
 

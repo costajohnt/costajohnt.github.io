@@ -91,8 +91,8 @@
   <link rel="alternate" type="text/markdown" href="index.md">
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/styles/post.css">
+  <link rel="stylesheet" href="/styles.css?v=73a7aa35f8">
+  <link rel="stylesheet" href="/styles/post.css?v=abfaa26d3f">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -149,6 +149,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -177,7 +183,7 @@
       </header>
 
       <div class="post-body">
-        <p class="post-lede">Four months, 100 merged PRs to repos with 300+ stars, in languages I don't use professionally. Here's what I learned about AI-assisted open source contribution.</p>
+        <!--email_off--><p class="post-lede">Four months, 100 merged PRs to repos with 300+ stars, in languages I don't use professionally. Here's what I learned about AI-assisted open source contribution.</p>
         <p><em>Update, November 2026: the count is past 350 now, and 67 of those are in Ink. <a href="/writing/top-oss-contributor/">How to Become a Top Contributor to an Open Source Project</a> picks up where this post ends.</em></p>
 <p>My first contribution in this run was to Owncast, a self-hosted live streaming platform written in Go. I had never used it and I had never written Go. I found an issue, pointed Claude Code at it, and it implemented a fix. I spun up the app locally and verified it worked. Not that it compiled, not that tests passed, but that I could see with my own eyes that the behavior changed. That was the moment I realized AI could make real contributions to open source, not documentation typos but actual features and bug fixes to production software.</p>
 <p>Four PRs merged. That was the beginning.</p>
@@ -203,7 +209,7 @@
 <p>This has been genuinely fun. That&#39;s the part I didn&#39;t expect. I thought it would be a useful exercise for dogfooding and building a contribution history, and it has been both. But it&#39;s also been one of the best ways to learn what AI-assisted development can actually do when you take it seriously. Not as a demo, not as a toy project, but as a sustained practice of shipping real code to real projects that real people depend on.</p>
 <p>When I started, I thought the constraint on contributing to open source was knowing the right language or understanding someone else&#39;s codebase. It&#39;s not. The constraint was always time and context, and those are exactly the things that have changed.</p>
 <p>OSS Autopilot is <a href="https://github.com/costajohnt/oss-autopilot">open source</a>. It works as a Claude Code plugin, an MCP server for Cursor and Claude Desktop, or a standalone CLI. If you&#39;re contributing to open source and juggling more than a handful of PRs, it might save you the same headaches it saved me.</p>
-
+<!--/email_off-->
       </div>
     </article>
 

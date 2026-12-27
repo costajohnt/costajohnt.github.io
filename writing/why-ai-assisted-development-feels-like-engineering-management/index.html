@@ -91,8 +91,8 @@
   <link rel="alternate" type="text/markdown" href="index.md">
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/styles/post.css">
+  <link rel="stylesheet" href="/styles.css?v=73a7aa35f8">
+  <link rel="stylesheet" href="/styles/post.css?v=abfaa26d3f">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -149,6 +149,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -174,7 +180,7 @@
       </header>
 
       <div class="post-body">
-        <p class="post-lede">Years of code review and managing developers prepared me for AI-assisted development. Directing Claude is planning, reviewing and course correcting: management.</p>
+        <!--email_off--><p class="post-lede">Years of code review and managing developers prepared me for AI-assisted development. Directing Claude is planning, reviewing and course correcting: management.</p>
         <p>In 2021, I was grinding to hit a deadline. It was stressful. Multiple developers were working on the same parts of the codebase simultaneously, which meant constant merge conflicts that needed constant management. We took on a lot of tech debt and cut features just to ship. The result was a product no one was really happy with. The business was moving fast with limited developer resources, and we were on to the next project before we could clean up the mess.</p>
 <p>I was unhappy with the quality of the work we were putting out despite the extra time and effort required to ship. I&#39;ve always leaned toward reliability and maintainability. I understand the need to balance these tradeoffs based on business needs, but shipping janky code fast has never sat well with me. I was getting burned out on feature work and looking to pivot.</p>
 <p>Luckily, I had a great manager who wanted to help. I joined our SRE subgroup and stepped away from features. One of the responsibilities of our small group was to handle all code review for the entire development team.</p>
@@ -190,7 +196,7 @@
 <h2>The Point</h2>
 <p>Real AI-driven development is more akin to a tech lead, staff engineer, or engineering manager role than traditional IC work. You&#39;re planning. You&#39;re reviewing. You&#39;re making architectural decisions. You&#39;re unblocking.</p>
 <p>I used to think stepping away from code was a detour. Now it feels like preparation.</p>
-
+<!--/email_off-->
       </div>
     </article>
 

@@ -91,8 +91,8 @@
   <link rel="alternate" type="text/markdown" href="index.md">
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/styles/post.css">
+  <link rel="stylesheet" href="/styles.css?v=73a7aa35f8">
+  <link rel="stylesheet" href="/styles/post.css?v=abfaa26d3f">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -149,6 +149,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -175,7 +181,7 @@
       </header>
 
       <div class="post-body">
-        <p class="post-lede">A week with Claude Fable 5: a whole-fleet audit, nine merged PRs, a local macOS dictation app, and a PR-history miner, with cheaper models doing the execution.</p>
+        <!--email_off--><p class="post-lede">A week with Claude Fable 5: a whole-fleet audit, nine merged PRs, a local macOS dictation app, and a PR-history miner, with cheaper models doing the execution.</p>
         <p>Anthropic shipped Claude Fable 5, the first model in a new tier that sits above Opus. I got a window of heavy access to it, and instead of handing it tickets I handed it everything I own. This is a show and tell of what came out of it.</p>
 <p>What makes it different is altitude. The models before it were already excellent executors. Fable is the first one that felt clearly better at the level above that. It plans well, it keeps track of a sprawling amount of state without losing the plot, and it dispatches subagents to implement parts of its own plan while it stays at the system level. It also surfaced problems and feature ideas in my projects that passes with Opus and Sonnet never mentioned. That&#39;s a qualitative read, and it held up across project after project.</p>
 <h2>The audit sweep</h2>
@@ -191,7 +197,7 @@
 <h2>What I couldn&#39;t do before</h2>
 <p>A lot of this I could not have pulled off a month ago. The earlier models wrote perfectly good code, but they lost the thread on anything this sprawling. Fable held it. It kept a whole worklist, a homelab, and a handful of repos in its head at once, decided what mattered, and handed the busywork down to cheaper models. The expensive model is worth it for judgment and orchestration; most of the work below that line runs fine without it.</p>
 <p>All of it ran on the <a href="https://jcosta.tech/writing/always-on-claude-home-lab-node/">same setup</a> I&#39;ve written about before: the skills and instructions that guide the agents, the <a href="https://jcosta.tech/writing/how-i-give-claude-code-a-persistent-brain-in-obsidian/">persistent memory</a> they share across sessions, and now a local voice loop to drive it. Fable took the whole thing as it was and used it better than anything before it.</p>
-
+<!--/email_off-->
       </div>
     </article>
 

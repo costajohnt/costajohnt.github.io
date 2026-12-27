@@ -91,8 +91,8 @@
   <link rel="alternate" type="text/markdown" href="index.md">
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/styles/post.css">
+  <link rel="stylesheet" href="/styles.css?v=73a7aa35f8">
+  <link rel="stylesheet" href="/styles/post.css?v=abfaa26d3f">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -149,6 +149,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -174,7 +180,7 @@
       </header>
 
       <div class="post-body">
-        <p class="post-lede">Coding agents stop early and claim they finished. A deterministic Go orchestrator gates every phase on evidence, re-running the tests instead of trusting them.</p>
+        <!--email_off--><p class="post-lede">Coding agents stop early and claim they finished. A deterministic Go orchestrator gates every phase on evidence, re-running the tests instead of trusting them.</p>
         <p>What I want from a coding agent is to hand off a real piece of work and trust it gets done without me watching. The agents I use are most of the way there. They write good code, and they can already handle the basic agentic tasks. They can test changes on the command line or in the browser. What&#39;s missing is reliability across a long list. When I hand off a ten-step job, I need all ten steps done, not just the first six.</p>
 <p>The failure mode that blocks that is laziness.</p>
 <p>I hit it building something that runs a multi-step job end to end. The kind of work that&#39;s a whole sequence rather than a single task: plan it, write it, test it, review it, carry it through to a finished, verified change. A lot of steps, some with their own inner loops.</p>
@@ -209,7 +215,7 @@
 <p>The state machine works because it doesn&#39;t ask. The agent can want to skip the test all it likes; the orchestrator runs the test itself before advancing, so wanting to skip it accomplishes nothing. You stop arguing with the model&#39;s incentives and build a structure where the shortcuts aren&#39;t reachable.</p>
 <p>That&#39;s the thesis. Deterministic control flow, deterministic gates, evidence instead of claims. The agent still does the creative work, writing the code, which is what it&#39;s genuinely good at. It just doesn&#39;t get to be the judge of whether it finished.</p>
 <p>Underneath all of it, the thing I was actually after is altitude. Once I can trust a handed-off job to run to completion, I stop needing to sit in the diff watching it happen. I can spend attention on what the work should be instead of whether it got done. Reliable completion is the unlock. The state machine is just how I bought it.</p>
-
+<!--/email_off-->
       </div>
     </article>
 

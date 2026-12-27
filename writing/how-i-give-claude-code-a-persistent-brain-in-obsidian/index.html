@@ -91,8 +91,8 @@
   <link rel="alternate" type="text/markdown" href="index.md">
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/styles/post.css">
+  <link rel="stylesheet" href="/styles.css?v=73a7aa35f8">
+  <link rel="stylesheet" href="/styles/post.css?v=abfaa26d3f">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -149,6 +149,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -174,7 +180,7 @@
       </header>
 
       <div class="post-body">
-        <p class="post-lede">Wire an Obsidian vault into Claude Code so project state lives in markdown and new info is routed to the right note as you talk. Copy-paste prompt included.</p>
+        <!--email_off--><p class="post-lede">Wire an Obsidian vault into Claude Code so project state lives in markdown and new info is routed to the right note as you talk. Copy-paste prompt included.</p>
         <p>Now when I open a Claude Code session on a project I have not touched in two weeks, it knows where things stand before I type anything: the open decisions, the last thing I changed, what is blocked. I never paste any of that in. It reads the state from my notes, because every earlier session wrote it back there as we worked.</p>
 <p>That is the payoff, and it comes from pairing two tools. Persistent memory matters for any project bigger than a single session. Context windows have limits, conversations end, and Claude&#39;s built-in auto-memory is good for facts about you, not for the state that moves day to day. Markdown is the natural place to put that state. LLMs read and write it fluently, and Obsidian handles linking, search, and frontmatter across thousands of notes.</p>
 <p>The setup has two halves. The first keeps the vault current automatically as you work, and there is a copy-paste prompt at the end that wires it for you. The second keeps the vault safe by syncing it offsite, which is a couple of extra hooks I show on their own.</p>
@@ -273,7 +279,7 @@ Important rules:
 - No file deletion in this prompt. Only additions and moves.
 - No hook may emit `decision: &quot;block&quot;` or exit non-zero on a path that drops user input. UserPromptSubmit blocking would silently swallow my prompts; Stop blocking would trap me in a loop.
 - If I have an auto-commit setup (launchd, cron, git hook), say so in your summary so I know my changes will land automatically.</code></pre>
-
+<!--/email_off-->
       </div>
     </article>
 

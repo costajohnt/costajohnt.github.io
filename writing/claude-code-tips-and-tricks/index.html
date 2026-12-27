@@ -91,8 +91,8 @@
   <link rel="alternate" type="text/markdown" href="index.md">
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/styles/post.css">
+  <link rel="stylesheet" href="/styles.css?v=73a7aa35f8">
+  <link rel="stylesheet" href="/styles/post.css?v=abfaa26d3f">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -149,6 +149,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -174,7 +180,7 @@
       </header>
 
       <div class="post-body">
-        <p class="post-lede">Practical Claude Code tips: plan mode, CLAUDE.md files, oversight tiers, context window management, sub-agents, hooks, plugins, and the tools that make it work.</p>
+        <!--email_off--><p class="post-lede">Practical Claude Code tips: plan mode, CLAUDE.md files, oversight tiers, context window management, sub-agents, hooks, plugins, and the tools that make it work.</p>
         <h2><strong>Plan First, Code Second</strong></h2>
 <p>The single most impactful habit is planning before implementation.</p>
 <h3><strong>Use Plan Mode</strong></h3>
@@ -300,7 +306,7 @@
 </li>
 </ol>
 <p>These practices compound. The more of them you adopt, the more you can trust Claude to do. The faster you move.</p>
-
+<!--/email_off-->
       </div>
     </article>
 

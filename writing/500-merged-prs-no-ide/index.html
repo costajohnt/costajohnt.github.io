@@ -91,8 +91,8 @@
   <link rel="alternate" type="text/markdown" href="index.md">
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/styles/post.css">
+  <link rel="stylesheet" href="/styles.css?v=73a7aa35f8">
+  <link rel="stylesheet" href="/styles/post.css?v=abfaa26d3f">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -149,6 +149,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -175,7 +181,7 @@
       </header>
 
       <div class="post-body">
-        <p class="post-lede">500 merged PRs into 124 open source projects this year, without an IDE. Agents write, review, and test the code, and my work is the factory that runs them.</p>
+        <!--email_off--><p class="post-lede">500 merged PRs into 124 open source projects this year, without an IDE. Agents write, review, and test the code, and my work is the factory that runs them.</p>
         <p>In November I was on paternity leave, holding a sleeping baby for hours at a time with one hand free. That hand ran my open source work from my phone. Most of it was watching agents work, reading their reports, and asking them to improve <a href="https://github.com/costajohnt/oss-autopilot">OSS Autopilot</a>, the Claude Code plugin I built to run my contributions. 183 of my pull requests merged that month.</p>
 <p>In April I wrote about <a href="/writing/100-merged-prs-what-i-learned-contributing-to-open-source-with-ai/">my first 100 merged PRs</a>. On December 6 the count for the year reached 500, all merged into other people&#39;s projects with at least 100 stars. They span 124 projects in 11 languages. 93 are in Ink, React for the terminal, where I&#39;m now the <a href="/writing/top-oss-contributor/">second-largest contributor</a>. My GitHub contribution graph shows 26,245 contributions this year, up from 551 in 2025.</p>
 <p>I didn&#39;t open an IDE once this year.</p>
@@ -202,7 +208,7 @@
 <p>That makes the factory the part worth building, and it matters more with every model release. In 2027 I want its output trustworthy without me watching, fewer loops that need me, more work running in parallel, and bigger projects handed to it.</p>
 <p>Getting to 100 took four months. Getting to 500 took a factory.</p>
 <p><a href="https://github.com/costajohnt/oss-autopilot">OSS Autopilot</a> is open source.</p>
-
+<!--/email_off-->
       </div>
     </article>
 

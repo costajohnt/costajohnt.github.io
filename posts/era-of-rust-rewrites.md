@@ -41,7 +41,7 @@ That's what makes a rewrite safe now. The best candidates are slow, widely used 
 
 ---
 
-*rbcop is MIT licensed and [on GitHub](https://github.com/costajohnt/rbcop). Add `gem "rbcop", require: false` and run `bundle exec rbcop`, or use `costajohnt/rbcop@v0.1.2` in GitHub Actions. If it disagrees with RuboCop anywhere, that's a bug, and I want the issue.*
+*rbcop is MIT licensed and [on GitHub](https://github.com/costajohnt/rbcop). Add `gem "rbcop", require: false` and run `bundle exec rbcop`, or use `costajohnt/rbcop@v0.8.0` in GitHub Actions. If it disagrees with RuboCop anywhere, that's a bug, and I want the issue.*
 
 *rbcop is a port of RuboCop, created by Bozhidar Batsov. Its cops, messages and default config are his and RuboCop's contributors' work, used under the MIT license.*
 

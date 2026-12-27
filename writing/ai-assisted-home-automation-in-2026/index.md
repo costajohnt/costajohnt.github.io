@@ -98,16 +98,16 @@ Claude Code investigates, finds that the ring-mqtt container stopped, restarts i
 - alias: "Lock All Doors When Alarm Armed"
   trigger:
     - platform: state
-      entity_id: alarm_control_panel.oakland_alarm
+      entity_id: alarm_control_panel.home_alarm
       to: "armed_home"
     - platform: state
-      entity_id: alarm_control_panel.oakland_alarm
+      entity_id: alarm_control_panel.home_alarm
       to: "armed_away"
   action:
     - service: lock.lock
       target:
         entity_id:
-          - lock.aqara_smart_lock_u100
+          - lock.front_door
           - lock.back_door
           - lock.side_gate
 ```
@@ -128,5 +128,5 @@ That's the stack for 2026.
 
 [3] Why containers instead of bare metal? I can run multiple services on the same hardware without them stepping on each other. Home Assistant, Pi-hole, a media server, whatever. Each runs in its own container with its own dependencies. Updates are clean, backups are simple, and if a container misbehaves, you restart it without touching anything else.
 
-[4] Voice-to-text options: [Wispr Flow](https://www.wispr.ai/) and [VoiceInk](https://www.voiceink.app/) both work well. They transcribe in real-time as you speak, so you can dictate directly into the terminal.
+[4] Voice-to-text options: [Wispr Flow](https://www.wispr.ai/) and [VoiceInk](https://tryvoiceink.com/) both work well. They transcribe in real-time as you speak, so you can dictate directly into the terminal.
 

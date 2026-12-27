@@ -91,8 +91,8 @@
   <link rel="alternate" type="text/markdown" href="index.md">
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/styles/post.css">
+  <link rel="stylesheet" href="/styles.css?v=73a7aa35f8">
+  <link rel="stylesheet" href="/styles/post.css?v=abfaa26d3f">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -149,6 +149,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -174,7 +180,7 @@
       </header>
 
       <div class="post-body">
-        <p class="post-lede">How I turned a 2019 MacBook Pro into an always-on home lab node running Claude Code, reachable from my phone over Tailscale on a Max subscription.</p>
+        <!--email_off--><p class="post-lede">How I turned a 2019 MacBook Pro into an always-on home lab node running Claude Code, reachable from my phone over Tailscale on a Max subscription.</p>
         <p>My 2019 MacBook Pro had been sitting in a drawer for a year. Now it runs closed, plugged into power and ethernet, on a shelf in the house, and it is the single most useful machine I own. It is always on, I can talk to it from my phone, and it runs Claude all day whether I am at my desk or not. I think of it as my own open Claude, an always-on Claude that I control, and it cost me an old laptop and an afternoon.</p>
 <p>The thing that makes an always-on Claude worth building is what &quot;always on&quot; actually buys you. It can do scheduled work. Cron jobs, a weekly review that runs Saturday morning, a job that checks something overnight and has an answer waiting for me. It has access to my tools and the internet, so it can actually do things, not just talk about them. And because it never goes to sleep, I can reach it from anywhere and pick up exactly where I left off.</p>
 <h2>The trade-off everyone hits</h2>
@@ -201,7 +207,7 @@ tmux attach -t claude</code></pre>
 <h2>What this gets me day to day</h2>
 <p>The shelf laptop runs a scheduled review of my trading strategy every Saturday morning whether I remember it or not. If I think of something on a walk, I open Moshi, attach to the running session, and pick up the exact conversation I left at my desk. When I sit back down at my computer, it is all still there. The machine never sleeps, never loses state, and never charges me by the token for the privilege.</p>
 <p>If you have an old laptop in a drawer, this is a good use for it. Plug it into power and ethernet, keep it awake with the lid closed, put it on Tailscale, run your sessions inside tmux, and point Claude agents at that one machine. You get an always-on Claude you own, reachable from everywhere, on a subscription instead of a meter.</p>
-
+<!--/email_off-->
       </div>
     </article>
 

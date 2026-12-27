@@ -91,8 +91,8 @@
   <link rel="alternate" type="text/markdown" href="index.md">
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/styles/post.css">
+  <link rel="stylesheet" href="/styles.css?v=73a7aa35f8">
+  <link rel="stylesheet" href="/styles/post.css?v=abfaa26d3f">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -149,6 +149,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -179,7 +185,7 @@
       </header>
 
       <div class="post-body">
-        <p class="post-lede">groovyfmt formats and lints Groovy, Gradle and Jenkinsfiles in one Rust binary. Tested on more than 6,000 open source repos, it found real bugs now fixed in Apache Solr, Beam, Spinnaker and Nextflow.</p>
+        <!--email_off--><p class="post-lede">groovyfmt formats and lints Groovy, Gradle and Jenkinsfiles in one Rust binary. Tested on more than 6,000 open source repos, it found real bugs now fixed in Apache Solr, Beam, Spinnaker and Nextflow.</p>
         <p>Groovy runs a huge share of the world&#39;s builds and CI. Every Gradle build written in the Groovy DSL and every Jenkinsfile is Groovy. Yet it has never had a quick, dependable formatter you can drop into a pre-commit hook or a CI step. groovyfmt is that tool.</p>
 <h2>What it does</h2>
 <p>groovyfmt formats and lints Groovy, Gradle build scripts and Jenkinsfiles. It&#39;s a single native binary written in Rust, so there&#39;s no JVM to start and a whole repository formats in seconds. It can fix many lint findings automatically, reads existing CodeNarc configs, and plugs into VS Code, IntelliJ, GitHub Actions and pre-commit.</p>
@@ -193,10 +199,11 @@
 <p><strong>Gradle users</strong> with Groovy DSL builds, from single projects to large multi-module builds.</p>
 <p><strong>Groovy, Grails and Spock developers</strong> who want the same fast formatting other languages take for granted.</p>
 <h2>Try it</h2>
-<pre data-lang="bash"><code>brew install costajohnt/tap/groovyfmt
+<pre data-lang="bash"><code>brew trust costajohnt/tap   # Homebrew 7 and later
+brew install costajohnt/tap/groovyfmt
 groovyfmt --check .</code></pre>
 <p>It&#39;s also on npm, crates.io, the VS Code Marketplace and ghcr.io as a Docker image. The project page at <a href="https://jcosta.tech/groovyfmt/">jcosta.tech/groovyfmt</a> shows a before and after. Source and docs are at <a href="https://github.com/costajohnt/groovyfmt">github.com/costajohnt/groovyfmt</a>.</p>
-
+<!--/email_off-->
       </div>
     </article>
 
