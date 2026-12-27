@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 566,
+    "prsMerged": 567,
     "repos": "132+",
     "languages": 11
   },
@@ -43,12 +43,12 @@
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "157.2k"
+      "stars": "157.3k"
     },
     {
       "repo": "Homebrew/brew",
       "url": "https://github.com/Homebrew/brew",
-      "stars": "50.6k",
+      "stars": "50.7k",
       "prs": 9
     },
     {
@@ -92,12 +92,12 @@
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "157.2k"
+      "stars": "157.3k"
     },
     {
       "repo": "Homebrew/brew",
       "url": "https://github.com/Homebrew/brew",
-      "stars": "50.6k",
+      "stars": "50.7k",
       "prs": 9
     },
     {
@@ -127,7 +127,7 @@
     {
       "repo": "punkpeye/awesome-mcp-servers",
       "url": "https://github.com/punkpeye/awesome-mcp-servers",
-      "stars": "99.6k"
+      "stars": "99.7k"
     },
     {
       "repo": "uutils/coreutils",
@@ -206,7 +206,7 @@
     {
       "repo": "THU-MAIC/OpenMAIC",
       "url": "https://github.com/THU-MAIC/OpenMAIC",
-      "stars": "49.4k"
+      "stars": "49.5k"
     },
     {
       "repo": "akitaonrails/ai-memory",
@@ -504,16 +504,16 @@
       "stars": "3.6k"
     },
     {
+      "repo": "EchoMuse",
+      "url": "https://github.com/wilbowes/EchoMuse",
+      "stars": "1.8k",
+      "prs": 4
+    },
+    {
       "repo": "core",
       "url": "https://github.com/openremote/core",
       "stars": "2.3k",
       "prs": 2
-    },
-    {
-      "repo": "EchoMuse",
-      "url": "https://github.com/wilbowes/EchoMuse",
-      "stars": "1.8k",
-      "prs": 3
     },
     {
       "repo": "awesome-claude-code-toolkit",
@@ -655,7 +655,7 @@
     {
       "repo": "zanadir",
       "url": "https://github.com/MustacheCase/zanadir",
-      "stars": "212",
+      "stars": "213",
       "prs": 9
     },
     {
