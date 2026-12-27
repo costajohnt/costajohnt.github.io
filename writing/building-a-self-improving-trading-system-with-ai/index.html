@@ -91,8 +91,8 @@
   <link rel="alternate" type="text/markdown" href="index.md">
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/styles/post.css">
+  <link rel="stylesheet" href="/styles.css?v=73a7aa35f8">
+  <link rel="stylesheet" href="/styles/post.css?v=abfaa26d3f">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -149,6 +149,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -173,7 +179,7 @@
       </header>
 
       <div class="post-body">
-        <p class="post-lede">I built a trading bot that edits its own code. An AI agent reviews performance weekly, runs backtests, and ships strategy changes within hardcoded safety rails.</p>
+        <!--email_off--><p class="post-lede">I built a trading bot that edits its own code. An AI agent reviews performance weekly, runs backtests, and ships strategy changes within hardcoded safety rails.</p>
         <p>I built an automated paper trading system. Then I gave it an AI agent that reviews its own performance and deploys improvements. Here&#39;s what that looks like in practice, and what I learned about giving an AI real autonomy over a system that matters.</p>
 <h2>The System</h2>
 <p>The trading system runs on Alpaca&#39;s paper trading API. It combines four strategies: mean reversion with weekly trend confirmation, AI-powered news sentiment, Finnhub insider trading signals, and momentum detection. Every trade goes through three layers of analysis before execution. Position sizing is conviction-based and capped. Sector exposure is tracked and limited.</p>
@@ -217,7 +223,7 @@
 <p>What it has done is run shadow experiments. It noticed that positions were showing poor risk/reward asymmetry (6% take-profit vs 12% stop-loss) and created an experiment to test tighter trailing stops without actually changing anything in production. It also paused the screener strategy entirely after the win rate dropped below 30%, which is exactly the kind of tactical decision it&#39;s designed to make.</p>
 <p>So the system is working as intended. It&#39;s observing, gathering data, making small low-risk moves, and waiting for evidence before committing to real changes. It&#39;s not making money, but it&#39;s not supposed to yet.</p>
 <p>The idea is that over time, as it accumulates enough trades and enough data, it starts proving gains in paper trading. If it can demonstrate consistent improvement over months of autonomous operation, then maybe it earns the right to trade with real money. That&#39;s the experiment.</p>
-
+<!--/email_off-->
       </div>
     </article>
 

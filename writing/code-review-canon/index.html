@@ -91,8 +91,8 @@
   <link rel="alternate" type="text/markdown" href="index.md">
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/styles/post.css">
+  <link rel="stylesheet" href="/styles.css?v=73a7aa35f8">
+  <link rel="stylesheet" href="/styles/post.css?v=abfaa26d3f">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -149,6 +149,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -174,7 +180,7 @@
       </header>
 
       <div class="post-body">
-        <p class="post-lede">Code review stalls when teams don't agree on what 'approved' means. A canon of shared standards, plus someone accountable for review, fixes the bottleneck.</p>
+        <!--email_off--><p class="post-lede">Code review stalls when teams don't agree on what 'approved' means. A canon of shared standards, plus someone accountable for review, fixes the bottleneck.</p>
         <p>You finish your code change, go through several rounds of self-review and testing, fix issues, and get CI passing. You have a polished piece of work that&#39;s ready to go.</p>
 <p>You put it up for review, and nothing happens. Maybe for several days. You ping the team in Slack asking for a review. Still nothing. You start reaching out to colleagues directly, almost asking for a favor. Meanwhile the business is expecting this work. You&#39;ve moved on to another task because you&#39;re blocked, and now you&#39;re juggling multiple open stories at the same time. Across the team, there&#39;s a backlog of open PRs in various states, and everyone is in the same position.</p>
 <p>This is the pattern on every team that treats code review as an informal, &quot;look at PRs when you can&quot; process. Work piles up in a single state. Developers take on more work because they&#39;re blocked on the last thing, which means more context switching, which means lower quality on everything. The cognitive load of juggling multiple half-finished tasks is real, and it compounds across the whole team.</p>
@@ -246,7 +252,7 @@
 <p><strong>For reviewers</strong>, the job gets easier and more focused. Most style and convention issues are caught by automation before you ever open the PR. You spend your time on design, correctness, and business logic instead of formatting and naming.</p>
 <p><strong>For the business</strong>, the code that reaches production is more resilient, more consistent, and easier to extend. New developers ramp up faster because the codebase looks the same everywhere and the canon answers most of their &quot;how should I do this&quot; questions. The team isn&#39;t constantly relitigating decisions that were already made.</p>
 <p>None of this is revolutionary. It&#39;s just the difference between a team that has made decisions and a team that hasn&#39;t. The canon is the proof that you&#39;ve done the work.</p>
-
+<!--/email_off-->
       </div>
     </article>
 

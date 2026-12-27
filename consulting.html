@@ -85,7 +85,7 @@
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
   <!-- END:HEAD_FONTS -->
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=73a7aa35f8">
 
   <style>
     .consulting-page {
@@ -216,6 +216,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -228,7 +234,7 @@
       <h1>Consulting</h1>
 
       <p>
-        I'm a principal cloud engineer at HPE with more than a decade of engineering leadership at fast-moving teams. I take on a small number of advisory engagements on the side — not full-time roles, but focused work where I can add real leverage in a short window.
+        I'm a principal cloud engineer at HPE with more than a decade of building software, much of it leading teams. I take on a small number of advisory engagements on the side. These are not full-time roles, but focused work where I can add real leverage in a short window.
       </p>
 
       <h2>What I help with</h2>
@@ -248,9 +254,8 @@
         I'm based in Oakland, California and work in the Pacific time zone. I'm selectively available for new engagements. The best way to start is an email with a short description of what you're working on.
       </p>
 
-      <!-- TODO: replace mailto CTA with Cal.com/Calendly link when set up -->
       <div class="consulting-cta">
-        <a href="mailto:costajohnt@gmail.com">costajohnt@gmail.com</a>
+        <!--email_off--><a href="mailto:costajohnt@gmail.com">costajohnt@gmail.com</a><!--/email_off-->
       </div>
     </main>
 
@@ -262,9 +267,5 @@
     </footer>
     <!-- END:FOOTER -->
   </div>
-  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/gsap.min.js" integrity="sha384-pEQB1h4Zmn9xhS6jotzltHSIQq6N0Oh3BXkCNOH5LKI81R2NRbb9efarAJYw9gTY" crossorigin="anonymous"></script>
-  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/ScrollTrigger.min.js" integrity="sha384-TgZ1GoXcDnrw/czNfaiSZSFV1zgIRv8aQOevBA8ppS4SkNONmzYfjARpXsDfdnUE" crossorigin="anonymous"></script>
-  <script defer src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js" integrity="sha384-tKsJDT6PlUI0pSBt9/sBKJluKgA19/a6mBrDsZaXotLB4ZYfMGM6xt6/WgGpYhTm" crossorigin="anonymous"></script>
-  <script defer src="animations.js"></script>
 </body>
 </html>

@@ -2,7 +2,7 @@
 
 Static portfolio and blog (vanilla HTML/CSS/JS, GitHub Pages). Generated content is injected between HTML marker comments; OSS stats and blog pages rebuild daily via GitHub Actions. No manual data entry.
 
-Deployment is artifact-based (hybrid model): generated files stay committed on main for data history and local dev, but the live site is served from an explicit artifact assembled by `deploy.yml`. Only the include list in that workflow is public; `scripts/`, `docs/`, `posts/`, `partials/`, and repo metadata are not served.
+Deployment is artifact-based (hybrid model): generated files stay committed on main for data history and local dev, but the live site is served from an explicit artifact assembled by `scripts/assemble-site.mjs`. Only the lists in that script are public; `scripts/`, `docs/`, `posts/`, `partials/`, and repo metadata are not served.
 
 ## Overview
 
@@ -15,7 +15,7 @@ GitHub API ──> update-oss-stats.mjs ──> data/merged-prs.json
                                         data/oss-stats.json
                                         data/projects.json
 
-posts + data ──> generate-feed.mjs ──> feed.xml, sitemap.xml, llms.txt
+posts + data ──> generate-feed.mjs ──> feed.xml, sitemap.xml, llms.txt, llms-full.txt
 
 data + partials/ ──> embed-data.mjs ──> markers in index.html,
                                         contributions.html, writing.html,
@@ -65,12 +65,7 @@ All data lives in `data/`:
 
 ## CHROME_PAGES
 
-`scripts/lib/pages.mjs` is the single source of truth for the hand-authored pages that carry injected chrome and belong in sitemap.xml: index, writing, contributions, about, now, testimonials, contact, 404 (sitemap excludes 404; list order is sitemap order). Two shell consumers cannot import it and carry hand-synced copies, each with a comment pointing back:
-
-- `.githooks/pre-commit` (auto-stage list)
-- `.github/workflows/build-site.yml` (git add list)
-
-Editing `CHROME_PAGES` means updating both mirrors.
+`scripts/lib/pages.mjs` is the single source of truth for the hand-authored pages that carry injected chrome and belong in sitemap.xml: index, writing, contributions, about, now, testimonials, contact, consulting, 404 (sitemap excludes 404; list order is sitemap order). `assemble-site.mjs` (deploy), `publish-post.mjs` and `generate-feed.mjs` import it. The two shell consumers, `.githooks/pre-commit` and `build-site.yml`, stage every root `*.html`. A new page needs only its entry in this list, plus a line in the "Key pages" section of `buildLlmsTxt`, which a test checks.
 
 ## Scripts
 
@@ -92,22 +87,23 @@ Reads the JSON data files, generates HTML fragments, and replaces marker content
 
 ### `scripts/generate-feed.mjs`
 
-Generates three files from visible posts (archived and draft posts excluded):
+Generates four files from visible posts (archived and draft posts excluded):
 
 - `feed.xml` - RSS with cover enclosures (stats local cover files for real byte lengths)
 - `sitemap.xml` - static pages from `CHROME_PAGES`, post pages, and tag pages with 3+ posts. `lastmod` is honest: post pages use `updated:` frontmatter (never allowed to regress below the publish date) or the publish date; listing pages use the newest item they show; other static pages carry none
 - `llms.txt` - site summary plus every post with a link to its raw markdown
+- `llms-full.txt` - the full markdown of every post in one file
 
 Writes are skipped when nothing but volatile fields changed (`writeIfChanged`, ignoring `<lastBuildDate>`), so unchanged daily rebuilds produce no git churn.
 
 ### `scripts/update-oss-stats.mjs`
 
-Rebuilds the merged-PR list from scratch every run (all time, no incremental state) and derives OSS statistics.
+Searches for every merged PR on each run (all time) and derives OSS statistics. Rows from the last run that the search no longer returns are kept (`carryOverPRs`), so the count only goes up.
 
 1. Runs a GraphQL search for merged PRs authored by the user outside their own repos, split into `merged:` date ranges (`mergedRanges` in `lib/oss-stats.mjs`: everything before `SPLIT_FROM`, one range per finished month, then the current month) to stay under the search API's 1000-result cap. Stars and language come back inline
 2. Each range must return as many unique PRs as its `issueCount` (one retry, then the run fails and keeps yesterday's data); rows are deduplicated by URL (`uniqueByUrl`) within and across ranges
-3. Keeps PRs to repos with at least 100 stars (`MIN_STARS`, via `qualifyingPRs`), newest first
-4. Refuses to publish if the count drops more than 10% from the previous `oss-stats.json` (override with `FORCE=1`, or `force=true` on a manual Build Site run)
+3. Keeps PRs to repos with at least 100 stars when first counted (`MIN_STARS`, via `qualifyingPRs`), newest first
+4. Refuses to publish if the count drops at all from the previous `oss-stats.json` (override with `FORCE=1`, or `force=true` on a manual Build Site run)
 5. Derives `oss-stats.json` via `deriveOssStats`: repos ranked by `stars * sqrt(prCount)`, top 8 displayed; the file also records the rule (`minStars`, own repos excluded, all-time) for the GitHub profile README, which reads it from jcosta.tech
 6. Fetches live meta for `PROJECT_REPOS` into `projects.json`
 
@@ -115,27 +111,29 @@ Retries 403/429/5xx and network errors with backoff (honoring Retry-After); writ
 
 ### `scripts/publish-post.mjs`
 
-One-command publish: `node scripts/publish-post.mjs <slug>` (flags: `--publish`, `--cross-post-all`/`--devto`, `--skip-push`, `--skip-substack`). Loads `.env` if present. Steps:
+One-command publish: `node scripts/publish-post.mjs <slug>` (flags: `--publish`, `--cross-post-all`/`--devto`, `--skip-push`, `--skip-substack`). Loads `~/private-unversioned/jcosta-tech.env`, or `.env` as a fallback. Runs only on `main` unless `--skip-push`, which stops after the build and tests. Steps:
 
 1. Refuses posts marked `draft: true`
 2. `git pull --rebase` (reduces diverged-remote races with the daily workflow)
 3. Optimizes covers if ImageMagick is installed; fails if a cover has no `cover-meta.json` entry
-4. Runs build-posts, generate-feed, embed-data, then **`npm test` as a publish gate** (this script pushes directly to main; CI never gates it)
+4. Runs build-posts, generate-feed, embed-data, then **`npm test` as a publish gate** (this script pushes directly to main; CI runs after the fact)
 5. Commits and pushes; on rejection, `pull --rebase -X theirs`, regenerates, re-tests, and retries once
 6. Cross-posts to Substack (draft by default, `--publish` to go live) via the repo venv's Python and `cross-post-substack.py`; needs `SUBSTACK_COOKIE`
 7. Optionally cross-posts to Dev.to (`cross-post-devto.mjs`, needs `DEVTO_API_KEY`)
 8. Moves the matching draft to published in the Obsidian vault (`VAULT_DIR` override, then known per-machine locations)
 
-Cross-post failures are collected and reported at the end with exit 1 rather than aborting the git steps. Hashnode cross-posting was removed 2026-05-14 when Hashnode shut down their free GraphQL API; recover `cross-post-hashnode.mjs` from git history if that ever changes.
+Cross-post failures are collected and reported at the end with exit 1 rather than aborting the git steps.
 
 ### Cross-post scripts (Python + venv)
 
-`cross-post-substack.py` posts one slug to Substack via `python-substack`, converting markdown to Substack's ProseMirror JSON with `md_to_prosemirror.py` (markdown-it-py token walk). It polls the live post URL first because GitHub Pages takes 30-90s to deploy and Substack fetches the cover from jcosta.tech. Top-level dependencies live in `scripts/requirements.in`, pinned exactly because `python-substack` handles the session cookie (a compromised auto-upgraded release could exfiltrate it); `scripts/requirements.txt` is the lock compiled from it with `uv pip compile` (command at the top of `requirements.in`), pinning every transitive package (requests, urllib3, ...) with hashes, so pip refuses any file that differs from what was locked. Install into `.venv/` at the repo root with Python >= 3.10 (`python3.12 -m venv .venv && .venv/bin/pip install -r scripts/requirements.txt`). `publish-post.mjs` runs the Substack step only from `.venv/bin/python` and exits before anything ships if it is missing; macOS system `python3` (3.9) is too old for the pins.
+`cross-post-substack.py` posts one slug to Substack via `python-substack`, converting markdown to Substack's ProseMirror JSON with `md_to_prosemirror.py` (markdown-it-py token walk). It polls the live post URL first because GitHub Pages takes 30-90s to deploy and Substack fetches the cover (the `covers/og/` variant; full-size sources are not deployed) from jcosta.tech. Top-level dependencies live in `scripts/requirements.in`, pinned exactly because `python-substack` handles the session cookie (a compromised auto-upgraded release could exfiltrate it); `scripts/requirements.txt` is the lock compiled from it with `uv pip compile` (command at the top of `requirements.in`), pinning every transitive package (requests, urllib3, ...) with hashes, so pip refuses any file that differs from what was locked. Install into `.venv/` at the repo root with Python >= 3.10 (`python3.12 -m venv .venv && .venv/bin/pip install -r scripts/requirements.txt`). `publish-post.mjs` runs the Substack step only from `.venv/bin/python` and exits before anything ships if it is missing; macOS system `python3` (3.9) is too old for the pins.
 
 **Two markdown parsers, accepted:** the Node side renders posts with `marked` (the only npm dependency); the Substack path parses the same markdown again with `markdown-it-py`. The ProseMirror conversion needs a token-stream AST and the Substack client is Python, so each runtime keeps its own parser rather than bridging runtimes. Rendering can theoretically diverge between the site and Substack; in practice the posts use a common subset.
 
 ### Other scripts
 
+- `scripts/assemble-site.mjs` - copies the public file set into `_site/` and fails on any local link with no file behind it. Run by CI and by the deploy
+- `scripts/check-live.mjs` - after a deploy, requests every sitemap URL and fails on anything but 200 (403 and 429 only warn, since Cloudflare may refuse a runner)
 - `scripts/optimize-covers.mjs` - converts `assets/covers/*.{png,jpeg,jpg}` to WebP (720px cover + 112px thumb) and writes `cover-meta.json` for every cover. Encodes only covers missing an output plus any slugs named as arguments (`--all` re-encodes everything; `publish-post.mjs` passes its slug). Needs ImageMagick locally; outputs are committed, CI never runs it
 - `scripts/cross-post-devto.mjs` - Dev.to cross-post (single slug or `--all`, `--dry-run`)
 
@@ -154,6 +152,7 @@ Cross-post failures are collected and reported at the end with exit 1 rather tha
 | `posts.mjs` | `createRenderer`, `compareDatesDesc`, `computeRelatedPosts`, `shouldPruneDir` |
 | `post-list.mjs` | `renderWritingListHTML`, shared by index POSTS, writing ALL_POSTS, and tag pages; `thumbHTML` (also used by related posts) |
 | `oss-stats.mjs` | `MIN_STARS`, `qualifyingPRs`, `uniqueByUrl`, `SPLIT_FROM`, `mergedRanges`, `deriveOssStats` |
+| `assets.mjs` | `stampAssetVersions` (`?v=<hash>` on CSS and JS URLs), `localAssetRefs` (images a post uses, staged on publish) |
 | `sparkline.mjs` | `monthlyCounts`, `buildSparklineSVG` |
 | `projects.mjs` | `PROJECT_REPOS`, `mergeProjectMeta` (keeps the last good card meta when a repo fetch fails) |
 | `pins.mjs` | `parsePins`, `pinMismatches`, `PY_INSTALLED_VERSIONS` (publish-post checks the venv against `requirements.txt`) |
@@ -170,7 +169,8 @@ Cross-post failures are collected and reported at the end with exit 1 rather tha
 
 - Rejects staged cover images that have no `cover-meta.json` entry
 - Re-runs `build-posts.mjs` when `posts/`, `scripts/lib/`, `partials/`, or `build-posts.mjs` itself is staged; re-runs `embed-data.mjs` and `generate-feed.mjs` when those, the generators, or the data files are staged
-- Auto-stages whatever the regeneration changed (page list mirrors `CHROME_PAGES` by hand)
+- Refuses to run while `posts/` has unstaged or untracked files, because the build would publish them
+- Auto-stages whatever the regeneration changed
 
 ## GitHub Actions Workflows
 
@@ -183,13 +183,13 @@ Cross-post failures are collected and reported at the end with exit 1 rather tha
 ### `.github/workflows/deploy.yml`
 
 - **Triggers:** push to main, manual dispatch, and `workflow_call` from `build-site.yml` — the daily bot commit is pushed with `GITHUB_TOKEN`, which does not fire push-triggered workflows, so the daily build calls deploy explicitly after committing
-- **Steps:** checkout `main` (not the triggering SHA, so a workflow_call deploys the commit the daily build just pushed), copy the public file set into `_site/`, `upload-pages-artifact`, `deploy-pages`
+- **Steps:** checkout `main` (not the triggering SHA, so a workflow_call deploys the commit the daily build just pushed), `npm test`, `assemble-site.mjs`, `upload-pages-artifact`, `deploy-pages`, then `check-live.mjs`
 - The Pages source is set to GitHub Actions in repo settings (`build_type: workflow`); the custom domain (`jcosta.tech`) and HTTPS enforcement live in Pages settings, so no `CNAME` file ships in the artifact
 
 ### `.github/workflows/ci.yml`
 
 - **Triggers:** every pull request, push to main, manual dispatch
-- **Steps:** `node --check` on every `.mjs` (including `scripts/lib/`), `python3 -m py_compile` on the Python scripts, the Python converter suite in a throwaway `.venv` with the pinned `scripts/requirements.txt`, then `npm test`
+- **Steps:** `node --check` on every `.mjs` (including `scripts/lib/`), `python3 -m py_compile` on the Python scripts, the Python converter suite in a throwaway `.venv` with the pinned `scripts/requirements.txt`, `npm test`, a regeneration that must leave no diff, and `assemble-site.mjs`
 
 Note: `publish-post.mjs` pushes directly to main, so its own `npm test` gate is what protects publishes; CI on main runs after the fact.
 

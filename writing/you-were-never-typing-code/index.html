@@ -91,8 +91,8 @@
   <link rel="alternate" type="text/markdown" href="index.md">
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/styles/post.css">
+  <link rel="stylesheet" href="/styles.css?v=73a7aa35f8">
+  <link rel="stylesheet" href="/styles/post.css?v=abfaa26d3f">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -149,6 +149,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -174,7 +180,7 @@
       </header>
 
       <div class="post-body">
-        <p class="post-lede">Developers never typed all their code from scratch. AI is the latest tool in a long line, and rejecting it just makes you slower.</p>
+        <!--email_off--><p class="post-lede">Developers never typed all their code from scratch. AI is the latest tool in a long line, and rejecting it just makes you slower.</p>
         <p>A few years ago, I was reviewing code from dozens of developers across our team. One pattern I saw constantly: a dev would need a new API endpoint, so they&#39;d open an existing one, copy the whole thing, rename the route, swap out the model, adjust the logic, and submit a PR.</p>
 <p>I never told them to stop. That existing endpoint already followed our conventions, handled errors correctly, and had been battle-tested in production. Starting from scratch would have been slower and worse.</p>
 <p>That&#39;s how software gets built. Not by typing every line from memory, but by finding the right example and adapting it.</p>
@@ -190,7 +196,7 @@
 <p>Saying &quot;I&#39;m going back to writing my own code&quot; implies there was a time when you were writing it all yourself. There wasn&#39;t. The job was never typing. It was choosing the right pattern, reviewing what ships, and making the calls that tools can&#39;t make for you.</p>
 <p>The tools have evolved fast in the past year. But that job hasn&#39;t changed. The best engineers use what&#39;s available to them to ship value, and the ones paying attention are doing it now with AI.</p>
 <p>Rejecting better tools doesn&#39;t make you a better developer. It just makes you a slower one.</p>
-
+<!--/email_off-->
       </div>
     </article>
 

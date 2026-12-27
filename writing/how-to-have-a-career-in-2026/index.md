@@ -53,7 +53,7 @@ You don't need to know what you want to automate yet. This step is purely about 
 
 I can't emphasize this enough. The quality of everything that follows depends on how well you do this step.
 
-**Pro tip:** Use a speech-to-text tool for this. I use [Wispr Flow](https://www.wispr.flow). It lets you input three to five times as much information as you could by typing. When you're trying to dump your entire job description and daily workflow into the AI, speaking is dramatically faster.
+**Pro tip:** Use a speech-to-text tool for this. I use [Wispr Flow](https://wisprflow.ai/). It lets you input three to five times as much information as you could by typing. When you're trying to dump your entire job description and daily workflow into the AI, speaking is dramatically faster.
 
 ## Step 4: Ask How to Leverage AI
 
@@ -73,7 +73,7 @@ When you're set up with Claude Desktop and the connectors you've configured, the
 
 **[Claude](https://claude.ai)** for the AI itself. It's the best model available right now.
 
-**[Wispr Flow](https://www.wispr.flow)** for speech-to-text. Speaking is the fastest way to get large amounts of context into the AI.
+**[Wispr Flow](https://wisprflow.ai/)** for speech-to-text. Speaking is the fastest way to get large amounts of context into the AI.
 
 **[Obsidian](https://obsidian.md)** for note-taking. It stores everything in Markdown format, which is easy for you to read and, more importantly, easy for the AI to search and read as well. If you're going to be working with AI regularly, keeping your notes in a format the AI can consume is a force multiplier.
 
@@ -94,6 +94,6 @@ In order to stay ahead, you need to figure out how to increase your productivity
 - [Something Big Is Happening](https://shumer.dev/something-big-is-happening) by Matt Shumer. The viral essay on why AI is about to change everything for knowledge workers.
 - [Opus 4.6, Codex 5.3, and the Post-Benchmark Era](https://www.interconnects.ai/p/opus-46-vs-codex-53) by Nathan Lambert. A technical comparison of the latest models from Anthropic and OpenAI.
 - [Claude Desktop](https://claude.ai/download). Download and get started.
-- [Wispr Flow](https://www.wispr.flow). Speech-to-text that actually works.
+- [Wispr Flow](https://wisprflow.ai/). Speech-to-text that actually works.
 - [Obsidian](https://obsidian.md). Markdown-based note-taking.
 

@@ -91,8 +91,8 @@
   <link rel="alternate" type="text/markdown" href="index.md">
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/styles/post.css">
+  <link rel="stylesheet" href="/styles.css?v=73a7aa35f8">
+  <link rel="stylesheet" href="/styles/post.css?v=abfaa26d3f">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -149,6 +149,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -173,7 +179,7 @@
       </header>
 
       <div class="post-body">
-        <p class="post-lede">How a homelab grows from a few smart bulbs to Home Assistant, self-hosted services, and a small server rack, told through one real setup, stage by stage.</p>
+        <!--email_off--><p class="post-lede">How a homelab grows from a few smart bulbs to Home Assistant, self-hosted services, and a small server rack, told through one real setup, stage by stage.</p>
         <p>People ask what a homelab is, and the honest answer is that it&#39;s whatever happens after you buy one smart bulb and keep going. Mine grew one small decision at a time over many years, and looking back, each step followed from the limits of the one before it. This post walks through that path using my own setup as the case study, in the order it actually happened.</p>
 <h2>Stage one: smart lights and a cheap speaker</h2>
 <p>For a lot of people the start is home automation, and that was true for me. Many years ago I wanted Hue lights so I could have smart lighting with fun colors, and an Amazon Echo was cheap enough that adding voice control hands free felt like an easy win.</p>
@@ -207,7 +213,7 @@
 <p>So the next step is moving devices off the cloud and onto my local network only. Privacy is one benefit, and reliability is the other. If my internet goes out, or the vendor&#39;s service has an outage, nothing in my house changes, because as long as my own network is up, everything keeps working. I&#39;m doing that by moving Wi-Fi devices over to local protocols like Zigbee, Thread with Matter, Bluetooth, and my own wired Ethernet network.</p>
 <h2>How it adds up</h2>
 <p>That&#39;s the rundown of how this hobby gets out of hand, and why someone might end up building a homelab without ever deciding to. Mine happened organically, one limitation at a time.</p>
-
+<!--/email_off-->
       </div>
     </article>
 

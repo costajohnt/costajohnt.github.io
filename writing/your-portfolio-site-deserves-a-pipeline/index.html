@@ -91,8 +91,8 @@
   <link rel="alternate" type="text/markdown" href="index.md">
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/styles/post.css">
+  <link rel="stylesheet" href="/styles.css?v=73a7aa35f8">
+  <link rel="stylesheet" href="/styles/post.css?v=abfaa26d3f">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -149,6 +149,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -175,7 +181,7 @@
       </header>
 
       <div class="post-body">
-        <p class="post-lede">I gave my static HTML portfolio a real data pipeline with GitHub Actions, webhooks, and cron jobs. Blog posts and OSS stats update automatically. Open source.</p>
+        <!--email_off--><p class="post-lede">I gave my static HTML portfolio a real data pipeline with GitHub Actions, webhooks, and cron jobs. Blog posts and OSS stats update automatically. Open source.</p>
         <p><em>Update, November 2026: Hashnode shut down its free API in May, so the blog half of this pipeline is gone. Posts now build from markdown files in the repo. The open source stats half still runs as described.</em></p>
 <p>I recently rebuilt my portfolio site from scratch. No React. No Next.js. No build step. Just HTML, CSS, and a few scripts.</p>
 <p>It loads in under 200ms. There&#39;s nothing to hydrate, no bundle to download, no client-side rendering. It&#39;s the simplest thing I could have built.</p>
@@ -274,7 +280,7 @@
 </ol>
 <p>The whole thing is <a href="https://github.com/costajohnt/costajohnt.github.io">open source</a>. Fork it, rip out my content, keep the pipeline.</p>
 <p>The site is at <a href="https://jcosta.tech">jcosta.tech</a>. It looks like a simple static page. Under the hood, it&#39;s quietly keeping itself current. That&#39;s the whole point. The best infrastructure is the kind nobody notices.</p>
-
+<!--/email_off-->
       </div>
     </article>
 

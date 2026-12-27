@@ -91,8 +91,8 @@
   <link rel="alternate" type="text/markdown" href="index.md">
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/styles/post.css">
+  <link rel="stylesheet" href="/styles.css?v=73a7aa35f8">
+  <link rel="stylesheet" href="/styles/post.css?v=abfaa26d3f">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -149,6 +149,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -174,7 +180,7 @@
       </header>
 
       <div class="post-body">
-        <p class="post-lede">Implementation is commoditized. The engineers who thrive now evangelize AI, automate cross-functionally, build complete features, and think like generalists.</p>
+        <!--email_off--><p class="post-lede">Implementation is commoditized. The engineers who thrive now evangelize AI, automate cross-functionally, build complete features, and think like generalists.</p>
         <p>It&#39;s no longer enough to be an individual contributor who pulls cards off the board, completes tasks, raises PRs, and merges them. AI has made implementation easier. What once took days now takes hours.</p>
 <p>This means implementation is becoming commoditized. To stay valuable, you need to focus on everything else. And you can&#39;t wait to be asked.</p>
 <p>Here&#39;s what I&#39;m doing.</p>
@@ -211,7 +217,7 @@
 <p>The engineers who thrive in 2026 won&#39;t be the ones who resist these tools or use them passively. They&#39;ll be the ones who rethink what it means to be an engineer when implementation is no longer the hard part.</p>
 <p>You can&#39;t just be reactive, pulling cards off the board and completing them. Look at the business, find places to contribute.</p>
 <p>These are the strategies I&#39;m using. They&#39;re working.</p>
-
+<!--/email_off-->
       </div>
     </article>
 

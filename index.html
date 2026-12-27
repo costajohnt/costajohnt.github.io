@@ -72,7 +72,7 @@
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
   <!-- END:HEAD_FONTS -->
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=73a7aa35f8">
   <noscript><style>.hero-line-inner { transform: none; }</style></noscript>
 </head>
 <body>
@@ -131,6 +131,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -159,7 +165,7 @@
         <!-- BEGIN:HERO_CARD -->
       <div class="hero-card-head">
         <span class="hero-card-title"><span class="pulse" aria-hidden="true"></span>Open source, live</span>
-        <span class="hero-card-updated">updated Dec 27</span>
+        <span class="hero-card-updated">last merge Dec 27</span>
       </div>
       <div class="hero-card-stats">
         <div class="hero-card-stat"><div class="v" data-count="567">567</div><div class="k">PRs merged</div></div>
@@ -264,7 +270,7 @@
           </div>
           <div class="oss-body">
             <h3>groovyfmt</h3>
-            <p class="description">A fast formatter and linter for Groovy, Gradle build scripts and Jenkinsfiles. One static binary, no JVM, built in Rust on a tree-sitter grammar. Formats the 635-file spock repo in 0.19 seconds and only ever changes whitespace unless asked. Install with <code>brew install costajohnt/tap/groovyfmt</code>.</p>
+            <p class="description">A fast formatter and linter for Groovy, Gradle build scripts and Jenkinsfiles. One static binary, no JVM, built in Rust on a tree-sitter grammar. Formats the 635-file spock repo in 0.19 seconds and only ever changes whitespace unless asked. Install with <code>brew install costajohnt/tap/groovyfmt</code> (on Homebrew 7, run <code>brew trust costajohnt/tap</code> first).</p>
             <div class="oss-footer">
               <div class="oss-live">
                 <!-- BEGIN:PROJ:costajohnt/groovyfmt -->
@@ -328,7 +334,7 @@
           </div>
           <div class="oss-body">
             <h3>murmur</h3>
-            <p class="description">Local, offline voice dictation for macOS. Floating-button dictation with on-device speech recognition and a local LLM cleanup pass. Nothing leaves your machine. Install with <code>brew install --cask costajohnt/tap/murmur</code>.</p>
+            <p class="description">Local, offline voice dictation for macOS. Floating-button dictation with on-device speech recognition and a local LLM cleanup pass. Nothing leaves your machine. Install with <code>brew install --cask costajohnt/tap/murmur</code> (on Homebrew 7, run <code>brew trust costajohnt/tap</code> first).</p>
             <div class="oss-footer">
               <div class="oss-live">
                 <!-- BEGIN:PROJ:costajohnt/murmur -->
@@ -892,6 +898,6 @@
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/gsap.min.js" integrity="sha384-pEQB1h4Zmn9xhS6jotzltHSIQq6N0Oh3BXkCNOH5LKI81R2NRbb9efarAJYw9gTY" crossorigin="anonymous"></script>
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/ScrollTrigger.min.js" integrity="sha384-TgZ1GoXcDnrw/czNfaiSZSFV1zgIRv8aQOevBA8ppS4SkNONmzYfjARpXsDfdnUE" crossorigin="anonymous"></script>
   <script defer src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js" integrity="sha384-tKsJDT6PlUI0pSBt9/sBKJluKgA19/a6mBrDsZaXotLB4ZYfMGM6xt6/WgGpYhTm" crossorigin="anonymous"></script>
-  <script defer src="animations.js"></script>
+  <script defer src="animations.js?v=d53b16d7c9"></script>
 </body>
 </html>

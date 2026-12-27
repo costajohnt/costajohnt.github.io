@@ -12,6 +12,7 @@ import importlib.util
 import io
 import sys
 import unittest
+import unittest.mock
 from pathlib import Path
 
 SCRIPTS_DIR = Path(__file__).resolve().parent
@@ -157,6 +158,25 @@ class TestFindExistingPostFailClosed(unittest.TestCase):
         with self.assertRaises(SystemExit) as ctx:
             mod.find_existing_post(FakeApi(), "Some Title")
         self.assertEqual(ctx.exception.code, 1)
+
+
+class TestCoverUrl(unittest.TestCase):
+    def test_uses_the_deployed_share_card_not_the_source_png(self):
+        url = _load_substack_module().cover_url_of({"cover": "/assets/covers/code-review-canon.png"})
+        self.assertEqual(url, "https://jcosta.tech/assets/covers/og/code-review-canon.jpg")
+
+    def test_every_poll_uses_a_new_url(self):
+        mod = _load_substack_module()
+        seen = []
+
+        def fake_urlopen(req, timeout):
+            seen.append(req.full_url)
+            raise OSError("404")
+
+        with unittest.mock.patch.object(mod.urllib.request, "urlopen", fake_urlopen):
+            self.assertFalse(mod.wait_for_url("https://x/c.jpg", max_wait_seconds=0.05, poll_interval=0.01))
+        self.assertGreater(len(seen), 1)
+        self.assertEqual(len(seen), len(set(seen)))
 
 
 class TestPublishRequiresLiveCover(unittest.TestCase):

@@ -20,7 +20,7 @@ staged_has_dir() {
 
 # Any staged cover image must have webp variants (node scripts/optimize-covers.mjs);
 # otherwise index/writing pages serve the full-size original as a lazy thumbnail.
-STAGED_COVERS=$(echo "$STAGED" | grep -E '^assets/covers/[^/]+\.(png|jpe?g)$' || true)
+STAGED_COVERS=$(git -c core.quotePath=false diff --cached --name-only --diff-filter=d | grep -E '^assets/covers/[^/]+\.(png|jpe?g)$' || true)
 if [ -n "$STAGED_COVERS" ]; then
   while IFS= read -r f; do
     name=$(basename "$f")
@@ -38,8 +38,26 @@ if staged_has_dir "posts/" || staged_has_dir "scripts/lib/" || staged_has_dir "p
   needs_posts_build=true
 fi
 
+# Pages and posts carry a hash of these files in their URLs.
+if staged_has_file styles.css || staged_has_file animations.js || staged_has_dir "styles/"; then
+  needs_posts_build=true
+fi
+
+# build-posts reads posts/ from the working tree, so an unfinished post there
+# would be built, staged with writing/ and published.
+if [ "$needs_posts_build" = true ]; then
+  STRAY=$(git status --porcelain --untracked-files=all -- posts/ | grep -v '^[MARCD]  ' || true)
+  if [ -n "$STRAY" ]; then
+    echo "[pre-commit] posts/ has changes that are not staged; this commit would publish them:" >&2
+    echo "$STRAY" >&2
+    echo "[pre-commit] Stage them or move them out of posts/, then commit again." >&2
+    exit 1
+  fi
+fi
+
 needs_regen=$needs_posts_build
-for f in scripts/embed-data.mjs scripts/generate-feed.mjs data/oss-stats.json data/posts.json data/merged-prs.json; do
+if staged_has_dir "data/"; then needs_regen=true; fi
+for f in scripts/embed-data.mjs scripts/generate-feed.mjs; do
   if staged_has_file "$f"; then
     needs_regen=true
     break
@@ -61,9 +79,7 @@ echo "[pre-commit] Re-running generate-feed.mjs to sync feed and sitemap..."
 node scripts/generate-feed.mjs
 
 # Stage whatever the regeneration changed.
-# Page list mirrors CHROME_PAGES in scripts/lib/pages.mjs (source of truth);
-# this is shell, so keep the copy in sync by hand.
-for f in index.html about.html now.html contact.html writing.html testimonials.html contributions.html consulting.html 404.html sitemap.xml feed.xml llms.txt llms-full.txt data/posts.json; do
+for f in *.html sitemap.xml feed.xml llms.txt llms-full.txt data/posts.json data/tags.json; do
   if ! git diff --quiet -- "$f" 2>/dev/null; then
     git add "$f"
     echo "[pre-commit] Auto-staged $f"

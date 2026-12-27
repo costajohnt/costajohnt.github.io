@@ -91,8 +91,8 @@
   <link rel="alternate" type="text/markdown" href="index.md">
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/styles/post.css">
+  <link rel="stylesheet" href="/styles.css?v=73a7aa35f8">
+  <link rel="stylesheet" href="/styles/post.css?v=abfaa26d3f">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -149,6 +149,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -173,7 +179,7 @@
       </header>
 
       <div class="post-body">
-        <p class="post-lede">Six inbound conversations, two offers, zero cold applications. How months of writing and building in the open replaced a traditional job search.</p>
+        <!--email_off--><p class="post-lede">Six inbound conversations, two offers, zero cold applications. How months of writing and building in the open replaced a traditional job search.</p>
         <p>Interviewing as a software engineer has never had a real playbook. The process is different at every company, it is genuinely hard on both sides of the table, and the one thing the industry has mostly standardized on, the LeetCode-style algorithm round, won that spot by being objective and easy to compare across candidates, even though it is an artificial test with very little connection to the actual work.</p>
 <p>I have job-searched the normal way before, and I knew what that playbook returned. Cold applications disappeared into silence, no reply, no rejection, nothing. Referrals did better, they got me into rooms, but the rooms ended in interviews that ended in nothing. And the track record was only half of it. Cold-applying into silence is quietly demoralizing, every unanswered application chips away at you a little, and grinding LeetCode is a kind of studying I have never enjoyed. What I remember most is that the whole process left me feeling worse every week I kept it up.</p>
 <p>So this time I tried close to the opposite. I did not grind LeetCode, and I did not send a single cold application. Since the start of the year I have had real conversations with six companies, every one of them inbound, and two of them became offers.</p>
@@ -205,7 +211,7 @@
 <h2>The habit stuck</h2>
 <p>A month into the new job, and none of it has stopped. I am still writing at close to a weekly cadence, still contributing to open source, still building more side projects than I can finish. None of it is a search anymore. It just became how I work.</p>
 <p>Part of that is how much fun it is to build with AI tools right now. The loop is fast, the ceiling is high, and it is a good time to be making things. But part of it is that the habit took. It stopped being something I decided to do each week and turned into part of my flow, closer to a hobby I can&#39;t put down than a plan I am executing.</p>
-
+<!--/email_off-->
       </div>
     </article>
 

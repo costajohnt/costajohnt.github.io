@@ -17,6 +17,7 @@ import { readFileSync, readdirSync } from 'fs';
 import { join, basename, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import { parseFrontmatter, isPublishable } from './lib/frontmatter.mjs';
+import { loadCoverMeta, ogCover } from './lib/covers.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
@@ -117,7 +118,9 @@ async function postToDevto(slug, { publish, dryRun }) {
   const bodyMarkdown = attribution + content.replace(/\]\(\//g, `](${SITE_URL}/`);
 
   const tags = formatDevtoTags(meta.tags);
-  const mainImage = meta.cover ? `${SITE_URL}${meta.cover}` : undefined;
+  // The full-size cover source is not deployed; the share-card variant is.
+  const og = meta.cover ? ogCover(meta.cover, loadCoverMeta(ROOT)) : null;
+  const mainImage = meta.cover ? `${SITE_URL}${og ? og.src : meta.cover}` : undefined;
 
   const article = {
     title: meta.title,

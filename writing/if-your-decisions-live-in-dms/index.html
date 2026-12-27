@@ -91,8 +91,8 @@
   <link rel="alternate" type="text/markdown" href="index.md">
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/styles/post.css">
+  <link rel="stylesheet" href="/styles.css?v=73a7aa35f8">
+  <link rel="stylesheet" href="/styles/post.css?v=abfaa26d3f">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -149,6 +149,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -174,7 +180,7 @@
       </header>
 
       <div class="post-body">
-        <p class="post-lede">Most AI strategies fail because the inputs aren't there. Usage standards on your tools enforce hygiene today and create the substrate AI can read tomorrow.</p>
+        <!--email_off--><p class="post-lede">Most AI strategies fail because the inputs aren't there. Usage standards on your tools enforce hygiene today and create the substrate AI can read tomorrow.</p>
         <p>Most teams pick their tools and stop there. Use Slack instead of email. Use Confluence for docs, not personal drives. How to actually use the tools is left to whoever&#39;s typing.</p>
 <p>Adding usage standards does two jobs at once. They enforce hygiene: cross-functional work gets easier to find, new hires can onboard themselves, you stop re-litigating decisions because somebody missed the original conversation. And they turn the team&#39;s daily practices into a substrate that AI tooling can build on.</p>
 <p>Most teams that do this kind of work stop at the first job. The second job is where the leverage is. Layering AI on top of how a team works is mostly off-the-shelf plumbing now. LLMs summarize meetings. MCP servers read Slack. Vector stores and retrieval exist. The hard part isn&#39;t building AI features. It&#39;s making sure your team produces inputs the AI can read.</p>
@@ -211,7 +217,7 @@
 <p>Meeting recordings hit the same nerve. Being on the record feels like being on trial. People worry about saying something dumb, taking a position they&#39;d want to walk back, getting played back later. Default-to-record is a tough sell for that reason. Reminders at the start of every meeting are less of an ask, and they get the recording done most of the time.</p>
 <p>How to actually pull this off when leadership isn&#39;t already on board is its own post.</p>
 <p>The teams that pull ahead in AI won&#39;t be the ones with the best models. The models will be roughly equivalent. The differentiator is whether your information lives where a model can read it. Skip the work to make that happen, and the AI features you buy in 2027 will still be working on the same DMs and huddles they can&#39;t see today.</p>
-
+<!--/email_off-->
       </div>
     </article>
 

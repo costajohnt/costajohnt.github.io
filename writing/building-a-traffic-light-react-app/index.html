@@ -92,8 +92,8 @@
   <link rel="alternate" type="text/markdown" href="index.md">
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/styles/post.css">
+  <link rel="stylesheet" href="/styles.css?v=73a7aa35f8">
+  <link rel="stylesheet" href="/styles/post.css?v=abfaa26d3f">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -150,6 +150,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -173,7 +179,7 @@
       </header>
 
       <div class="post-body">
-        <p class="post-lede">Why naming states by business meaning instead of visual representation makes your React app easier to scale. A domain-driven design approach to state machines.</p>
+        <!--email_off--><p class="post-lede">Why naming states by business meaning instead of visual representation makes your React app easier to scale. A domain-driven design approach to state machines.</p>
         <p>I set out to build an example that demonstrates how to manage state in a React TypeScript application using state machines. Traffic lights are commonly used as examples to describe how state machines work, so that seemed like a good place to start. The repo is available <a href="https://github.com/costajohnt/stoplight-state-machine">here</a>.</p>
 <h2>Getting Started</h2>
 <p>The first step was to take a look at prior work, and a quick google search returned <a href="https://medium.com/well-red/state-machines-for-everyone-part-1-introduction-b7ac9aaf482e">this article</a>, which explains state machines pretty well and has good examples. I set out to recreate the author&#39;s design with React, TypeScript, and Functional Programming techniques. The states and transitions look like this (image from author article):</p>
@@ -198,7 +204,7 @@
 <p><img src="/assets/post-images/building-a-traffic-light-react-app/2.jpeg" alt="TypeScript types representing the finite state machine" width="352" height="290" loading="lazy" decoding="async"></p>
 <h2>Conclusion</h2>
 <p>Modeling the domain in terms of the business function helps control complexity and aids maintainability/extendability as an application scales.</p>
-
+<!--/email_off-->
       </div>
     </article>
 

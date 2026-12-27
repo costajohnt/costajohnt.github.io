@@ -38,6 +38,7 @@ Along the way it found real bugs in those projects. Fixes have been merged in Ap
 ## Try it
 
 ```bash
+brew trust costajohnt/tap   # Homebrew 7 and later
 brew install costajohnt/tap/groovyfmt
 groovyfmt --check .
 ```

@@ -91,8 +91,8 @@
   <link rel="alternate" type="text/markdown" href="index.md">
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/styles/post.css">
+  <link rel="stylesheet" href="/styles.css?v=73a7aa35f8">
+  <link rel="stylesheet" href="/styles/post.css?v=abfaa26d3f">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -149,6 +149,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -173,7 +179,7 @@
       </header>
 
       <div class="post-body">
-        <p class="post-lede">How I built a 17-container homelab on a $200 mini PC using Claude Code, replacing $540/year in streaming subscriptions with Jellyfin, Sonarr, and more.</p>
+        <!--email_off--><p class="post-lede">How I built a 17-container homelab on a $200 mini PC using Claude Code, replacing $540/year in streaming subscriptions with Jellyfin, Sonarr, and more.</p>
         <p>A year ago, my smart home was a mess. Ring app for the alarm, Hue app for lights, Aqara app for the lock, SwitchBot app for curtains. Five different apps to control one house. My wife wasn&#39;t going to juggle all of that, so the &quot;smart home&quot; was mostly just me yelling at Alexa.</p>
 <p>I got a Raspberry Pi for Christmas and set up Homebridge on it. That was the first real upgrade. All the devices showed up in Apple Home, my wife had one app, Siri worked. Good enough for a while.</p>
 <p>But I wanted more. Actual automations, not just voice commands. Lock the doors when the alarm is armed. Turn off the lights when nobody&#39;s home. Adjust the thermostat based on whether we&#39;re awake or away. Homebridge couldn&#39;t do that. I needed Home Assistant.</p>
@@ -233,7 +239,7 @@
 <h2>What Surprised Me</h2>
 <p>A year into this, the thing I didn&#39;t expect is how much the infrastructure matters more than any individual service. Jellyfin is great, but Jellyfin without Homepage, Nginx Proxy Manager, and Uptime Kuma is just another thing running on a weird port that I&#39;ll forget about in a month. The monitoring, the clean URLs, the dashboard. That&#39;s what makes it a system instead of a hobby project.</p>
 <p>The other thing I didn&#39;t expect is how fast the loop gets. The first few containers took real effort because we were setting up Docker, networking, reverse proxy rules, and monitoring from scratch. By container 12, it was five minutes from &quot;let&#39;s add this&quot; to &quot;it&#39;s running and monitored.&quot; That compounding effect is the real argument for self-hosting. The marginal cost of each new service approaches zero once the foundation exists.</p>
-
+<!--/email_off-->
       </div>
     </article>
 

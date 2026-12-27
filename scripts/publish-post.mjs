@@ -26,6 +26,8 @@ import { parseFrontmatter, flagIsTrue } from './lib/frontmatter.mjs';
 import { parsePins, pinMismatches, PY_INSTALLED_VERSIONS } from './lib/pins.mjs';
 import { commitsAhead, unpushedReason, strayPostFiles } from './lib/push-state.mjs';
 import { matchDrafts } from './lib/vault-drafts.mjs';
+import { localAssetRefs } from './lib/assets.mjs';
+import { CHROME_PAGES } from './lib/pages.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
@@ -53,6 +55,9 @@ if (envPath) {
     if (!process.env[key]) process.env[key] = val;
   }
 }
+
+// Everything the generators write.
+const GENERATED = ['writing/', 'data/', 'feed.xml', 'sitemap.xml', 'llms.txt', 'llms-full.txt', ...CHROME_PAGES];
 
 function run(cmd, args, label) {
   console.log(`\n  ${label}...`);
@@ -120,7 +125,30 @@ function main() {
     process.exit(1);
   }
 
+  // Images the post shows must ship in the same commit, or the live page has
+  // a broken image that the local build never reveals.
+  const postImages = localAssetRefs(readFileSync(postPath, 'utf8').replace(/^cover:.*$/m, ''));
+  const missingImages = postImages.filter((f) => !existsSync(join(ROOT, f)));
+  if (missingImages.length) {
+    console.error(`posts/${slug}.md refers to files that do not exist:`);
+    for (const file of missingImages) console.error(`  ${file}`);
+    process.exit(1);
+  }
+
   const skipPush = flags.includes('--skip-push');
+
+  // Only main deploys; a push from any other branch would look published.
+  const branch = git(['rev-parse', '--abbrev-ref', 'HEAD']).trim();
+  if (!skipPush && branch !== 'main') {
+    console.error(`On branch "${branch}", but only main deploys. Switch to main, or use --skip-push to build only.`);
+    process.exit(1);
+  }
+
+  const devto = flags.includes('--cross-post-all') || flags.includes('--devto');
+  if (devto && !skipPush && !process.env.DEVTO_API_KEY) {
+    console.error('DEVTO_API_KEY is not set. Set it, or re-run without --devto / --cross-post-all.');
+    process.exit(1);
+  }
   const skipSubstack = flags.includes('--skip-substack');
   const substackPublish = flags.includes('--publish');
 
@@ -239,109 +267,108 @@ function main() {
   }
 
   // Gate the publish on the test suite so a bad build never reaches main
-  // (CI only runs on pull requests; this script pushes directly).
+  // (this script pushes directly, and CI on main runs after the fact).
   if (!run('npm', ['test'], 'Running tests')) {
     process.exit(1);
   }
 
-  // Step 2: Push to GitHub
-  if (!skipPush) {
-    console.log('\n── Pushing to GitHub ──');
+  if (skipPush) {
+    console.log('\n── Done (build only): nothing pushed, cross-posted or moved in the vault ──\n');
+    return;
+  }
 
-    // Only this slug's cover files, not assets/: everything tracked is served,
-    // so a stray file dropped under assets/ must not ride along in the commit.
-    const coverFiles = hasCoverSource ? [
-      `assets/covers/${slug}.${coverExt}`,
-      `assets/covers/webp/${slug}.webp`,
-      `assets/covers/webp/${slug}-thumb.webp`,
-      `assets/covers/og/${slug}.jpg`,
-    ].filter((f) => existsSync(join(ROOT, f))) : [];
-    if (!run('git', ['add', `posts/${slug}.md`, 'writing/', 'data/', 'feed.xml', 'llms.txt', 'llms-full.txt', 'index.html', 'writing.html', 'sitemap.xml', 'contributions.html', 'about.html', 'now.html', 'consulting.html', 'contact.html', 'testimonials.html', '404.html', ...coverFiles], 'Staging files')) {
-      console.error('  Staging failed. Aborting before commit.');
+  // Step 2: Push to GitHub
+  console.log('\n── Pushing to GitHub ──');
+
+  // Only this slug's cover files, not assets/: everything tracked is served,
+  // so a stray file dropped under assets/ must not ride along in the commit.
+  const coverFiles = hasCoverSource ? [
+    `assets/covers/${slug}.${coverExt}`,
+    `assets/covers/webp/${slug}.webp`,
+    `assets/covers/webp/${slug}-thumb.webp`,
+    `assets/covers/og/${slug}.jpg`,
+  ].filter((f) => existsSync(join(ROOT, f))) : [];
+  if (!run('git', ['add', `posts/${slug}.md`, ...GENERATED, ...coverFiles, ...postImages], 'Staging files')) {
+    console.error('  Staging failed. Aborting before commit.');
+    process.exit(1);
+  }
+
+  const commitMsg = `Publish: ${slug}`;
+  const hasChanges = (() => {
+    try {
+      execFileSync('git', ['diff', '--staged', '--quiet'], { cwd: ROOT });
+      return false;
+    } catch {
+      return true;
+    }
+  })();
+
+  if (hasChanges) {
+    if (!run('git', ['commit', '-m', commitMsg], 'Committing')) {
+      console.error('  Commit failed. Aborting: pushing old HEAD would leave cross-posts pointing at an undeployed page.');
       process.exit(1);
     }
+  } else {
+    console.log('  No changes to commit.');
+  }
 
-    const commitMsg = `Publish: ${slug}`;
-    const hasChanges = (() => {
-      try {
-        execFileSync('git', ['diff', '--staged', '--quiet'], { cwd: ROOT });
-        return false;
-      } catch {
-        return true;
-      }
-    })();
-
-    if (hasChanges) {
-      if (!run('git', ['commit', '-m', commitMsg], 'Committing')) {
-        console.error('  Commit failed. Aborting: pushing old HEAD would leave cross-posts pointing at an undeployed page.');
+  // Push whenever HEAD is ahead of the remote, not only when this run
+  // committed: a re-run after a failed push has nothing staged but still
+  // holds the unpushed post commit.
+  let ahead;
+  try {
+    ahead = commitsAhead(git);
+  } catch {
+    ahead = 0; // no upstream: the gate below reports it
+  }
+  if (ahead > 0) {
+    let pushed = run('git', ['push'], 'Pushing to GitHub');
+    if (!pushed) {
+      // Push rejected: usually the daily build-site workflow pushed during the
+      // build window. Pull with rebase, taking our changes for any conflicts in
+      // generated files, then regenerate so feed.xml/sitemap.xml reflect the
+      // merged state.
+      console.log('\n  Push rejected. Pulling latest with rebase (taking our changes on conflicts)...');
+      // --autostash: the tree is dirty here (regenerated covers and the like
+      // that this publish never stages), and a plain rebase refuses to start.
+      if (!run('git', ['pull', '--rebase', '--autostash', '-X', 'theirs'], 'Pulling and rebasing')) {
+        console.error('  Rebase failed. Resolve manually then `git push`.');
         process.exit(1);
       }
-    } else {
-      console.log('  No changes to commit.');
-    }
-
-    // Push whenever HEAD is ahead of the remote, not only when this run
-    // committed: a re-run after a failed push has nothing staged but still
-    // holds the unpushed post commit.
-    let ahead;
-    try {
-      ahead = commitsAhead(git);
-    } catch {
-      ahead = 0; // no upstream: the gate below reports it
-    }
-    if (ahead > 0) {
-      let pushed = run('git', ['push'], 'Pushing to GitHub');
-      if (!pushed) {
-        // Push rejected: usually the daily build-site workflow pushed during the
-        // build window. Pull with rebase, taking our changes for any conflicts in
-        // generated files, then regenerate so feed.xml/sitemap.xml reflect the
-        // merged state.
-        console.log('\n  Push rejected. Pulling latest with rebase (taking our changes on conflicts)...');
-        // --autostash: the tree is dirty here (regenerated covers and the like
-        // that this publish never stages), and a plain rebase refuses to start.
-        if (!run('git', ['pull', '--rebase', '--autostash', '-X', 'theirs'], 'Pulling and rebasing')) {
-          console.error('  Rebase failed. Resolve manually then `git push`.');
-          process.exit(1);
-        }
-        exitIfUnmerged();
-        // Rebuild everything the publish commit touched: -X theirs keeps our copy
-        // of any page the remote also changed, which may now be stale.
-        if (!run('node', ['scripts/build-posts.mjs'], 'Rebuilding posts post-rebase')) process.exit(1);
-        if (!run('node', ['scripts/generate-feed.mjs'], 'Regenerating feed post-rebase')) process.exit(1);
-        if (!run('node', ['scripts/embed-data.mjs'], 'Re-embedding data post-rebase')) process.exit(1);
-        // Re-gate: the rebase merged remote commits and -X theirs auto-resolved
-        // conflicts, so the tree differs from what the pre-push tests validated.
-        if (!run('npm', ['test'], 'Re-running tests post-rebase')) {
-          process.exit(1);
-        }
-        if (!run('git', ['add', 'writing/', 'feed.xml', 'llms.txt', 'llms-full.txt', 'sitemap.xml', 'index.html', 'writing.html', 'contributions.html', 'about.html', 'now.html', 'consulting.html', 'contact.html', 'testimonials.html', '404.html', 'data/'], 'Staging post-rebase regen')) process.exit(1);
-        // Commit only what was staged; unrelated dirt in the tree is not ours.
-        let staged = false;
-        try {
-          execFileSync('git', ['diff', '--staged', '--quiet'], { cwd: ROOT });
-        } catch {
-          staged = true;
-        }
-        if (staged && !run('git', ['commit', '-m', `${commitMsg} (post-rebase regen)`], 'Committing regen')) process.exit(1);
-        pushed = run('git', ['push'], 'Retry push');
-        if (!pushed) {
-          console.error('  Retry push failed. Resolve manually.');
-          process.exit(1);
-        }
+      exitIfUnmerged();
+      // Rebuild everything the publish commit touched: -X theirs keeps our copy
+      // of any page the remote also changed, which may now be stale.
+      if (!run('node', ['scripts/build-posts.mjs'], 'Rebuilding posts post-rebase')) process.exit(1);
+      if (!run('node', ['scripts/generate-feed.mjs'], 'Regenerating feed post-rebase')) process.exit(1);
+      if (!run('node', ['scripts/embed-data.mjs'], 'Re-embedding data post-rebase')) process.exit(1);
+      // Re-gate: the rebase merged remote commits and -X theirs auto-resolved
+      // conflicts, so the tree differs from what the pre-push tests validated.
+      if (!run('npm', ['test'], 'Re-running tests post-rebase')) {
+        process.exit(1);
       }
-      console.log('  Site will be live on jcosta.tech shortly.');
+      if (!run('git', ['add', ...GENERATED], 'Staging post-rebase regen')) process.exit(1);
+      // Commit only what was staged; unrelated dirt in the tree is not ours.
+      let staged = false;
+      try {
+        execFileSync('git', ['diff', '--staged', '--quiet'], { cwd: ROOT });
+      } catch {
+        staged = true;
+      }
+      if (staged && !run('git', ['commit', '-m', `${commitMsg} (post-rebase regen)`], 'Committing regen')) process.exit(1);
+      pushed = run('git', ['push'], 'Retry push');
+      if (!pushed) {
+        console.error('  Retry push failed. Resolve manually.');
+        process.exit(1);
+      }
     }
+    console.log('  Site will be live on jcosta.tech shortly.');
   }
 
   // Cross-posts link to jcosta.tech (Substack --publish emails subscribers),
   // so never send them, or file the vault draft as published, for a page that
-  // is not on the remote. Under --skip-push that is the expected build-only run.
+  // is not on the remote.
   const reason = unpushedReason(git, slug);
   if (reason) {
-    if (skipPush) {
-      console.log(`\n── Done (build only): ${reason}, so no cross-posts or vault changes ──\n`);
-      process.exit(0);
-    }
     console.error(`  Not cross-posting: ${reason}. Push manually, then re-run.`);
     process.exit(1);
   }
@@ -357,26 +384,14 @@ function main() {
     if (!run(pythonCmd, substackArgs, label)) failures.push('Substack cross-post');
   }
 
-  // Step 4: Hashnode cross-post was removed 2026-05-14: Hashnode shut down
-  // their free GraphQL API on 2026-05-13 and moved it to a paid case-by-case
-  // offering. The cross-post-hashnode.mjs script was deleted in #28; recover
-  // it from git history if Hashnode ever gets a usable API again.
-
-  // Step 5: Cross-post to Dev.to (optional)
-  if (flags.includes('--cross-post-all') || flags.includes('--devto')) {
+  // Step 4: Cross-post to Dev.to (optional)
+  if (devto) {
     console.log('\n── Cross-posting to Dev.to ──');
-
-    if (!process.env.DEVTO_API_KEY) {
-      console.log('  Skipping: DEVTO_API_KEY not set.');
-    } else {
-      const devtoScript = join(ROOT, 'scripts', 'cross-post-devto.mjs');
-      if (existsSync(devtoScript)) {
-        if (!run('node', [devtoScript, slug, '--publish'], 'Publishing to Dev.to')) failures.push('Dev.to cross-post');
-      }
-    }
+    const devtoScript = join(ROOT, 'scripts', 'cross-post-devto.mjs');
+    if (!run('node', [devtoScript, slug, '--publish'], 'Publishing to Dev.to')) failures.push('Dev.to cross-post');
   }
 
-  // Step 6: Move draft to published in Obsidian vault.
+  // Step 5: Move draft to published in Obsidian vault.
   // The vault base differs per machine (the Air keeps it at ~/Documents/notes,
   // iCloud-synced; claude-mbp uses ~/dev/notes). Honor an explicit VAULT_DIR
   // override first, then fall back to the known locations — whichever actually

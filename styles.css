@@ -324,30 +324,6 @@ nav {
   box-shadow: 0 6px 20px rgba(99, 102, 241, 0.25);
 }
 
-.btn-ghost {
-  background: transparent;
-  color: var(--text);
-  border: 1.5px solid var(--border-hover);
-}
-.btn-ghost:hover {
-  border-color: #6366f1;
-  color: var(--bg);
-  transform: translateY(-1px);
-  box-shadow: 0 6px 20px rgba(99, 102, 241, 0.25);
-}
-
-.btn-secondary {
-  background: transparent;
-  color: var(--text-secondary);
-  border: 1.5px solid var(--border);
-}
-.btn-secondary:hover {
-  border-color: #6366f1;
-  color: var(--bg);
-  transform: translateY(-1px);
-  box-shadow: 0 6px 20px rgba(99, 102, 241, 0.25);
-}
-
 .btn svg { width: 14px; height: 14px; }
 
 
@@ -380,19 +356,6 @@ nav {
   font-weight: 700;
   letter-spacing: -0.03em;
 }
-
-.section-link {
-  font-size: 0.8rem;
-  font-weight: 500;
-  color: var(--text-secondary);
-  text-decoration: none;
-  transition: color 0.2s;
-  display: inline-flex;
-  align-items: center;
-  padding: 0.5rem 0;
-  min-height: 44px;
-}
-.section-link:hover { color: var(--accent-text); }
 
 /* ── Contribution Stats ── */
 .contrib-stats {
@@ -667,15 +630,6 @@ nav {
   object-fit: contain;
 }
 
-.oss-img-text {
-  font-size: 0.75rem;
-  color: rgba(255, 255, 255, 0.2);
-  z-index: 1;
-  padding: 1.5rem;
-  text-align: center;
-  line-height: 1.7;
-}
-
 .oss-body {
   padding: 1.25rem 1.5rem;
   flex: 1;
@@ -718,8 +672,6 @@ nav {
 .tag-amber { background: var(--accent-soft); color: var(--accent-text); }
 .tag-green { background: var(--green-soft); color: var(--green); }
 .tag-neutral { background: var(--bg-subtle); color: var(--text-secondary); }
-
-.oss-stars { font-size: 0.7rem; color: var(--text-tertiary); }
 
 /* ── Testimonial teaser ── */
 .testimonial-teaser {
@@ -1270,13 +1222,6 @@ a:focus-visible,
 }
 .link-arrow:hover .arr { transform: translateX(5px); }
 .link-arrow:hover { color: var(--accent-text); }
-.section-cta-row {
-  display: flex;
-  justify-content: center;
-  gap: 2.25rem;
-  margin-top: 1.75rem;
-}
-
 /* ── Styled Substack form (replaces default iframe theme) ── */
 .subscribe-form {
   display: flex;

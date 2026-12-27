@@ -91,8 +91,8 @@
   <link rel="alternate" type="text/markdown" href="index.md">
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/styles/post.css">
+  <link rel="stylesheet" href="/styles.css?v=73a7aa35f8">
+  <link rel="stylesheet" href="/styles/post.css?v=abfaa26d3f">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -149,6 +149,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -175,7 +181,7 @@
       </header>
 
       <div class="post-body">
-        <p class="post-lede">I built oss-autopilot to handle the tedious parts of open source contribution with Claude Code. Six PRs merged in weeks while I played Fortnite.</p>
+        <!--email_off--><p class="post-lede">I built oss-autopilot to handle the tedious parts of open source contribution with Claude Code. Six PRs merged in weeks while I played Fortnite.</p>
         <p>I&#39;ve tried contributing to open source before. It&#39;s a lot of work, and when your PRs aren&#39;t getting traction, it&#39;s easy to give up.</p>
 <h2>Building oss-autopilot</h2>
 <p>I&#39;ve <a href="/writing/why-ai-assisted-development-feels-like-engineering-management/">written before</a> about how AI-assisted development feels like engineering management. Directing, reviewing, course correcting. That framing got me thinking: what if I could build tooling that handles the tedious parts of open source, and I just direct?</p>
@@ -194,7 +200,7 @@
 <p>That&#39;s what oss-autopilot is for me. Yours might look different. But the principle is the same: if your AI can take initiative, build tooling that lets it.</p>
 <hr>
 <p><em><a href="https://github.com/costajohnt/oss-autopilot">oss-autopilot</a> is open source if you want to try it or build something similar.</em></p>
-
+<!--/email_off-->
       </div>
     </article>
 

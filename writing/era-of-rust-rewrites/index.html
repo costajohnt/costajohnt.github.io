@@ -91,8 +91,8 @@
   <link rel="alternate" type="text/markdown" href="index.md">
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/styles/post.css">
+  <link rel="stylesheet" href="/styles.css?v=73a7aa35f8">
+  <link rel="stylesheet" href="/styles/post.css?v=abfaa26d3f">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -149,6 +149,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -174,7 +180,7 @@
       </header>
 
       <div class="post-body">
-        <p class="post-lede">AI agents made rewriting software in Rust cheap. Agents ported all 613 RuboCop rules to Rust in nine hours; proving the output identical took two more days.</p>
+        <!--email_off--><p class="post-lede">AI agents made rewriting software in Rust cheap. Agents ported all 613 RuboCop rules to Rust in nine hours; proving the output identical took two more days.</p>
         <p>At Rails World in September, DHH said he hates Rust &quot;with a passion.&quot; Then he announced HEY&#39;s backend is moving to it. Agents write the code, he doesn&#39;t read it, and the new backend needs 99% less CPU and 95% less memory. This from the person who spent twenty years arguing that developer happiness beats CPU cycles.</p>
 <p>The reason is cost. Rust has been the answer for slow tools for years, and Ruff and uv proved users will switch for the speed. But learning the language and writing all that verbose code took months, paid up front, before you knew anyone would use it. Most rewrites never justified the bill.</p>
 <p>Agents changed the bill. A rewrite takes days now, with the original program as the spec. That makes rewriting slow, popular tools in Rust an arbitrage.</p>
@@ -212,9 +218,9 @@
 <p>An agent that&#39;s wrong sounds exactly like one that&#39;s right, so every port and every fix had to match the real RuboCop before it merged. Across nine large codebases, that&#39;s about two million offenses and zero differences.</p>
 <p>That&#39;s what makes a rewrite safe now. The best candidates are slow, widely used tools you can run side by side with your own. There are plenty of them.</p>
 <hr>
-<p><em>rbcop is MIT licensed and <a href="https://github.com/costajohnt/rbcop">on GitHub</a>. Add <code>gem &quot;rbcop&quot;, require: false</code> and run <code>bundle exec rbcop</code>, or use <code>costajohnt/rbcop@v0.1.2</code> in GitHub Actions. If it disagrees with RuboCop anywhere, that&#39;s a bug, and I want the issue.</em></p>
+<p><em>rbcop is MIT licensed and <a href="https://github.com/costajohnt/rbcop">on GitHub</a>. Add <code>gem &quot;rbcop&quot;, require: false</code> and run <code>bundle exec rbcop</code>, or use <code>costajohnt/rbcop@v0.8.0</code> in GitHub Actions. If it disagrees with RuboCop anywhere, that&#39;s a bug, and I want the issue.</em></p>
 <p><em>rbcop is a port of RuboCop, created by Bozhidar Batsov. Its cops, messages and default config are his and RuboCop&#39;s contributors&#39; work, used under the MIT license.</em></p>
-
+<!--/email_off-->
       </div>
     </article>
 

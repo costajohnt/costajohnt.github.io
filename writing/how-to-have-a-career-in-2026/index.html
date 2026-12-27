@@ -91,8 +91,8 @@
   <link rel="alternate" type="text/markdown" href="index.md">
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/styles/post.css">
+  <link rel="stylesheet" href="/styles.css?v=73a7aa35f8">
+  <link rel="stylesheet" href="/styles/post.css?v=abfaa26d3f">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -149,6 +149,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -173,7 +179,7 @@
       </header>
 
       <div class="post-body">
-        <p class="post-lede">A step-by-step process for leveraging AI in any job function. Set up Claude, explain your role in detail, and let the AI find what to automate.</p>
+        <!--email_off--><p class="post-lede">A step-by-step process for leveraging AI in any job function. Set up Claude, explain your role in detail, and let the AI find what to automate.</p>
         <p>I&#39;ve been evangelizing AI across our technology team for a while now. Recently, it&#39;s started to spill over into the rest of the organization. Colleagues and friends outside of engineering are asking me how they can use AI in their daily work, how they can automate parts of their workflow, and how they can do things faster and better.</p>
 <p>Here&#39;s the thing. When I get these questions, all I&#39;m doing is feeding them back into Claude to help me generate responses. I don&#39;t have deep knowledge of sales, finance, or creative workflows. But Claude does. That&#39;s the whole point.</p>
 <p>So instead of trying to give you function-specific advice, I&#39;m going to teach you the process. This is a simple step-by-step guide for getting started with AI and figuring out how to leverage it in your job. This is exactly what I would do if I was starting from scratch.</p>
@@ -204,7 +210,7 @@
 </ul>
 <p>You don&#39;t need to know what you want to automate yet. This step is purely about giving the AI a complete picture of your work. Tell it to ask you clarifying questions about anything that&#39;s unclear. Keep going until it has a thorough understanding of your role.</p>
 <p>I can&#39;t emphasize this enough. The quality of everything that follows depends on how well you do this step.</p>
-<p><strong>Pro tip:</strong> Use a speech-to-text tool for this. I use <a href="https://www.wispr.flow">Wispr Flow</a>. It lets you input three to five times as much information as you could by typing. When you&#39;re trying to dump your entire job description and daily workflow into the AI, speaking is dramatically faster.</p>
+<p><strong>Pro tip:</strong> Use a speech-to-text tool for this. I use <a href="https://wisprflow.ai/">Wispr Flow</a>. It lets you input three to five times as much information as you could by typing. When you&#39;re trying to dump your entire job description and daily workflow into the AI, speaking is dramatically faster.</p>
 <h2>Step 4: Ask How to Leverage AI</h2>
 <p>Only once the AI has a solid understanding of your job function do you start asking:</p>
 <ul>
@@ -218,7 +224,7 @@
 <p>When you&#39;re set up with Claude Desktop and the connectors you&#39;ve configured, the AI has access to your file system, can search the internet, and can work directly inside your tools. It can do an incredible amount of work for you. It can figure out how to automate your workflows and how you can best leverage it.</p>
 <h2>Tools I Recommend</h2>
 <p><strong><a href="https://claude.ai">Claude</a></strong> for the AI itself. It&#39;s the best model available right now.</p>
-<p><strong><a href="https://www.wispr.flow">Wispr Flow</a></strong> for speech-to-text. Speaking is the fastest way to get large amounts of context into the AI.</p>
+<p><strong><a href="https://wisprflow.ai/">Wispr Flow</a></strong> for speech-to-text. Speaking is the fastest way to get large amounts of context into the AI.</p>
 <p><strong><a href="https://obsidian.md">Obsidian</a></strong> for note-taking. It stores everything in Markdown format, which is easy for you to read and, more importantly, easy for the AI to search and read as well. If you&#39;re going to be working with AI regularly, keeping your notes in a format the AI can consume is a force multiplier.</p>
 <h2>Software Engineers Are the Canary in the Coal Mine</h2>
 <p>I want to be direct about something.</p>
@@ -231,10 +237,10 @@
 <li><a href="https://shumer.dev/something-big-is-happening">Something Big Is Happening</a> by Matt Shumer. The viral essay on why AI is about to change everything for knowledge workers.</li>
 <li><a href="https://www.interconnects.ai/p/opus-46-vs-codex-53">Opus 4.6, Codex 5.3, and the Post-Benchmark Era</a> by Nathan Lambert. A technical comparison of the latest models from Anthropic and OpenAI.</li>
 <li><a href="https://claude.ai/download">Claude Desktop</a>. Download and get started.</li>
-<li><a href="https://www.wispr.flow">Wispr Flow</a>. Speech-to-text that actually works.</li>
+<li><a href="https://wisprflow.ai/">Wispr Flow</a>. Speech-to-text that actually works.</li>
 <li><a href="https://obsidian.md">Obsidian</a>. Markdown-based note-taking.</li>
 </ul>
-
+<!--/email_off-->
       </div>
     </article>
 

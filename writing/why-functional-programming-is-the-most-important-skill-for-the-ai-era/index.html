@@ -91,8 +91,8 @@
   <link rel="alternate" type="text/markdown" href="index.md">
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/styles/post.css">
+  <link rel="stylesheet" href="/styles.css?v=73a7aa35f8">
+  <link rel="stylesheet" href="/styles/post.css?v=abfaa26d3f">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -149,6 +149,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -174,7 +180,7 @@
       </header>
 
       <div class="post-body">
-        <p class="post-lede">Strong types, declarative thinking, and domain modeling are the skills that matter for AI-directed development. Here's why functional programmers have an edge.</p>
+        <!--email_off--><p class="post-lede">Strong types, declarative thinking, and domain modeling are the skills that matter for AI-directed development. Here's why functional programmers have an edge.</p>
         <p>Boris Cherny, the creator of Claude Code at Anthropic, recently appeared on <a href="https://www.lennysnewsletter.com/p/head-of-claude-code-what-happens">Lenny&#39;s Podcast</a> and said something that stopped me in my tracks. When asked whether coding skills still matter, he was unequivocal: coding is &quot;solved.&quot; Claude Code writes 100% of his code now. He doesn&#39;t miss the manual work, and he doesn&#39;t care if those skills atrophy.</p>
 <p>I don&#39;t either. And I think Boris and I arrived at that conclusion through remarkably similar paths.</p>
 <p>Boris studied economics, not computer science. He dropped out to start startups at 18. He got into coding because he wanted to build things, not because he loved the act of writing code itself. I came from philosophy. My first lines of code were JavaScript macros in Photoshop, automating the tedious parts of product photography. Neither of us set out to become software engineers. We set out to solve problems, and code was the tool we reached for.</p>
@@ -221,7 +227,7 @@
 <li><p><em>Domain Modeling Made Functional</em> by Scott Wlaschin</p>
 </li>
 </ul>
-
+<!--/email_off-->
       </div>
     </article>
 

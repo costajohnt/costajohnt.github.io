@@ -91,8 +91,8 @@
   <link rel="alternate" type="text/markdown" href="index.md">
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/styles/post.css">
+  <link rel="stylesheet" href="/styles.css?v=73a7aa35f8">
+  <link rel="stylesheet" href="/styles/post.css?v=abfaa26d3f">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -149,6 +149,12 @@
         }
       });
 
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
       navLinks.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', close);
       });
@@ -176,7 +182,7 @@
       </header>
 
       <div class="post-body">
-        <p class="post-lede">Claude Code, Gemini CLI, and Copilot CLI all run on Ink, the React renderer behind the modern terminal. Plus six components I shipped for it.</p>
+        <!--email_off--><p class="post-lede">Claude Code, Gemini CLI, and Copilot CLI all run on Ink, the React renderer behind the modern terminal. Plus six components I shipped for it.</p>
         <p><em>Update, November 2026: Ink is now at 40k stars and about 9.9 million weekly downloads, and I&#39;m its second-largest contributor. <a href="/writing/top-oss-contributor/">How to Become a Top Contributor to an Open Source Project</a> covers how that happened.</em></p>
 <p>The terminal is having a moment, and AI is the reason.</p>
 <p>Claude Code. Gemini CLI. GitHub Copilot CLI. The most talked-about developer tools of the past year all live in the terminal. Not web apps or desktop GUIs, but terminal applications. Traditional developers leveraging AI assistance are spending more time in the terminal than ever before, and it&#39;s not just for git commands and SSH anymore. Meanwhile, a whole new generation of vibe coders are discovering the command line for the first time because that&#39;s where the AI tools are meeting them.</p>
@@ -204,7 +210,7 @@
 <hr>
 <p>As more people spend more time in the terminal, these are the kinds of building blocks the ecosystem needs. The terminal isn&#39;t going anywhere. It&#39;s getting better.</p>
 <p>If you want to follow along with what I&#39;m working on, you can find me on <a href="https://github.com/costajohnt">GitHub</a>.</p>
-
+<!--/email_off-->
       </div>
     </article>
 
