@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 556,
+    "prsMerged": 557,
     "repos": "131+",
     "languages": 11
   },
@@ -164,6 +164,12 @@
       "prs": 3
     },
     {
+      "repo": "EveryInc/compound-engineering-plugin",
+      "url": "https://github.com/EveryInc/compound-engineering-plugin",
+      "stars": "26.6k",
+      "prs": 6
+    },
+    {
       "repo": "HeyPuter/puter",
       "url": "https://github.com/HeyPuter/puter",
       "stars": "44.4k",
@@ -174,12 +180,6 @@
       "url": "https://github.com/actualbudget/actual",
       "stars": "31.1k",
       "prs": 4
-    },
-    {
-      "repo": "EveryInc/compound-engineering-plugin",
-      "url": "https://github.com/EveryInc/compound-engineering-plugin",
-      "stars": "26.6k",
-      "prs": 5
     },
     {
       "repo": "nautechsystems/nautilus_trader",
@@ -561,7 +561,7 @@
     {
       "repo": "casa",
       "url": "https://github.com/rubyforgood/casa",
-      "stars": "386",
+      "stars": "387",
       "prs": 14
     },
     {
@@ -578,7 +578,7 @@
     {
       "repo": "human-essentials",
       "url": "https://github.com/rubyforgood/human-essentials",
-      "stars": "603",
+      "stars": "604",
       "prs": 5
     },
     {
@@ -666,7 +666,7 @@
     {
       "repo": "developers.home-assistant",
       "url": "https://github.com/home-assistant/developers.home-assistant",
-      "stars": "526"
+      "stars": "527"
     },
     {
       "repo": "statewright",
@@ -750,7 +750,7 @@
     {
       "repo": "Aegis",
       "url": "https://github.com/antropos17/Aegis",
-      "stars": "163",
+      "stars": "164",
       "prs": 2
     },
     {
