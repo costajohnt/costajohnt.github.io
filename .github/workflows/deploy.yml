@@ -19,31 +19,30 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: pages-deploy
   cancel-in-progress: true
 
 jobs:
-  # Upload and deploy live in separate jobs on purpose: deploy-pages lists
-  # the run's artifacts right after upload, and in the same job that lookup
-  # intermittently comes back empty ("No artifacts named github-pages",
-  # actions/deploy-pages#451). The job boundary gives the artifact service
-  # time to settle. Don't merge them back.
   test:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v6
         with:
           ref: main
+          persist-credentials: false
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v6
         with:
           node-version: 22
-      - run: npm ci
+      - run: npm ci --ignore-scripts
       - run: npm test
 
+  # Upload and deploy live in separate jobs on purpose: deploy-pages lists
+  # the run's artifacts right after upload, and in the same job that lookup
+  # intermittently comes back empty ("No artifacts named github-pages",
+  # actions/deploy-pages#451). The job boundary gives the artifact service
+  # time to settle. Don't merge them back.
   assemble:
     needs: test
     runs-on: ubuntu-latest
@@ -53,6 +52,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v6
         with:
           ref: main
+          persist-credentials: false
 
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v6
         with:
@@ -68,6 +68,9 @@ jobs:
           path: _site
 
   deploy:
+    permissions:
+      pages: write
+      id-token: write
     needs: assemble
     runs-on: ubuntu-latest
     environment:
@@ -84,6 +87,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v6
         with:
           ref: main
+          persist-credentials: false
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v6
         with:
           node-version: 22
