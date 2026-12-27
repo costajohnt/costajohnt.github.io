@@ -2,8 +2,9 @@
 notes/
 .worktrees/
 .claude/
-# Design explorations parked in the repo root; tracked would mean published
-# (the deploy serves every tracked file), so ignore explicitly.
+# Output of scripts/assemble-site.mjs
+_site/
+# Design explorations parked in the repo root.
 redesign-mockups/
 node_modules/
 .wrangler/

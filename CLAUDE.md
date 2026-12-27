@@ -11,7 +11,7 @@ Personal portfolio and blog. Vanilla HTML/CSS/JS with an automated data pipeline
 
 ## After editing
 
-- After changing the nav or shared page chrome in `build-posts.mjs`, run `node scripts/build-posts.mjs` to regenerate all blog post pages
+- After changing the nav or shared chrome in `partials/`, or `styles.css`, `styles/post.css` or `animations.js` (their URLs carry a content hash), run `node scripts/build-posts.mjs` and `node scripts/embed-data.mjs`. CI fails when committed pages are stale
 - After changing `data/*.json`, run `node scripts/embed-data.mjs` to re-embed
 - After adding a new post, use `node scripts/publish-post.mjs <slug>`
 - After adding or changing a cover image, run `node scripts/optimize-covers.mjs <slug>` (needs ImageMagick locally; no args encodes only covers missing outputs, `--all` re-encodes every cover) and commit the `assets/covers/webp/` outputs + `data/cover-meta.json`

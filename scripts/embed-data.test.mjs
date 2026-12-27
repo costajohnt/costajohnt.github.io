@@ -2,7 +2,7 @@ import { strict as assert } from 'assert';
 import { readFileSync } from 'fs';
 import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
-import { replaceBetweenMarkers, stampMergedCount } from './embed-data.mjs';
+import { replaceBetweenMarkers, stampMergedCount, generateAllPRsHTML } from './embed-data.mjs';
 import { escapeHtml } from './lib/html.mjs';
 import { formatDate, formatStars, formatISODate } from './lib/format.mjs';
 import { existsSync } from 'fs';
@@ -196,6 +196,20 @@ test('sparkline handles empty data without NaN', () => {
   const svg = buildSparklineSVG([], { monthCount: 6 });
   assert(!svg.includes('NaN'));
   assert(svg.includes('<svg'));
+});
+
+console.log('\nmarker order');
+test('replaceBetweenMarkers throws when END comes before BEGIN', () => {
+  assert.throws(() => replaceBetweenMarkers('<!-- END:X --> <!-- BEGIN:X -->', '<!-- BEGIN:X -->', '<!-- END:X -->', 'y'), /out of order/);
+});
+
+console.log('\ncontributions list');
+test('contributions.html lists every merged PR, with titles escaped', () => {
+  const { prs } = JSON.parse(readFileSync(join(ROOT, 'data', 'merged-prs.json'), 'utf8'));
+  const html = generateAllPRsHTML(prs);
+  assert.equal((html.match(/class="pr-list-item"/g) || []).length, prs.length);
+  const row = generateAllPRsHTML([{ ...prs[0], title: '<b>x</b>' }]);
+  assert(row.includes('&lt;b&gt;x&lt;/b&gt;'), row);
 });
 
 console.log('\nHTML marker integrity');

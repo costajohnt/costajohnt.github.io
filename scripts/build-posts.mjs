@@ -16,6 +16,7 @@ import { parseFrontmatter, flagIsTrue } from './lib/frontmatter.mjs';
 import { escapeHtml } from './lib/html.mjs';
 import { formatDate, formatISODate, slugifyTag } from './lib/format.mjs';
 import { loadCoverMeta, webpCover, ogCover } from './lib/covers.mjs';
+import { stampAssetVersions } from './lib/assets.mjs';
 import { createRenderer, compareDatesDesc, computeRelatedPosts, shouldPruneDir } from './lib/posts.mjs';
 import { renderWritingListHTML, thumbHTML } from './lib/post-list.mjs';
 import { MIN_TAG_POSTS_FOR_INDEX, postTagSlugs } from './lib/tags.mjs';
@@ -50,7 +51,7 @@ const PERSON_REF = {
 const SOCIAL_CARD = { src: '/assets/social-card.png', width: 1200, height: 630 };
 
 function jsonLd(data) {
-  return JSON.stringify(data, null, 2).replace(/<\//g, '<\\/');  // Prevent </script> injection
+  return JSON.stringify(data, null, 2).replace(/</g, '\\u003c');  // no </script> or <!-- can reach the HTML parser
 }
 
 function breadcrumb(items) {
@@ -344,7 +345,7 @@ ${HEAD_FONTS_HTML}
       </header>
 
       <div class="post-body">
-        ${ledeHTML}${bodyHTML}
+        <!--email_off-->${ledeHTML}${bodyHTML}<!--/email_off-->
       </div>
     </article>
 
@@ -445,7 +446,7 @@ function buildPosts() {
 
     const outDir = join(WRITING_DIR, post.slug);
     mkdirSync(outDir, { recursive: true });
-    writeFileSync(join(outDir, 'index.html'), html, 'utf-8');
+    writeFileSync(join(outDir, 'index.html'), stampAssetVersions(html, ROOT), 'utf-8');
     // Raw-markdown endpoint (llms.txt points here): /writing/<slug>/index.md
     copyFileSync(join(POSTS_DIR, `${post.slug}.md`), join(outDir, 'index.md'));
     console.log(`  built: writing/${post.slug}/index.html`);
@@ -469,7 +470,7 @@ function buildPosts() {
   for (const [slug, { tag, posts }] of tagsBySlug) {
     const dir = join(TAGS_DIR, slug);
     mkdirSync(dir, { recursive: true });
-    writeFileSync(join(dir, 'index.html'), buildTagPageHTML(tag, posts), 'utf-8');
+    writeFileSync(join(dir, 'index.html'), stampAssetVersions(buildTagPageHTML(tag, posts), ROOT), 'utf-8');
   }
   console.log(`  built: ${validTagSlugs.size} tag pages under writing/tags/`);
 

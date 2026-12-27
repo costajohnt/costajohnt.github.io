@@ -6,10 +6,8 @@
  *
  * Order matters: generate-feed.mjs emits sitemap entries in this order.
  *
- * Shell consumers can't import this list; they carry a synced copy with a
- * comment pointing here:
- *   - .githooks/pre-commit (auto-stage list)
- *   - .github/workflows/build-site.yml (git add list)
+ * assemble-site.mjs (deploy) and publish-post.mjs import this list. The shell
+ * consumers, .githooks/pre-commit and build-site.yml, stage every root *.html.
  */
 export const CHROME_PAGES = [
   'index.html',

@@ -20,7 +20,7 @@ jobs:
       - run: npm ci
       - name: Syntax-check scripts
         run: |
-          for f in scripts/*.mjs scripts/lib/*.mjs; do node --check "$f"; done
+          for f in scripts/*.mjs scripts/lib/*.mjs animations.js; do node --check "$f"; done
           python3 -m py_compile scripts/*.py
       - name: Run Python converter tests
         run: |
@@ -29,3 +29,17 @@ jobs:
           .venv/bin/python scripts/test_md_to_prosemirror.py
       - name: Run tests
         run: npm test
+      # Tested code can still leave committed pages behind (a partial edited
+      # without the pre-commit hook), and those pages are what deploys.
+      - name: Generated files match their sources
+        run: |
+          node scripts/build-posts.mjs
+          node scripts/generate-feed.mjs
+          node scripts/embed-data.mjs
+          if [ -n "$(git status --porcelain)" ]; then
+            git status --short
+            echo "::error::Generated files are stale. Run build-posts, generate-feed and embed-data, then commit."
+            exit 1
+          fi
+      - name: Assemble the site and check its links
+        run: node scripts/assemble-site.mjs

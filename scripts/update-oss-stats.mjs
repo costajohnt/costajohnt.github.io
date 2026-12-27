@@ -140,7 +140,7 @@ async function fetchAllMergedPRs() {
 
 // Live name and star count of each repo whose rows from the last run vanished
 // from the search, so carryOverPRs can follow a rename. A deleted or private
-// repo (404) gets no entry; its rows are kept as they were.
+// or blocked repo (404, 403) gets no entry; its rows are kept as they were.
 async function vanishedRepos(previous, found) {
   const seen = new Set(found.map((p) => p.url));
   const repos = [...new Set(previous.filter((p) => !seen.has(p.url)).map((p) => p.repo))];
@@ -150,7 +150,8 @@ async function vanishedRepos(previous, found) {
       const meta = await githubFetch(`https://api.github.com/repos/${repo}`);
       live.set(repo, { repo: meta.full_name, stars: meta.stargazers_count });
     } catch (err) {
-      if (!/GitHub API error: (404|451)\b/.test(err.message)) throw err;
+      if (!/GitHub API error: (403|404|451)\b/.test(err.message)) throw err;
+      console.warn(`Keeping ${repo} rows as they were: ${err.message}`);
     }
   }
   return live;

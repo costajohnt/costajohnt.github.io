@@ -8,6 +8,7 @@ import { buildSparklineSVG, monthlyCounts } from './lib/sparkline.mjs';
 import { PROJECT_REPOS } from './lib/projects.mjs';
 import { renderWritingListHTML } from './lib/post-list.mjs';
 import { CHROME_PAGES } from './lib/pages.mjs';
+import { stampAssetVersions } from './lib/assets.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
@@ -88,7 +89,7 @@ function generateContribStatsHTML(stats) {
   ].join('\n');
 }
 
-function generateAllPRsHTML(prs) {
+export function generateAllPRsHTML(prs) {
   const out = [];
   let currentMonth = '';
   for (const pr of prs) {
@@ -96,22 +97,23 @@ function generateAllPRsHTML(prs) {
     if (monthKey !== currentMonth) {
       currentMonth = monthKey;
       const [y, m] = monthKey.split('-').map(Number);
-      out.push(`        <li class="pr-month-divider" data-divider><span>${MONTH_NAMES[m - 1]} ${y}</span></li>`);
+      out.push(`<li class="pr-month-divider" data-divider><span>${MONTH_NAMES[m - 1]} ${y}</span></li>`);
     }
     const date = formatDate(pr.mergedAt.slice(0, 10));
     const starsDisplay = formatStars(pr.stars);
     const lang = pr.language || 'Other';
+    // One line per row: this page carries every PR, so indentation adds up.
     out.push([
-      `        <li data-language="${escapeHtml(lang)}"><a href="${escapeHtml(pr.url)}" class="pr-list-item">`,
-      `          <div>`,
-      `            <p class="pr-list-title">${escapeHtml(pr.title)}</p>`,
-      `            <p class="pr-list-repo">${escapeHtml(pr.repo)}#${pr.number}</p>`,
-      `          </div>`,
-      `          <span class="pr-list-stars">&#9733; ${escapeHtml(starsDisplay)}</span>`,
-      `          <span class="pr-list-lang"><span class="lang-dot" data-lang="${escapeHtml(lang)}"></span>${escapeHtml(lang)}</span>`,
-      `          <span class="pr-list-date"><time datetime="${pr.mergedAt.slice(0, 10)}">${date}</time></span>`,
-      `        </a></li>`,
-    ].join('\n'));
+      `<li data-language="${escapeHtml(lang)}"><a href="${escapeHtml(pr.url)}" class="pr-list-item">`,
+      `<div>`,
+      `<p class="pr-list-title">${escapeHtml(pr.title)}</p>`,
+      `<p class="pr-list-repo">${escapeHtml(pr.repo)}#${pr.number}</p>`,
+      `</div>`,
+      `<span class="pr-list-stars">&#9733; ${escapeHtml(starsDisplay)}</span>`,
+      `<span class="pr-list-lang"><span class="lang-dot" data-lang="${escapeHtml(lang)}"></span>${escapeHtml(lang)}</span>`,
+      `<span class="pr-list-date"><time datetime="${pr.mergedAt.slice(0, 10)}">${date}</time></span>`,
+      `</a></li>`,
+    ].join(''));
   }
   return out.join('\n');
 }
@@ -120,7 +122,7 @@ function generateAllPRsHTML(prs) {
 // per month over the trailing six calendar months.
 function generateHeroCardHTML(stats, prs) {
   const { anchor } = monthlyCounts(prs, 6);
-  const updated = anchor.toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
+  const lastMerge = anchor.toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
   const svg = buildSparklineSVG(prs, { monthCount: 6, width: 300, height: 104, gradientId: 'sparkFadeHero' });
 
   const { reposStr, reposCount, reposSuffix } = parseRepos(stats.repos);
@@ -128,7 +130,7 @@ function generateHeroCardHTML(stats, prs) {
   return [
     `      <div class="hero-card-head">`,
     `        <span class="hero-card-title"><span class="pulse" aria-hidden="true"></span>Open source, live</span>`,
-    `        <span class="hero-card-updated">updated ${updated}</span>`,
+    `        <span class="hero-card-updated">last merge ${lastMerge}</span>`,
     `      </div>`,
     `      <div class="hero-card-stats">`,
     `        <div class="hero-card-stat"><div class="v" data-count="${stats.prsMerged}">${stats.prsMerged}</div><div class="k">PRs merged</div></div>`,
@@ -217,6 +219,9 @@ export function replaceBetweenMarkers(html, beginMarker, endMarker, newContent) 
     throw new Error(`Markers not found: ${beginMarker} / ${endMarker}`);
   }
   const escaped = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  if (html.indexOf(beginMarker) > html.indexOf(endMarker)) {
+    throw new Error(`Markers out of order: ${beginMarker} / ${endMarker}`);
+  }
   const pattern = new RegExp(
     `(${escaped(beginMarker)})([\\s\\S]*?)( *${escaped(endMarker)})`,
     'g'
@@ -380,6 +385,7 @@ function main() {
       pageHtml = replaceBetweenMarkers(pageHtml, '<!-- BEGIN:PERSON_JSONLD -->', '<!-- END:PERSON_JSONLD -->', personJsonLd);
     }
     pageHtml = stampMergedCount(pageHtml, ossData.stats.prsMerged);
+    pageHtml = stampAssetVersions(pageHtml, ROOT);
     writeFileSync(pagePath, pageHtml, 'utf8');
   }
   console.log('shared chrome injected into static pages.');

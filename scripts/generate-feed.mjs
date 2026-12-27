@@ -206,7 +206,7 @@ function buildLlmsTxt(posts) {
     return `- [${title}](${SITE_URL}/writing/${p.slug}/): ${desc} (${p.date}; raw markdown at ${SITE_URL}/writing/${p.slug}/index.md)`;
   });
 
-  return `# John Costa — jcosta.tech
+  return `# John Costa (jcosta.tech)
 
 > Personal site of John Costa, a software engineer and AI-augmented builder in Oakland, CA. Writing on AI-assisted engineering, open source, and building in public.${statsLine}
 
@@ -224,6 +224,7 @@ ${postLines.join('\n')}
 - [About](${SITE_URL}/about.html)
 - [Now](${SITE_URL}/now.html): what I'm working on right now
 - [Testimonials](${SITE_URL}/testimonials.html)
+- [Consulting](${SITE_URL}/consulting.html): short advisory engagements on AI adoption and code review
 - [Contact](${SITE_URL}/contact.html): open source collaboration and getting in touch
 - [RSS feed](${SITE_URL}/feed.xml)
 - [All posts in one file](${SITE_URL}/llms-full.txt): full markdown of every post

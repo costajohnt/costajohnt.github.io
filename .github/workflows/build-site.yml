@@ -23,7 +23,11 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      # The token stays out of .git/config, so npm ci and the generators never
+      # see it; only the push step gets it.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v6
+        with:
+          persist-credentials: false
 
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v6
         with:
@@ -55,12 +59,13 @@ jobs:
         run: npm test
 
       - name: Commit and push if changed
-        # Page list mirrors CHROME_PAGES in scripts/lib/pages.mjs (source of
-        # truth); this is shell, so keep the copy in sync by hand.
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
+          gh auth setup-git
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/ writing/ index.html about.html now.html contact.html testimonials.html contributions.html writing.html consulting.html 404.html feed.xml sitemap.xml llms.txt llms-full.txt
+          git add data/ writing/ *.html feed.xml sitemap.xml llms.txt llms-full.txt
           if ! git diff --staged --quiet; then
             git commit -m "chore: daily site build"
             # A Publish: push in the same window makes the rebase conflict on
@@ -74,7 +79,7 @@ jobs:
             node scripts/generate-feed.mjs
             node scripts/embed-data.mjs
             npm test
-            git add data/ writing/ index.html about.html now.html contact.html testimonials.html contributions.html writing.html consulting.html 404.html feed.xml sitemap.xml llms.txt llms-full.txt
+            git add data/ writing/ *.html feed.xml sitemap.xml llms.txt llms-full.txt
             if ! git diff --staged --quiet; then
               git commit -m "chore: daily site build (post-rebase regen)"
             fi

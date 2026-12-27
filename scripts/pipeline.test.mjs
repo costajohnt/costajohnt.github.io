@@ -13,6 +13,9 @@ import { parsePins, pinMismatches } from './lib/pins.mjs';
 import { commitsAhead, unpushedReason, strayPostFiles } from './lib/push-state.mjs';
 import { matchDrafts } from './lib/vault-drafts.mjs';
 import { mergeProjectMeta } from './lib/projects.mjs';
+import { stampAssetVersions, localAssetRefs } from './lib/assets.mjs';
+import { assemble, brokenLinks, PUBLIC_FILES } from './assemble-site.mjs';
+import { CHROME_PAGES } from './lib/pages.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
@@ -219,7 +222,7 @@ test('uniqueByUrl drops a row the search returned twice, keeping first-seen orde
   // ab54141 shipped 500 rows with only 499 unique URLs; the count check must see 499.
   const rows = uniqueByUrl([{ url: 'a', n: 1 }, { url: 'b' }, { url: 'a', n: 2 }, { url: 'c' }]);
   assert.deepEqual(rows.map((r) => r.url), ['a', 'b', 'c']);
-  assert.equal(rows.length < 4, true);
+  assert.equal(rows[0].n, 2);
 });
 
 test('strayPostFiles flags every changed post except the one being published', () => {
@@ -403,6 +406,21 @@ console.log('\ndraft posts (integration)');
       assert(!readFileSync(join(ROOT, 'data', 'posts.json'), 'utf-8').includes(DRAFT_SLUG));
       assert(!readFileSync(join(ROOT, 'data', 'tags.json'), 'utf-8').includes(DRAFT_TAG));
     });
+    test('every published post is in the feed, sitemap, llms.txt and llms-full.txt', () => {
+      const { posts } = JSON.parse(readFileSync(join(ROOT, 'data', 'posts.json'), 'utf-8'));
+      for (const f of ['feed.xml', 'sitemap.xml', 'llms.txt', 'llms-full.txt']) {
+        const text = readFileSync(join(ROOT, f), 'utf-8');
+        for (const p of posts) assert(text.includes(`https://jcosta.tech${p.url}`), `${f} is missing ${p.url}`);
+      }
+    });
+    test('every page is in the sitemap and llms.txt', () => {
+      for (const f of ['sitemap.xml', 'llms.txt']) {
+        const text = readFileSync(join(ROOT, f), 'utf-8');
+        for (const page of CHROME_PAGES.filter((p) => p !== '404.html')) {
+          assert(text.includes(`https://jcosta.tech/${page === 'index.html' ? '' : page}`), `${f} is missing ${page}`);
+        }
+      }
+    });
     test('draft creates no tag page', () => {
       assert(!existsSync(join(ROOT, 'writing', 'tags', DRAFT_TAG)));
     });
@@ -422,6 +440,43 @@ console.log('\ndraft posts (integration)');
     assert(!existsSync(join(ROOT, 'writing', DRAFT_SLUG)));
   });
 }
+
+console.log('\nsite assembly');
+{
+  const out = mkdtempSync(join(tmpdir(), 'site-test-'));
+  try {
+    assemble(ROOT, out);
+    test('every CHROME_PAGES page and public file is deployed', () => {
+      for (const file of [...CHROME_PAGES, ...PUBLIC_FILES]) assert(existsSync(join(out, file)), `${file} is not deployed`);
+    });
+    test('repo internals and full-size covers are not deployed', () => {
+      for (const path of ['scripts', 'posts', 'partials', 'CLAUDE.md', 'package.json', 'assets/covers/code-review-canon.png']) {
+        assert(!existsSync(join(out, path)), `${path} is deployed`);
+      }
+      assert(existsSync(join(out, 'assets/covers/og/code-review-canon.jpg')));
+    });
+    test('no local link is broken', () => assert.deepEqual(brokenLinks(out), []));
+    test('brokenLinks reports a missing page and a missing image', () => {
+      writeFileSync(join(out, 'about.html'), '<a href="/gone.html">x</a><img src="assets/gone.png"><a href="/groovyfmt/">y</a><a href="/#x">z</a>');
+      assert.deepEqual(brokenLinks(out), ['about.html -> /gone.html', 'about.html -> assets/gone.png']);
+    });
+  } finally {
+    rmSync(out, { recursive: true, force: true });
+  }
+}
+
+console.log('\nassets');
+test('stampAssetVersions adds one hash and replaces an old one', () => {
+  const once = stampAssetVersions('<link href="styles.css"><script src="/animations.js">', ROOT);
+  assert.match(once, /href="styles\.css\?v=[0-9a-f]{10}".*src="\/animations\.js\?v=[0-9a-f]{10}"/);
+  assert.equal(stampAssetVersions(once, ROOT), once);
+  assert.equal(stampAssetVersions(once.replace(/v=[0-9a-f]+/, 'v=0'), ROOT), once);
+});
+test('localAssetRefs finds each markdown and HTML image once, not external ones', () => {
+  assert.deepEqual(
+    localAssetRefs('![a](/assets/post-images/x/0.png) ![b](/assets/post-images/x/0.png "t")\n<img src="/assets/y.gif">\n![c](https://e.com/assets/z.png) [d](/writing/a/)'),
+    ['assets/post-images/x/0.png', 'assets/y.gif']);
+});
 
 console.log('\nloadCoverMeta');
 {
