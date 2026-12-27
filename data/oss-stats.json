@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 561,
+    "prsMerged": 563,
     "repos": "131+",
     "languages": 11
   },
@@ -14,12 +14,12 @@
       "repo": "vadimdemedes/ink",
       "url": "https://github.com/vadimdemedes/ink",
       "stars": "40.4k",
-      "prs": 93
+      "prs": 95
     },
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "96.8k",
+      "stars": "96.9k",
       "prs": 11
     },
     {
@@ -37,13 +37,13 @@
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "81.8k",
+      "stars": "81.9k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "157.1k"
+      "stars": "157.2k"
     },
     {
       "repo": "Homebrew/brew",
@@ -63,12 +63,12 @@
       "repo": "vadimdemedes/ink",
       "url": "https://github.com/vadimdemedes/ink",
       "stars": "40.4k",
-      "prs": 93
+      "prs": 95
     },
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "96.8k",
+      "stars": "96.9k",
       "prs": 11
     },
     {
@@ -86,13 +86,13 @@
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "81.8k",
+      "stars": "81.9k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "157.1k"
+      "stars": "157.2k"
     },
     {
       "repo": "Homebrew/brew",
@@ -206,7 +206,7 @@
     {
       "repo": "THU-MAIC/OpenMAIC",
       "url": "https://github.com/THU-MAIC/OpenMAIC",
-      "stars": "49.3k"
+      "stars": "49.4k"
     },
     {
       "repo": "akitaonrails/ai-memory",
@@ -241,7 +241,7 @@
     {
       "repo": "tailscale/tailscale",
       "url": "https://github.com/tailscale/tailscale",
-      "stars": "41.7k"
+      "stars": "41.8k"
     },
     {
       "repo": "remoteintech/remote-jobs",
@@ -256,7 +256,7 @@
     {
       "repo": "vorssaint/vorssaint-utils",
       "url": "https://github.com/vorssaint/vorssaint-utils",
-      "stars": "40.1k"
+      "stars": "40.2k"
     },
     {
       "repo": "Twigpine/openclaude",
@@ -506,7 +506,7 @@
     {
       "repo": "core",
       "url": "https://github.com/openremote/core",
-      "stars": "2.2k",
+      "stars": "2.3k",
       "prs": 2
     },
     {
@@ -544,7 +544,7 @@
     {
       "repo": "openboxes",
       "url": "https://github.com/openboxes/openboxes",
-      "stars": "951",
+      "stars": "952",
       "prs": 3
     },
     {
@@ -602,7 +602,7 @@
     {
       "repo": "meshery.io",
       "url": "https://github.com/meshery/meshery.io",
-      "stars": "955"
+      "stars": "956"
     },
     {
       "repo": "live-plugin",
@@ -617,7 +617,7 @@
     {
       "repo": "WikiEduDashboard",
       "url": "https://github.com/WikiEducationFoundation/WikiEduDashboard",
-      "stars": "436",
+      "stars": "437",
       "prs": 3
     },
     {
@@ -649,19 +649,19 @@
     {
       "repo": "agent-threat-rules",
       "url": "https://github.com/Agent-Threat-Rule/agent-threat-rules",
-      "stars": "459",
+      "stars": "460",
       "prs": 2
     },
     {
       "repo": "zanadir",
       "url": "https://github.com/MustacheCase/zanadir",
-      "stars": "207",
+      "stars": "212",
       "prs": 9
     },
     {
       "repo": "8thwall",
       "url": "https://github.com/8thwall/8thwall",
-      "stars": "541"
+      "stars": "542"
     },
     {
       "repo": "limoni",
@@ -692,7 +692,7 @@
     {
       "repo": "egui-charts",
       "url": "https://github.com/userFRM/egui-charts",
-      "stars": "118",
+      "stars": "119",
       "prs": 12
     },
     {
@@ -719,13 +719,13 @@
     {
       "repo": "skillfile",
       "url": "https://github.com/eljulians/skillfile",
-      "stars": "187",
+      "stars": "188",
       "prs": 2
     },
     {
       "repo": "safari-mcp",
       "url": "https://github.com/achiya-automation/safari-mcp",
-      "stars": "260"
+      "stars": "261"
     },
     {
       "repo": "conda-libmamba-solver",
@@ -777,7 +777,7 @@
     {
       "repo": "asm3",
       "url": "https://github.com/sheltermanager/asm3",
-      "stars": "152"
+      "stars": "153"
     }
   ]
 }
