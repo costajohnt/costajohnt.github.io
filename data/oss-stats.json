@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 564,
+    "prsMerged": 565,
     "repos": "132+",
     "languages": 11
   },
@@ -19,13 +19,13 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "96.9k",
+      "stars": "97k",
       "prs": 11
     },
     {
       "repo": "home-assistant/core",
       "url": "https://github.com/home-assistant/core",
-      "stars": "93.3k",
+      "stars": "93.4k",
       "prs": 7
     },
     {
@@ -68,13 +68,13 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "96.9k",
+      "stars": "97k",
       "prs": 11
     },
     {
       "repo": "home-assistant/core",
       "url": "https://github.com/home-assistant/core",
-      "stars": "93.3k",
+      "stars": "93.4k",
       "prs": 7
     },
     {
@@ -109,7 +109,7 @@
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars": "64.8k",
+      "stars": "64.9k",
       "prs": 3
     },
     {
@@ -251,7 +251,7 @@
     {
       "repo": "nushell/nushell",
       "url": "https://github.com/nushell/nushell",
-      "stars": "41.4k"
+      "stars": "41.5k"
     },
     {
       "repo": "vorssaint/vorssaint-utils",
@@ -306,7 +306,7 @@
     {
       "repo": "py-pdf/pypdf",
       "url": "https://github.com/py-pdf/pypdf",
-      "stars": "10.3k",
+      "stars": "10.4k",
       "prs": 4
     },
     {
@@ -584,14 +584,14 @@
     {
       "repo": "hostedgpt",
       "url": "https://github.com/AllYourBot/hostedgpt",
-      "stars": "515",
+      "stars": "516",
       "prs": 5
     },
     {
       "repo": "dex",
       "url": "https://github.com/exmergo/dex",
       "stars": "169",
-      "prs": 36
+      "prs": 37
     },
     {
       "repo": "crossfyre-toolchain",
