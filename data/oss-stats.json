@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 565,
+    "prsMerged": 566,
     "repos": "132+",
     "languages": 11
   },
@@ -14,7 +14,7 @@
       "repo": "vadimdemedes/ink",
       "url": "https://github.com/vadimdemedes/ink",
       "stars": "40.4k",
-      "prs": 95
+      "prs": 96
     },
     {
       "repo": "cheaper-inference/OmniRoute",
@@ -63,7 +63,7 @@
       "repo": "vadimdemedes/ink",
       "url": "https://github.com/vadimdemedes/ink",
       "stars": "40.4k",
-      "prs": 95
+      "prs": 96
     },
     {
       "repo": "cheaper-inference/OmniRoute",
