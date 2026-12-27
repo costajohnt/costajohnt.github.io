@@ -256,7 +256,7 @@ function main() {
       `assets/covers/webp/${slug}-thumb.webp`,
       `assets/covers/og/${slug}.jpg`,
     ].filter((f) => existsSync(join(ROOT, f))) : [];
-    if (!run('git', ['add', `posts/${slug}.md`, 'writing/', 'data/', 'feed.xml', 'llms.txt', 'llms-full.txt', 'index.html', 'writing.html', 'sitemap.xml', 'contributions.html', 'about.html', 'now.html', 'contact.html', 'testimonials.html', '404.html', ...coverFiles], 'Staging files')) {
+    if (!run('git', ['add', `posts/${slug}.md`, 'writing/', 'data/', 'feed.xml', 'llms.txt', 'llms-full.txt', 'index.html', 'writing.html', 'sitemap.xml', 'contributions.html', 'about.html', 'now.html', 'consulting.html', 'contact.html', 'testimonials.html', '404.html', ...coverFiles], 'Staging files')) {
       console.error('  Staging failed. Aborting before commit.');
       process.exit(1);
     }
@@ -314,7 +314,7 @@ function main() {
         if (!run('npm', ['test'], 'Re-running tests post-rebase')) {
           process.exit(1);
         }
-        if (!run('git', ['add', 'writing/', 'feed.xml', 'llms.txt', 'llms-full.txt', 'sitemap.xml', 'index.html', 'writing.html', 'contributions.html', 'about.html', 'now.html', 'contact.html', 'testimonials.html', '404.html', 'data/'], 'Staging post-rebase regen')) process.exit(1);
+        if (!run('git', ['add', 'writing/', 'feed.xml', 'llms.txt', 'llms-full.txt', 'sitemap.xml', 'index.html', 'writing.html', 'contributions.html', 'about.html', 'now.html', 'consulting.html', 'contact.html', 'testimonials.html', '404.html', 'data/'], 'Staging post-rebase regen')) process.exit(1);
         // Commit only what was staged; unrelated dirt in the tree is not ours.
         let staged = false;
         try {
