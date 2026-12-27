@@ -40,11 +40,15 @@ def wait_for_url(url, max_wait_seconds=180, poll_interval=5):
     fetches the cover from jcosta.tech, so calling it immediately after the
     push silently fails with HTTP 400 ("Failed to fetch image"). Polling
     avoids that race without needing a fixed sleep.
+
+    Each poll uses a new query string: Cloudflare caches a 404 for about as
+    long as this whole wait, so repeating one URL would keep reading the miss.
     """
     start = time.time()
     while time.time() - start < max_wait_seconds:
         try:
-            req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "Mozilla/5.0 (compatible; jcosta-publish-check)"})
+            fresh = f"{url}{'&' if '?' in url else '?'}cb={time.time_ns()}"
+            req = urllib.request.Request(fresh, method="HEAD", headers={"User-Agent": "Mozilla/5.0 (compatible; jcosta-publish-check)"})
             with urllib.request.urlopen(req, timeout=10) as resp:
                 if resp.status == 200:
                     return True
@@ -210,10 +214,16 @@ def find_existing_post(api, title):
 
 
 def cover_url_of(fm_post):
-    """Absolute URL of the post's cover image, or "" when it has none."""
+    """Absolute URL of the post's cover image, or "" when it has none.
+
+    The full-size source is not deployed, so use the share-card variant.
+    """
     cover = fm_post.get("cover", "")
     if not cover:
         return ""
+    og = f"/assets/covers/og/{Path(cover).stem}.jpg"
+    if cover.startswith("/") and (POSTS_DIR.parent / og.lstrip("/")).exists():
+        cover = og
     return f"https://jcosta.tech{cover}" if cover.startswith("/") else cover
 
 
