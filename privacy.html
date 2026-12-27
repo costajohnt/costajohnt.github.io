@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- BEGIN:HEAD_COMMON -->
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-T38Z7YLEET"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-T38Z7YLEET');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <!-- END:HEAD_COMMON -->
+  <title>Privacy | John Costa</title>
+
+  <meta name="description" content="What jcosta.tech collects about visitors: Google Analytics, Cloudflare Web Analytics, server logs and the email signup form.">
+  <link rel="canonical" href="https://jcosta.tech/privacy.html">
+  <meta property="og:title" content="Privacy | John Costa">
+  <meta property="og:description" content="What jcosta.tech collects about visitors: Google Analytics, Cloudflare Web Analytics, server logs and the email signup form.">
+  <meta property="og:image" content="https://jcosta.tech/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://jcosta.tech/privacy.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="John Costa">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Privacy | John Costa">
+  <meta name="twitter:description" content="What jcosta.tech collects about visitors: Google Analytics, Cloudflare Web Analytics, server logs and the email signup form.">
+  <meta name="twitter:image" content="https://jcosta.tech/assets/social-card.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jcosta.tech/" },
+      { "@type": "ListItem", "position": 2, "name": "Privacy", "item": "https://jcosta.tech/privacy.html" }
+    ]
+  }
+  </script>
+
+  <link rel="alternate" type="application/rss+xml" title="John Costa" href="/feed.xml">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <!-- BEGIN:HEAD_FONTS -->
+  <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/lora-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <!-- END:HEAD_FONTS -->
+  <link rel="stylesheet" href="styles.css?v=73a7aa35f8">
+
+  <style>
+    .privacy-page {
+      padding: calc(68px + 5.5rem) 0 5rem;
+      max-width: 680px;
+    }
+
+    .privacy-page h1,
+    .privacy-page h2 {
+      font-family: 'Outfit', -apple-system, sans-serif;
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+    }
+
+    .privacy-page h1 {
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      margin-bottom: 2rem;
+    }
+
+    .privacy-page h2 {
+      font-size: 1.3rem;
+      margin: 2.5rem 0 1rem;
+    }
+
+    .privacy-page p {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.05rem;
+      line-height: 1.85;
+      color: var(--text-secondary);
+      margin-bottom: 1.5rem;
+    }
+
+    .privacy-page a {
+      color: var(--accent-text);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <!-- BEGIN:NAV -->
+  <nav>
+    <a href="/" class="nav-name">John Costa</a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="/writing.html"><svg class="nav-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.376 3.622a1 1 0 0 1 3.002 3.002L7.368 18.635a2 2 0 0 1-.855.506l-2.872.838a.5.5 0 0 1-.62-.62l.838-2.872a2 2 0 0 1 .506-.854z"/></svg>Writing</a></li>
+      <li><a href="/contributions.html"><svg class="nav-icon" aria-hidden="true" focusable="false" viewBox="-13.28 -21.779 32 32" fill="currentColor"><path d="M2.72-20.806c-8.572 0-15.52 6.95-15.52 15.52 0 6.653 4.188 12.327 10.07 14.534L.845-.29c-2.022-.76-3.462-2.71-3.462-4.996 0-2.946 2.39-5.335 5.335-5.335s5.335 2.39 5.335 5.335c0 2.287-1.44 4.237-3.462 4.996L8.17 9.25c5.883-2.207 10.07-7.88 10.07-14.534 0-8.57-6.95-15.52-15.52-15.52z"/></svg>Open Source</a></li>
+      <li><a href="https://github.com/costajohnt"><svg class="nav-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>GitHub</a></li>
+      <li><a href="/testimonials.html"><svg class="nav-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Testimonials</a></li>
+      <li><a href="/about.html"><svg class="nav-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>About</a></li>
+      <li><a href="/contact.html" class="nav-cta"><svg class="nav-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>Get in touch</a></li>
+    </ul>
+    <button class="hamburger" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+    </button>
+  </nav>
+  <script>
+    (function () {
+      var hamburger = document.querySelector('.hamburger');
+      var navLinks = document.querySelector('.nav-links');
+      if (!hamburger || !navLinks) return;
+
+      function open() {
+        hamburger.classList.add('active');
+        hamburger.setAttribute('aria-expanded', 'true');
+        hamburger.setAttribute('aria-label', 'Close menu');
+        navLinks.classList.add('open');
+        document.body.style.overflow = 'hidden';
+        if (window.lenis) window.lenis.stop();
+      }
+
+      function close() {
+        hamburger.classList.remove('active');
+        hamburger.setAttribute('aria-expanded', 'false');
+        hamburger.setAttribute('aria-label', 'Open menu');
+        navLinks.classList.remove('open');
+        document.body.style.overflow = '';
+        if (window.lenis) window.lenis.start();
+      }
+
+      hamburger.addEventListener('click', function () {
+        document.body.classList.add('menu-ready');
+        var isOpen = hamburger.classList.contains('active');
+        isOpen ? close() : open();
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && hamburger.classList.contains('active')) {
+          close();
+          hamburger.focus();
+        }
+      });
+
+      // Rotating a phone can leave the mobile breakpoint with the menu open,
+      // which would keep the page scroll locked with no visible close button.
+      window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches && hamburger.classList.contains('active')) close();
+      });
+
+      navLinks.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', close);
+      });
+    })();
+  </script>
+  <!-- END:NAV -->
+
+  <div class="container">
+    <main id="main-content" class="privacy-page">
+      <h1>Privacy</h1>
+
+      <p>
+        This is a personal site. I don't sell your data, run ads or ask you to log in. I do count visits, so I know which posts people read. Here is what that involves.
+      </p>
+
+      <h2>Google Analytics</h2>
+      <p>
+        Google Analytics tells me which pages are read, roughly where visitors are, what kind of device they use and which site sent them here. It sets two cookies, <code>_ga</code> and <code>_ga_T38Z7YLEET</code>, which tell visitors and visits apart and last up to two years. Your browser also sends Google your IP address. Google explains <a href="https://policies.google.com/technologies/partner-sites">how it uses data from sites like this one</a>.
+      </p>
+      <p>
+        To opt out, block cookies for this site, use a content blocker, or install <a href="https://tools.google.com/dlpage/gaoptout">Google's opt-out add-on</a>. Everything here works without it.
+      </p>
+
+      <h2>Cloudflare Web Analytics</h2>
+      <p>
+        Traffic to this site passes through Cloudflare, which also counts page views and load times. Cloudflare says its <a href="https://www.cloudflare.com/web-analytics/">Web Analytics</a> uses no cookies and doesn't fingerprint visitors.
+      </p>
+
+      <h2>Hosting</h2>
+      <p>
+        The site is hosted on GitHub Pages, and <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub logs visitor IP addresses</a> for security. Some pages load animation scripts from cdnjs and unpkg, which see your IP address when your browser fetches them.
+      </p>
+
+      <h2>Email</h2>
+      <p>
+        If you subscribe to new posts, your address goes to Substack, under <a href="https://substack.com/privacy">its privacy policy</a>. You can unsubscribe from any email. If you write to me directly, I use your address only to reply.
+      </p>
+
+      <h2>Questions</h2>
+      <p>
+        Email me at <!--email_off--><a href="mailto:costajohnt@gmail.com">costajohnt@gmail.com</a><!--/email_off-->.
+      </p>
+
+      <p>Last updated <time datetime="2026-12-27">December 27, 2026</time>.</p>
+    </main>
+
+    <!-- ── Footer ── -->
+    <!-- BEGIN:FOOTER -->
+    <footer>
+      <p class="footer-copy"><a href="/">Home</a> &middot; <a href="/writing.html">Writing</a> &middot; <a href="/about.html">About</a> &middot; <a href="/now.html">Now</a> &middot; <a href="/contributions.html">Open Source</a> &middot; <a href="/testimonials.html">Testimonials</a> &middot; <a href="/consulting.html">Consulting</a> &middot; <a href="/contact.html">Contact</a> &middot; <a href="/privacy.html">Privacy</a></p>
+      <p class="footer-copy">&copy; 2026 John Costa</p>
+    </footer>
+    <!-- END:FOOTER -->
+  </div>
+</body>
+</html>

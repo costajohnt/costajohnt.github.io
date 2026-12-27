@@ -65,7 +65,7 @@ All data lives in `data/`:
 
 ## CHROME_PAGES
 
-`scripts/lib/pages.mjs` is the single source of truth for the hand-authored pages that carry injected chrome and belong in sitemap.xml: index, writing, contributions, about, now, testimonials, contact, consulting, 404 (sitemap excludes 404; list order is sitemap order). `assemble-site.mjs` (deploy), `publish-post.mjs` and `generate-feed.mjs` import it. The two shell consumers, `.githooks/pre-commit` and `build-site.yml`, stage every root `*.html`. A new page needs only its entry in this list, plus a line in the "Key pages" section of `buildLlmsTxt`, which a test checks.
+`scripts/lib/pages.mjs` is the single source of truth for the hand-authored pages that carry injected chrome and belong in sitemap.xml: index, writing, contributions, about, now, testimonials, contact, consulting, privacy, 404 (sitemap excludes 404; list order is sitemap order). `assemble-site.mjs` (deploy), `publish-post.mjs` and `generate-feed.mjs` import it. The two shell consumers, `.githooks/pre-commit` and `build-site.yml`, stage every root `*.html`. A new page needs only its entry in this list, plus a line in the "Key pages" section of `buildLlmsTxt`, which a test checks.
 
 ## Scripts
 
