@@ -49,5 +49,6 @@ Every blog post is also available as raw markdown: append index.md to the post U
 - [Testimonials](https://jcosta.tech/testimonials.html)
 - [Consulting](https://jcosta.tech/consulting.html): short advisory engagements on AI adoption and code review
 - [Contact](https://jcosta.tech/contact.html): open source collaboration and getting in touch
+- [Privacy](https://jcosta.tech/privacy.html): analytics, hosting logs and the email signup
 - [RSS feed](https://jcosta.tech/feed.xml)
 - [All posts in one file](https://jcosta.tech/llms-full.txt): full markdown of every post

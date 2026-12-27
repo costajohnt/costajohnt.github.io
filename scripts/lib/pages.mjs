@@ -18,5 +18,6 @@ export const CHROME_PAGES = [
   'testimonials.html',
   'contact.html',
   'consulting.html',
+  'privacy.html',
   '404.html',
 ];
