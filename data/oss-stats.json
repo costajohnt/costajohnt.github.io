@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 558,
+    "prsMerged": 561,
     "repos": "131+",
     "languages": 11
   },
@@ -37,7 +37,7 @@
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "81.7k",
+      "stars": "81.8k",
       "prs": 5
     },
     {
@@ -86,7 +86,7 @@
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "81.7k",
+      "stars": "81.8k",
       "prs": 5
     },
     {
@@ -190,7 +190,7 @@
     {
       "repo": "oxc-project/oxc",
       "url": "https://github.com/oxc-project/oxc",
-      "stars": "24k",
+      "stars": "24.1k",
       "prs": 5
     },
     {
@@ -272,7 +272,7 @@
     {
       "repo": "1jehuang/jcode",
       "url": "https://github.com/1jehuang/jcode",
-      "stars": "24.1k",
+      "stars": "24.2k",
       "prs": 2
     },
     {
@@ -342,7 +342,7 @@
     {
       "repo": "cactus-compute/cactus",
       "url": "https://github.com/cactus-compute/cactus",
-      "stars": "15.6k"
+      "stars": "15.7k"
     },
     {
       "repo": "kopia/kopia",
@@ -628,7 +628,7 @@
     {
       "repo": "pilot",
       "url": "https://github.com/qf-studio/pilot",
-      "stars": "750"
+      "stars": "751"
     },
     {
       "repo": "jPOS",
@@ -653,9 +653,15 @@
       "prs": 2
     },
     {
+      "repo": "zanadir",
+      "url": "https://github.com/MustacheCase/zanadir",
+      "stars": "206",
+      "prs": 9
+    },
+    {
       "repo": "8thwall",
       "url": "https://github.com/8thwall/8thwall",
-      "stars": "540"
+      "stars": "541"
     },
     {
       "repo": "limoni",
@@ -672,12 +678,6 @@
       "repo": "statewright",
       "url": "https://github.com/statewright/statewright",
       "stars": "512"
-    },
-    {
-      "repo": "zanadir",
-      "url": "https://github.com/MustacheCase/zanadir",
-      "stars": "206",
-      "prs": 6
     },
     {
       "repo": "acs-aem-commons",
