@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 572,
+    "prsMerged": 573,
     "repos": "133+",
     "languages": 11
   },
@@ -148,8 +148,8 @@
     {
       "repo": "longbridge/gpui-kit",
       "url": "https://github.com/longbridge/gpui-kit",
-      "stars": "24k",
-      "prs": 9
+      "stars": "24.1k",
+      "prs": 10
     },
     {
       "repo": "schollz/croc",
@@ -278,7 +278,7 @@
     {
       "repo": "Automattic/harper",
       "url": "https://github.com/Automattic/harper",
-      "stars": "18.6k",
+      "stars": "18.7k",
       "prs": 3
     },
     {
@@ -443,7 +443,7 @@
     {
       "repo": "sooperset/mcp-atlassian",
       "url": "https://github.com/sooperset/mcp-atlassian",
-      "stars": "6.2k"
+      "stars": "6.3k"
     },
     {
       "repo": "graphql-java/graphql-java",
@@ -633,7 +633,7 @@
     {
       "repo": "pilot",
       "url": "https://github.com/qf-studio/pilot",
-      "stars": "751"
+      "stars": "752"
     },
     {
       "repo": "jPOS",
