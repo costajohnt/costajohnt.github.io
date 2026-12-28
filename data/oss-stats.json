@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 574,
+    "prsMerged": 575,
     "repos": "133+",
     "languages": 11
   },
@@ -14,12 +14,12 @@
       "repo": "vadimdemedes/ink",
       "url": "https://github.com/vadimdemedes/ink",
       "stars": "40.4k",
-      "prs": 96
+      "prs": 97
     },
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "97.3k",
+      "stars": "97.4k",
       "prs": 11
     },
     {
@@ -63,12 +63,12 @@
       "repo": "vadimdemedes/ink",
       "url": "https://github.com/vadimdemedes/ink",
       "stars": "40.4k",
-      "prs": 96
+      "prs": 97
     },
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "97.3k",
+      "stars": "97.4k",
       "prs": 11
     },
     {
@@ -115,7 +115,7 @@
     {
       "repo": "directus/directus",
       "url": "https://github.com/directus/directus",
-      "stars": "39.6k",
+      "stars": "39.7k",
       "prs": 8
     },
     {
@@ -607,7 +607,7 @@
     {
       "repo": "meshery.io",
       "url": "https://github.com/meshery/meshery.io",
-      "stars": "958"
+      "stars": "961"
     },
     {
       "repo": "live-plugin",
@@ -646,16 +646,16 @@
       "stars": "690"
     },
     {
+      "repo": "zanadir",
+      "url": "https://github.com/MustacheCase/zanadir",
+      "stars": "216",
+      "prs": 10
+    },
+    {
       "repo": "fog-aws",
       "url": "https://github.com/fog/fog-aws",
       "stars": "303",
       "prs": 5
-    },
-    {
-      "repo": "zanadir",
-      "url": "https://github.com/MustacheCase/zanadir",
-      "stars": "214",
-      "prs": 10
     },
     {
       "repo": "agent-threat-rules",
