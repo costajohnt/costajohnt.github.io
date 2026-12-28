@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 569,
+    "prsMerged": 570,
     "repos": "132+",
     "languages": 11
   },
@@ -374,7 +374,7 @@
     {
       "repo": "seerr-team/seerr",
       "url": "https://github.com/seerr-team/seerr",
-      "stars": "13.6k"
+      "stars": "13.7k"
     },
     {
       "repo": "datahub-project/datahub",
@@ -647,16 +647,16 @@
       "prs": 5
     },
     {
+      "repo": "zanadir",
+      "url": "https://github.com/MustacheCase/zanadir",
+      "stars": "213",
+      "prs": 10
+    },
+    {
       "repo": "agent-threat-rules",
       "url": "https://github.com/Agent-Threat-Rule/agent-threat-rules",
       "stars": "461",
       "prs": 2
-    },
-    {
-      "repo": "zanadir",
-      "url": "https://github.com/MustacheCase/zanadir",
-      "stars": "213",
-      "prs": 9
     },
     {
       "repo": "8thwall",
