@@ -5,8 +5,8 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 571,
-    "repos": "132+",
+    "prsMerged": 572,
+    "repos": "133+",
     "languages": 11
   },
   "contributions": [
@@ -526,6 +526,11 @@
       "stars": "2.7k"
     },
     {
+      "repo": "megalinter",
+      "url": "https://github.com/oxsecurity/megalinter",
+      "stars": "2.7k"
+    },
+    {
       "repo": "ttt",
       "url": "https://github.com/eugenioenko/ttt",
       "stars": "1.5k",
@@ -672,7 +677,7 @@
     {
       "repo": "developers.home-assistant",
       "url": "https://github.com/home-assistant/developers.home-assistant",
-      "stars": "527"
+      "stars": "528"
     },
     {
       "repo": "statewright",
@@ -692,7 +697,7 @@
     {
       "repo": "egui-charts",
       "url": "https://github.com/userFRM/egui-charts",
-      "stars": "119",
+      "stars": "120",
       "prs": 12
     },
     {
