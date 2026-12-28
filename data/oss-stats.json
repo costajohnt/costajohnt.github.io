@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 567,
+    "prsMerged": 569,
     "repos": "132+",
     "languages": 11
   },
@@ -19,7 +19,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "97k",
+      "stars": "97.1k",
       "prs": 11
     },
     {
@@ -31,13 +31,13 @@
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "124.3k",
+      "stars": "124.4k",
       "prs": 3
     },
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "81.9k",
+      "stars": "82k",
       "prs": 5
     },
     {
@@ -68,7 +68,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "97k",
+      "stars": "97.1k",
       "prs": 11
     },
     {
@@ -80,13 +80,13 @@
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "124.3k",
+      "stars": "124.4k",
       "prs": 3
     },
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "81.9k",
+      "stars": "82k",
       "prs": 5
     },
     {
@@ -396,7 +396,7 @@
     {
       "repo": "kyutai-labs/pocket-tts",
       "url": "https://github.com/kyutai-labs/pocket-tts",
-      "stars": "10.7k"
+      "stars": "10.8k"
     },
     {
       "repo": "hacs_waste_collection_schedule",
@@ -591,7 +591,7 @@
       "repo": "dex",
       "url": "https://github.com/exmergo/dex",
       "stars": "170",
-      "prs": 37
+      "prs": 39
     },
     {
       "repo": "crossfyre-toolchain",
@@ -649,7 +649,7 @@
     {
       "repo": "agent-threat-rules",
       "url": "https://github.com/Agent-Threat-Rule/agent-threat-rules",
-      "stars": "460",
+      "stars": "461",
       "prs": 2
     },
     {
@@ -743,15 +743,15 @@
       "stars": "234"
     },
     {
+      "repo": "Aegis",
+      "url": "https://github.com/antropos17/Aegis",
+      "stars": "165",
+      "prs": 2
+    },
+    {
       "repo": "lifelib",
       "url": "https://github.com/lifelib-dev/lifelib",
       "stars": "233"
-    },
-    {
-      "repo": "Aegis",
-      "url": "https://github.com/antropos17/Aegis",
-      "stars": "164",
-      "prs": 2
     },
     {
       "repo": "muwire",
