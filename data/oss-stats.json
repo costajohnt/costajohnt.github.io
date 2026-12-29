@@ -5,9 +5,9 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 578,
-    "repos": "135+",
-    "languages": 11
+    "prsMerged": 579,
+    "repos": "136+",
+    "languages": 12
   },
   "contributions": [
     {
@@ -19,7 +19,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "97.6k",
+      "stars": "97.7k",
       "prs": 12
     },
     {
@@ -43,7 +43,7 @@
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "157.5k"
+      "stars": "157.6k"
     },
     {
       "repo": "Homebrew/brew",
@@ -68,7 +68,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "97.6k",
+      "stars": "97.7k",
       "prs": 12
     },
     {
@@ -92,7 +92,7 @@
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "157.5k"
+      "stars": "157.6k"
     },
     {
       "repo": "Homebrew/brew",
@@ -109,7 +109,7 @@
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars": "64.9k",
+      "stars": "65k",
       "prs": 3
     },
     {
@@ -518,7 +518,7 @@
     {
       "repo": "awesome-claude-code-toolkit",
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
-      "stars": "2.9k"
+      "stars": "3k"
     },
     {
       "repo": "hocuspocus",
@@ -607,7 +607,7 @@
     {
       "repo": "meshery.io",
       "url": "https://github.com/meshery/meshery.io",
-      "stars": "961"
+      "stars": "960"
     },
     {
       "repo": "live-plugin",
@@ -617,7 +617,7 @@
     {
       "repo": "cve-lite-cli",
       "url": "https://github.com/OWASP/cve-lite-cli",
-      "stars": "850"
+      "stars": "849"
     },
     {
       "repo": "WikiEduDashboard",
@@ -643,7 +643,7 @@
     {
       "repo": "default",
       "url": "https://github.com/hacs/default",
-      "stars": "691"
+      "stars": "692"
     },
     {
       "repo": "zanadir",
@@ -709,6 +709,11 @@
       "repo": "Gradle-License-Report",
       "url": "https://github.com/jk1/Gradle-License-Report",
       "stars": "385"
+    },
+    {
+      "repo": "featurehub",
+      "url": "https://github.com/featurehub-io/featurehub",
+      "stars": "367"
     },
     {
       "repo": "Supersymmetry",
