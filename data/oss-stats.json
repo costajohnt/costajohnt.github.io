@@ -5,8 +5,8 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 576,
-    "repos": "133+",
+    "prsMerged": 577,
+    "repos": "134+",
     "languages": 11
   },
   "contributions": [
@@ -595,7 +595,7 @@
     {
       "repo": "dex",
       "url": "https://github.com/exmergo/dex",
-      "stars": "171",
+      "stars": "172",
       "prs": 41
     },
     {
@@ -762,6 +762,11 @@
       "repo": "muwire",
       "url": "https://github.com/zlatinb/muwire",
       "stars": "208"
+    },
+    {
+      "repo": "fluent-plugin-cloudwatch-logs",
+      "url": "https://github.com/fluent-plugins-nursery/fluent-plugin-cloudwatch-logs",
+      "stars": "202"
     },
     {
       "repo": "leetrs",
