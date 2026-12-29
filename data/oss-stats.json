@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 575,
+    "prsMerged": 576,
     "repos": "133+",
     "languages": 11
   },
@@ -20,7 +20,7 @@
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
       "stars": "97.4k",
-      "prs": 11
+      "prs": 12
     },
     {
       "repo": "home-assistant/core",
@@ -31,13 +31,13 @@
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "124.4k",
+      "stars": "124.5k",
       "prs": 3
     },
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "82.1k",
+      "stars": "82.2k",
       "prs": 5
     },
     {
@@ -69,7 +69,7 @@
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
       "stars": "97.4k",
-      "prs": 11
+      "prs": 12
     },
     {
       "repo": "home-assistant/core",
@@ -80,13 +80,13 @@
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "124.4k",
+      "stars": "124.5k",
       "prs": 3
     },
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "82.1k",
+      "stars": "82.2k",
       "prs": 5
     },
     {
@@ -357,7 +357,7 @@
     {
       "repo": "sysadminsmedia/homebox",
       "url": "https://github.com/sysadminsmedia/homebox",
-      "stars": "8.2k",
+      "stars": "8.3k",
       "prs": 3
     },
     {
@@ -560,7 +560,7 @@
     {
       "repo": "activist",
       "url": "https://github.com/activist-org/activist",
-      "stars": "784",
+      "stars": "785",
       "prs": 4
     },
     {
@@ -617,7 +617,7 @@
     {
       "repo": "cve-lite-cli",
       "url": "https://github.com/OWASP/cve-lite-cli",
-      "stars": "848"
+      "stars": "850"
     },
     {
       "repo": "WikiEduDashboard",
@@ -671,7 +671,7 @@
     {
       "repo": "limoni",
       "url": "https://github.com/thebanri/limoni",
-      "stars": "202",
+      "stars": "203",
       "prs": 7
     },
     {
