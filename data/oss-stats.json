@@ -5,8 +5,8 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 577,
-    "repos": "134+",
+    "prsMerged": 578,
+    "repos": "135+",
     "languages": 11
   },
   "contributions": [
@@ -19,7 +19,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "97.5k",
+      "stars": "97.6k",
       "prs": 12
     },
     {
@@ -37,13 +37,13 @@
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "82.2k",
+      "stars": "82.3k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "157.4k"
+      "stars": "157.5k"
     },
     {
       "repo": "Homebrew/brew",
@@ -68,7 +68,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "97.5k",
+      "stars": "97.6k",
       "prs": 12
     },
     {
@@ -86,13 +86,13 @@
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "82.2k",
+      "stars": "82.3k",
       "prs": 5
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "157.4k"
+      "stars": "157.5k"
     },
     {
       "repo": "Homebrew/brew",
@@ -138,7 +138,7 @@
     {
       "repo": "shareAI-lab/learn-claude-code",
       "url": "https://github.com/shareAI-lab/learn-claude-code",
-      "stars": "82.1k"
+      "stars": "82.2k"
     },
     {
       "repo": "grafana/grafana",
@@ -184,7 +184,7 @@
     {
       "repo": "nautechsystems/nautilus_trader",
       "url": "https://github.com/nautechsystems/nautilus_trader",
-      "stars": "32.9k",
+      "stars": "33k",
       "prs": 3
     },
     {
@@ -206,7 +206,7 @@
     {
       "repo": "THU-MAIC/OpenMAIC",
       "url": "https://github.com/THU-MAIC/OpenMAIC",
-      "stars": "49.6k"
+      "stars": "49.7k"
     },
     {
       "repo": "akitaonrails/ai-memory",
@@ -241,7 +241,7 @@
     {
       "repo": "tailscale/tailscale",
       "url": "https://github.com/tailscale/tailscale",
-      "stars": "41.9k"
+      "stars": "42k"
     },
     {
       "repo": "remoteintech/remote-jobs",
@@ -256,7 +256,7 @@
     {
       "repo": "vorssaint/vorssaint-utils",
       "url": "https://github.com/vorssaint/vorssaint-utils",
-      "stars": "40.4k"
+      "stars": "40.5k"
     },
     {
       "repo": "Twigpine/openclaude",
@@ -272,7 +272,7 @@
     {
       "repo": "1jehuang/jcode",
       "url": "https://github.com/1jehuang/jcode",
-      "stars": "24.2k",
+      "stars": "24.3k",
       "prs": 2
     },
     {
@@ -539,7 +539,7 @@
     {
       "repo": "Stellar",
       "url": "https://github.com/roro2239/Stellar",
-      "stars": "2.3k"
+      "stars": "2.4k"
     },
     {
       "repo": "solr",
@@ -549,7 +549,7 @@
     {
       "repo": "openboxes",
       "url": "https://github.com/openboxes/openboxes",
-      "stars": "952",
+      "stars": "953",
       "prs": 3
     },
     {
@@ -566,7 +566,7 @@
     {
       "repo": "casa",
       "url": "https://github.com/rubyforgood/casa",
-      "stars": "387",
+      "stars": "388",
       "prs": 14
     },
     {
@@ -583,7 +583,7 @@
     {
       "repo": "human-essentials",
       "url": "https://github.com/rubyforgood/human-essentials",
-      "stars": "604",
+      "stars": "605",
       "prs": 5
     },
     {
@@ -643,12 +643,12 @@
     {
       "repo": "default",
       "url": "https://github.com/hacs/default",
-      "stars": "690"
+      "stars": "691"
     },
     {
       "repo": "zanadir",
       "url": "https://github.com/MustacheCase/zanadir",
-      "stars": "216",
+      "stars": "217",
       "prs": 10
     },
     {
@@ -662,6 +662,11 @@
       "url": "https://github.com/Agent-Threat-Rule/agent-threat-rules",
       "stars": "460",
       "prs": 2
+    },
+    {
+      "repo": "dict_uk",
+      "url": "https://github.com/brown-uk/dict_uk",
+      "stars": "640"
     },
     {
       "repo": "8thwall",
@@ -706,15 +711,15 @@
       "stars": "385"
     },
     {
+      "repo": "Supersymmetry",
+      "url": "https://github.com/SymmetricDevs/Supersymmetry",
+      "stars": "306"
+    },
+    {
       "repo": "planner",
       "url": "https://github.com/codebar/planner",
       "stars": "108",
       "prs": 8
-    },
-    {
-      "repo": "Supersymmetry",
-      "url": "https://github.com/SymmetricDevs/Supersymmetry",
-      "stars": "305"
     },
     {
       "repo": "gradle-dependency-lock-plugin",
@@ -743,15 +748,15 @@
       "stars": "242"
     },
     {
+      "repo": "Aegis",
+      "url": "https://github.com/antropos17/Aegis",
+      "stars": "166",
+      "prs": 2
+    },
+    {
       "repo": "create-ink-app",
       "url": "https://github.com/vadimdemedes/create-ink-app",
       "stars": "234"
-    },
-    {
-      "repo": "Aegis",
-      "url": "https://github.com/antropos17/Aegis",
-      "stars": "165",
-      "prs": 2
     },
     {
       "repo": "lifelib",
