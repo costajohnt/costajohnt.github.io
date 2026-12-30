@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 581,
+    "prsMerged": 582,
     "repos": "136+",
     "languages": 12
   },
@@ -19,7 +19,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "97.8k",
+      "stars": "97.9k",
       "prs": 12
     },
     {
@@ -37,7 +37,7 @@
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "82.4k",
+      "stars": "82.5k",
       "prs": 6
     },
     {
@@ -55,7 +55,7 @@
       "repo": "super-productivity/super-productivity",
       "url": "https://github.com/super-productivity/super-productivity",
       "stars": "25k",
-      "prs": 33
+      "prs": 34
     }
   ],
   "allContributions": [
@@ -68,7 +68,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "97.8k",
+      "stars": "97.9k",
       "prs": 12
     },
     {
@@ -86,7 +86,7 @@
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "82.4k",
+      "stars": "82.5k",
       "prs": 6
     },
     {
@@ -104,7 +104,7 @@
       "repo": "super-productivity/super-productivity",
       "url": "https://github.com/super-productivity/super-productivity",
       "stars": "25k",
-      "prs": 33
+      "prs": 34
     },
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
@@ -211,7 +211,7 @@
     {
       "repo": "akitaonrails/ai-memory",
       "url": "https://github.com/akitaonrails/ai-memory",
-      "stars": "17.4k",
+      "stars": "17.5k",
       "prs": 8
     },
     {
@@ -607,7 +607,7 @@
     {
       "repo": "meshery.io",
       "url": "https://github.com/meshery/meshery.io",
-      "stars": "962"
+      "stars": "961"
     },
     {
       "repo": "live-plugin",
@@ -643,7 +643,7 @@
     {
       "repo": "zanadir",
       "url": "https://github.com/MustacheCase/zanadir",
-      "stars": "217",
+      "stars": "218",
       "prs": 11
     },
     {
