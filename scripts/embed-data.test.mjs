@@ -3,7 +3,7 @@ import { readFileSync } from 'fs';
 import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import { replaceBetweenMarkers, stampMergedCount, generateAllPRsHTML } from './embed-data.mjs';
-import { escapeHtml } from './lib/html.mjs';
+import { escapeHtml, renderFooter } from './lib/html.mjs';
 import { formatDate, formatStars, formatISODate } from './lib/format.mjs';
 import { existsSync } from 'fs';
 import { parseFrontmatter, flagIsTrue, isPublishable } from './lib/frontmatter.mjs';
@@ -249,6 +249,14 @@ test('every CHROME_PAGES file exists with NAV, FOOTER, and HEAD marker pairs', (
       assert(html.includes(`<!-- BEGIN:${name} -->`), `${page}: missing BEGIN:${name}`);
       assert(html.includes(`<!-- END:${name} -->`), `${page}: missing END:${name}`);
     }
+  }
+});
+test('the footer year comes from the build date, and no page keeps the placeholder', () => {
+  const partial = readFileSync(join(ROOT, 'partials', 'footer.html'), 'utf8');
+  assert(partial.includes('{{year}}'), 'partials/footer.html lost its {{year}} placeholder');
+  assert(renderFooter(partial, new Date('2027-01-01T00:00:00Z')).includes('&copy; 2027 John Costa'));
+  for (const page of CHROME_PAGES) {
+    assert(!readFileSync(join(ROOT, page), 'utf8').includes('{{year}}'), `${page}: unrendered {{year}}`);
   }
 });
 

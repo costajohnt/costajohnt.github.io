@@ -208,7 +208,7 @@ function buildLlmsTxt(posts) {
 
   return `# John Costa (jcosta.tech)
 
-> Personal site of John Costa, a software engineer and AI-augmented builder in Oakland, CA. Writing on AI-assisted engineering, open source, and building in public.${statsLine}
+> Personal site of John Costa, a principal cloud engineer at HPE in Oakland, CA, who builds developer tools with AI agents. Writing on AI-assisted engineering, open source, and building in public.${statsLine}
 
 Every blog post is also available as raw markdown: append index.md to the post URL.
 
