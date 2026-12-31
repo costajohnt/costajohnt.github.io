@@ -13,7 +13,7 @@ import { join, dirname, basename } from 'path';
 import { fileURLToPath } from 'url';
 import { marked } from 'marked';
 import { parseFrontmatter, flagIsTrue } from './lib/frontmatter.mjs';
-import { escapeHtml } from './lib/html.mjs';
+import { escapeHtml, renderFooter } from './lib/html.mjs';
 import { formatDate, formatISODate, slugifyTag } from './lib/format.mjs';
 import { loadCoverMeta, webpCover, ogCover } from './lib/covers.mjs';
 import { stampAssetVersions } from './lib/assets.mjs';
@@ -31,7 +31,7 @@ const DATA_DIR = join(ROOT, 'data');
 // Shared page chrome; single source of truth in partials/, also injected
 // into the static pages by embed-data.mjs via NAV/FOOTER markers.
 const NAV_HTML = readFileSync(join(ROOT, 'partials', 'nav.html'), 'utf-8');
-const FOOTER_HTML = readFileSync(join(ROOT, 'partials', 'footer.html'), 'utf-8');
+const FOOTER_HTML = renderFooter(readFileSync(join(ROOT, 'partials', 'footer.html'), 'utf-8'));
 // Invariant <head> blocks; embed-data.mjs injects the same partials into the
 // static pages via HEAD_COMMON/HEAD_FONTS markers. Stored pre-indented.
 const HEAD_COMMON_HTML = readFileSync(join(ROOT, 'partials', 'head-common.html'), 'utf-8').trimEnd();

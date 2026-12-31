@@ -1,7 +1,7 @@
 import { readFileSync, writeFileSync } from 'fs';
 import { join, dirname } from 'path';
 import { fileURLToPath, pathToFileURL } from 'url';
-import { escapeHtml } from './lib/html.mjs';
+import { escapeHtml, renderFooter } from './lib/html.mjs';
 import { formatDate, formatStars } from './lib/format.mjs';
 import { loadCoverMeta } from './lib/covers.mjs';
 import { buildSparklineSVG, monthlyCounts } from './lib/sparkline.mjs';
@@ -369,7 +369,7 @@ function main() {
   // build time via build-posts. The head partials store their final 2-space
   // indentation, so they're injected verbatim.
   const navHtml = readFileSync(join(ROOT, 'partials', 'nav.html'), 'utf8');
-  const footerHtml = readFileSync(join(ROOT, 'partials', 'footer.html'), 'utf8');
+  const footerHtml = renderFooter(readFileSync(join(ROOT, 'partials', 'footer.html'), 'utf8'));
   const headCommonHtml = readFileSync(join(ROOT, 'partials', 'head-common.html'), 'utf8').trimEnd();
   const headFontsHtml = readFileSync(join(ROOT, 'partials', 'head-fonts.html'), 'utf8').trimEnd();
   // One Person JSON-LD block, shared by the pages that describe John (index, about).
