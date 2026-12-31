@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 584,
+    "prsMerged": 585,
     "repos": "136+",
     "languages": 12
   },
@@ -399,6 +399,12 @@
       "stars": "10.8k"
     },
     {
+      "repo": "gocd/gocd",
+      "url": "https://github.com/gocd/gocd",
+      "stars": "7.4k",
+      "prs": 2
+    },
+    {
       "repo": "hacs_waste_collection_schedule",
       "url": "https://github.com/mampfes/hacs_waste_collection_schedule",
       "stars": "2.4k",
@@ -424,11 +430,6 @@
       "url": "https://github.com/nickel-lang/nickel",
       "stars": "3.1k",
       "prs": 6
-    },
-    {
-      "repo": "gocd/gocd",
-      "url": "https://github.com/gocd/gocd",
-      "stars": "7.4k"
     },
     {
       "repo": "adbar/trafilatura",
@@ -470,7 +471,7 @@
     {
       "repo": "kubernetes-sigs/agent-sandbox",
       "url": "https://github.com/kubernetes-sigs/agent-sandbox",
-      "stars": "5k"
+      "stars": "5.1k"
     },
     {
       "repo": "flipt",
@@ -617,7 +618,7 @@
     {
       "repo": "cve-lite-cli",
       "url": "https://github.com/OWASP/cve-lite-cli",
-      "stars": "850"
+      "stars": "851"
     },
     {
       "repo": "WikiEduDashboard",
