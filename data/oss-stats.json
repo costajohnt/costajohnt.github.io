@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 586,
+    "prsMerged": 587,
     "repos": "136+",
     "languages": 12
   },
@@ -19,7 +19,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "98.2k",
+      "stars": "98.3k",
       "prs": 12
     },
     {
@@ -37,7 +37,7 @@
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "82.6k",
+      "stars": "82.7k",
       "prs": 6
     },
     {
@@ -68,7 +68,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "98.2k",
+      "stars": "98.3k",
       "prs": 12
     },
     {
@@ -86,7 +86,7 @@
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "82.6k",
+      "stars": "82.7k",
       "prs": 6
     },
     {
@@ -109,7 +109,7 @@
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars": "65k",
+      "stars": "65.1k",
       "prs": 3
     },
     {
@@ -160,7 +160,7 @@
     {
       "repo": "rapid7/metasploit-framework",
       "url": "https://github.com/rapid7/metasploit-framework",
-      "stars": "39.9k",
+      "stars": "40k",
       "prs": 3
     },
     {
@@ -458,15 +458,15 @@
       "prs": 2
     },
     {
-      "repo": "liquibase/liquibase",
-      "url": "https://github.com/liquibase/liquibase",
-      "stars": "5.7k"
-    },
-    {
       "repo": "grails-core",
       "url": "https://github.com/apache/grails-core",
       "stars": "2.9k",
-      "prs": 3
+      "prs": 4
+    },
+    {
+      "repo": "liquibase/liquibase",
+      "url": "https://github.com/liquibase/liquibase",
+      "stars": "5.7k"
     },
     {
       "repo": "kubernetes-sigs/agent-sandbox",
@@ -550,7 +550,7 @@
     {
       "repo": "openboxes",
       "url": "https://github.com/openboxes/openboxes",
-      "stars": "953",
+      "stars": "954",
       "prs": 3
     },
     {
@@ -565,15 +565,15 @@
       "prs": 4
     },
     {
+      "repo": "libredb-studio",
+      "url": "https://github.com/libredb/libredb-studio",
+      "stars": "1.5k"
+    },
+    {
       "repo": "casa",
       "url": "https://github.com/rubyforgood/casa",
       "stars": "388",
       "prs": 14
-    },
-    {
-      "repo": "libredb-studio",
-      "url": "https://github.com/libredb/libredb-studio",
-      "stars": "1.4k"
     },
     {
       "repo": "jupytergis",
@@ -608,7 +608,7 @@
     {
       "repo": "meshery.io",
       "url": "https://github.com/meshery/meshery.io",
-      "stars": "962"
+      "stars": "964"
     },
     {
       "repo": "live-plugin",
@@ -618,7 +618,7 @@
     {
       "repo": "cve-lite-cli",
       "url": "https://github.com/OWASP/cve-lite-cli",
-      "stars": "851"
+      "stars": "856"
     },
     {
       "repo": "WikiEduDashboard",
