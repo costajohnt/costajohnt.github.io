@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>John Costa. Engineer, leader and builder.</title>
+<meta name="description" content="John Costa is a principal cloud engineer at HPE working on Morpheus. He builds developer tools with AI agents and contributes to open source.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:ital,wght@0,400..700;1,400..700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#front">Skip to content</a>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="ears">
+      <p class="ear ear-l">Principal cloud engineer at HPE, working on Morpheus</p>
+      <p class="nameplate"><a href="../../index.html">John Costa</a></p>
+      <p class="ear ear-r">Developer tools, open source and writing, from Oakland, California</p>
+    </div>
+    <div class="dateline">
+      <p><time datetime="2026-12-31">Thursday, December 31, 2026</time></p>
+      <p class="motto">Engineer, leader and builder</p>
+      <p>No. 589 <span class="dl-note">one for every merged pull request</span></p>
+    </div>
+    <nav class="sections" aria-label="Main">
+      <ul>
+        <li><a href="../../writing.html">Writing</a></li>
+        <li><a href="../../contributions.html">Open Source</a></li>
+        <li><a href="https://github.com/costajohnt">GitHub</a></li>
+        <li><a href="../../testimonials.html">Testimonials</a></li>
+        <li><a href="../../about.html">About</a></li>
+        <li><a class="cta" href="../../contact.html">Get in touch</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="front">
+  <h1 class="vh">John Costa: engineer, leader and builder</h1>
+
+  <!-- ============ FRONT PAGE ============ -->
+  <div class="wrap front">
+
+    <aside class="col col-about" aria-labelledby="about-h">
+      <h2 class="kicker" id="about-h">The author</h2>
+      <figure class="portrait">
+        <img src="../../assets/john-costa.jpg" alt="Portrait of John Costa" width="200" height="200">
+        <figcaption>John Costa, Oakland, California.</figcaption>
+      </figure>
+      <p class="about-lede">I'm a <strong>principal cloud engineer at HPE</strong>, working on Morpheus.</p>
+      <p>Before that I spent a decade at startups as an IC, tech lead, and engineering director. Outside work I build developer tools with AI agents and contribute to the open source projects I rely on.</p>
+      <p class="more"><a href="../../about.html">More about me</a></p>
+
+      <article class="story story-2">
+        <p class="slug"><time datetime="2026-12-06">Dec 6, 2026</time> <span>4 min</span></p>
+        <h3><a href="../../writing/500-merged-prs-no-ide/">500 Merged PRs Without Opening an IDE</a></h3>
+        <p class="deck">My job moved a level above the code, into the factory that writes it</p>
+      </article>
+
+      <article class="story story-2">
+        <p class="slug"><time datetime="2026-11-17">Nov 17, 2026</time> <span>2 min</span></p>
+        <h3><a href="../../writing/groovyfmt-groovy-formatter/">groovyfmt: A Fast, Safe Formatter for Groovy, Gradle and Jenkinsfiles</a></h3>
+        <p class="deck">Tested on more than 6,000 open source repositories, with real bugs found and fixes merged upstream</p>
+      </article>
+
+      <article class="story story-2">
+        <p class="slug"><time datetime="2026-11-08">Nov 8, 2026</time> <span>4 min</span></p>
+        <h3><a href="../../writing/top-oss-contributor/">How to Become a Top Contributor to an Open Source Project</a></h3>
+        <p class="deck">Ink went from 18 of my merged PRs to 60. The process is repeatable.</p>
+      </article>
+    </aside>
+
+    <article class="col col-lead" aria-labelledby="lead-h">
+      <p class="kicker kicker-lead">Latest writing <span><time datetime="2026-12-17">Dec 17, 2026</time></span> <span>2 min read</span></p>
+      <h2 class="lead-head" id="lead-h"><a href="../../writing/my-software-factory-outgrew-my-laptop/">My Software Factory Outgrew My Laptop</a></h2>
+      <p class="lead-deck">The bottleneck moved from my attention to my CPU, and then back to me</p>
+
+      <figure class="plate plate-lead">
+        <div class="plate-img"><img class="ink" src="../../assets/covers/webp/my-software-factory-outgrew-my-laptop.webp" alt="Diagram of six development environments, three on a laptop and three on a lab VM, each with its own app, database and ports. Both machines show CPU at 100%." width="1600" height="840"></div>
+        <figcaption><b>One change, one environment.</b> Three on the laptop, where I steer, and three on the lab VM, where it runs. Both at 100% CPU.</figcaption>
+      </figure>
+
+      <div class="lead-body">
+        <p>I'm building a software factory at work. Agents pick up Jira cards, write the fix, review it, test it, and open the PR. It works well. Its main cost is time.</p>
+        <p>Most of that time goes to waiting. The factory does a lot of deterministic checking. It builds the app, runs the test suites, starts a real environment and clicks through the change, and it does all of that again after every fix and every round of review.</p>
+        <blockquote class="pull">A check that runs every time is what makes the output trustworthy.</blockquote>
+        <p>But one card at a time meant I spent much of my day watching builds. So I ran more of them at once. I built a tool that runs several complete development environments side by side on my work laptop.</p>
+        <p>Then I hit the hardware. CPU ran out first, then memory. A few app builds at once will saturate a laptop.</p>
+        <p class="jump"><a href="../../writing/my-software-factory-outgrew-my-laptop/">Continue reading</a></p>
+      </div>
+    </article>
+
+    <aside class="col col-index" aria-labelledby="index-h">
+      <div class="index-box">
+        <h2 class="box-title" id="index-h">The Open Source Index</h2>
+        <p class="box-sub">Merged pull requests in projects I don't maintain. Last merge <time datetime="2026-12-31">Dec 31</time>.</p>
+
+        <dl class="figures">
+          <div class="fig fig-main"><dd>589</dd><dt>PRs merged</dt></div>
+          <div class="fig"><dd>136+</dd><dt>Repos</dt></div>
+          <div class="fig"><dd>12</dd><dt>Languages</dt></div>
+        </dl>
+
+        <table class="repos">
+          <caption>Where the merges went</caption>
+          <thead>
+            <tr><th scope="col">Repository</th><th scope="col" class="num">Stars</th><th scope="col" class="num">PRs</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row"><a href="https://github.com/vadimdemedes/ink"><span>vadimdemedes/</span>ink</a></th><td class="num">40.4k</td><td class="num big">97</td></tr>
+            <tr><th scope="row"><a href="https://github.com/super-productivity/super-productivity"><span>super-productivity/</span>super-productivity</a></th><td class="num">25.1k</td><td class="num big">34</td></tr>
+            <tr><th scope="row"><a href="https://github.com/cheaper-inference/OmniRoute"><span>cheaper-inference/</span>OmniRoute</a></th><td class="num">98.4k</td><td class="num big">12</td></tr>
+            <tr><th scope="row"><a href="https://github.com/Homebrew/brew"><span>Homebrew/</span>brew</a></th><td class="num">50.7k</td><td class="num big">9</td></tr>
+            <tr><th scope="row"><a href="https://github.com/home-assistant/core"><span>home-assistant/</span>core</a></th><td class="num">93.5k</td><td class="num big">8</td></tr>
+            <tr><th scope="row"><a href="https://github.com/remotion-dev/remotion"><span>remotion-dev/</span>remotion</a></th><td class="num">82.7k</td><td class="num big">6</td></tr>
+            <tr><th scope="row"><a href="https://github.com/thedotmack/claude-mem"><span>thedotmack/</span>claude-mem</a></th><td class="num">124.8k</td><td class="num big">3</td></tr>
+            <tr><th scope="row"><a href="https://github.com/github/spec-kit"><span>github/</span>spec-kit</a></th><td class="num">157.8k</td><td class="num big"></td></tr>
+          </tbody>
+        </table>
+
+        <h3 class="box-h3">Late merges</h3>
+        <ol class="merges">
+          <li>
+            <a href="https://github.com/longbridge/gpui-kit/pull/5348">list: Show the scrollbar when keyboard navigation scrolls the list</a>
+            <span class="meta">longbridge/gpui-kit #5348 <i>Rust</i> <time datetime="2026-12-31">Dec 31</time></span>
+          </li>
+          <li>
+            <a href="https://github.com/apache/grails-core/pull/17788">ci: run the tests of grails-datamapping-core-test in the core build</a>
+            <span class="meta">apache/grails-core #17788 <i>Groovy</i> <time datetime="2026-12-31">Dec 31</time></span>
+          </li>
+          <li>
+            <a href="https://github.com/exmergo/dex/pull/2192">ci(workflows): release runners from superseded pull-request runs promptly</a>
+            <span class="meta">exmergo/dex #2192 <i>Python</i> <time datetime="2026-12-31">Dec 31</time></span>
+          </li>
+          <li>
+            <a href="https://github.com/gocd/gocd/pull/14959">fix: log out deleted users instead of failing with a 500</a>
+            <span class="meta">gocd/gocd #14959 <i>Java</i> <time datetime="2026-12-31">Dec 31</time></span>
+          </li>
+        </ol>
+        <p class="more box-more"><a href="../../contributions.html">Every merged PR</a></p>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ============ MORE WRITING ============ -->
+  <section class="wrap inside" aria-labelledby="more-h">
+    <header class="band">
+      <h2 id="more-h">Also in Writing</h2>
+      <p><a href="../../writing.html">See all posts</a></p>
+    </header>
+    <div class="inside-grid">
+      <article class="story story-pic">
+        <a class="thumb" href="../../writing/from-smart-bulbs-to-a-server-rack/" tabindex="-1" aria-hidden="true"><img class="ink" loading="lazy" src="../../assets/covers/webp/from-smart-bulbs-to-a-server-rack.webp" alt="" width="1600" height="840"></a>
+        <p class="slug"><time datetime="2026-11-01">Nov 1, 2026</time> <span>6 min</span></p>
+        <h3><a href="../../writing/from-smart-bulbs-to-a-server-rack/">I Bought Some Smart Bulbs and Ended Up With a Server Rack</a></h3>
+        <p class="deck">How a homelab grows one limitation at a time, using my own as the case study</p>
+      </article>
+      <article class="story">
+        <p class="slug"><time datetime="2026-10-29">Oct 29, 2026</time> <span>3 min</span></p>
+        <h3><a href="../../writing/fleetview-agent-roster/">One Screen for All My Background Coding Agents</a></h3>
+        <p class="deck">Porting Claude Code's agent view so I could use it outside Claude Code</p>
+      </article>
+      <article class="story">
+        <p class="slug"><time datetime="2026-10-25">Oct 25, 2026</time> <span>3 min</span></p>
+        <h3><a href="../../writing/era-of-rust-rewrites/">The Era of Rust Rewrites</a></h3>
+        <p class="deck">AI made rewrites cheap, so I rewrote RuboCop in Rust to see what's left</p>
+      </article>
+      <article class="story">
+        <p class="slug"><time datetime="2026-07-27">Jul 27, 2026</time> <span>7 min</span></p>
+        <h3><a href="../../writing/the-job-search-where-i-never-applied/">The Job Search Where I Never Applied</a></h3>
+        <p class="deck">Six inbound conversations, zero applications, and why the approach was worth it regardless of the outcome.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ FEATURES: PROJECTS ============ -->
+  <section class="wrap features" aria-labelledby="proj-h">
+    <header class="section-flag">
+      <p class="flag-label">Section B</p>
+      <h2 id="proj-h">Projects</h2>
+      <p class="flag-sub">What I'm building</p>
+    </header>
+
+    <div class="feat-top">
+      <article class="feat feat-lead">
+        <p class="kicker">Claude Code plugin</p>
+        <h3><a href="https://github.com/costajohnt/oss-autopilot">oss-autopilot</a></h3>
+        <p class="feat-deck">A Claude Code plugin that runs the busywork of open source contribution.</p>
+        <div class="feat-cols">
+          <p>It tracks your open PRs, drafts replies to maintainer feedback, and flags failing CI and merge conflicts. Its companion, oss-scout, finds and vets new issues matched to your contribution history.</p>
+          <figure class="plate">
+            <div class="plate-img"><img class="ink" loading="lazy" src="../../assets/oss-autopilot-demo-poster.jpg" alt="Still from the oss-autopilot demo" width="760" height="490"></div>
+            <figcaption>A still from the oss-autopilot demo.</figcaption>
+          </figure>
+        </div>
+        <p class="byline">TypeScript <span>Claude Code</span> <span>★ 35</span> <span>pushed Dec 31, 2026</span></p>
+      </article>
+
+      <article class="feat feat-second">
+        <p class="kicker">Rust, for Ruby</p>
+        <h3><a href="https://github.com/costajohnt/rbcop">rbcop</a></h3>
+        <figure class="plate">
+          <div class="plate-img"><img class="ink" loading="lazy" src="../../assets/rbcop-vs-rubocop.webp" alt="Terminal timing: rubocop inspects 289 files and reports 5178 offenses in 8.806 seconds; rbcop does the same in 0.188 seconds." width="1100" height="290"></div>
+          <figcaption>The same 289 files and 5178 offenses: 8.806s with RuboCop, 0.188s with rbcop.</figcaption>
+        </figure>
+        <p>RuboCop reimplemented in Rust on the Prism parser, aiming for byte-identical output: same offenses, messages, autocorrections and exit status. All 613 core cops plus the rails, rspec, performance and minitest plugins. Ships as a gem with a prebuilt binary.</p>
+        <p class="byline">Rust <span>Ruby</span> <span>★ 17</span> <span>pushed Dec 31, 2026</span></p>
+      </article>
+    </div>
+
+    <div class="feat-rows">
+      <article class="feat">
+        <h3><a href="https://github.com/costajohnt/groovyfmt">groovyfmt</a></h3>
+        <p>A fast formatter and linter for Groovy, Gradle build scripts and Jenkinsfiles. One static binary, no JVM, built in Rust on a tree-sitter grammar. Formats the 635-file spock repo in 0.19 seconds and only ever changes whitespace unless asked.</p>
+        <p class="install">Install with <code>brew install costajohnt/tap/groovyfmt</code></p>
+        <p class="byline">Rust <span>tree-sitter</span> <span>★ 5</span> <span>pushed Dec 31, 2026</span></p>
+      </article>
+
+      <article class="feat feat-plate">
+        <h3><a href="https://fleetview.jcosta.tech">fleetview</a></h3>
+        <figure class="plate plate-inset">
+          <div class="plate-img"><img class="ink" loading="lazy" src="../../assets/fleetview-roster.webp" alt="The fleetview roster listing pinned, working and completed agent sessions" width="900" height="643"></div>
+          <figcaption>The roster.</figcaption>
+        </figure>
+        <p>A terminal roster for backgrounded coding agent sessions across opencode, claude, and copilot. Dispatch tasks, watch status, answer what the agents ask, attach to a session and detach back. Each session gets its own git worktree, with pull request state alongside it. Beta.</p>
+        <p class="byline">TypeScript <span>Ink</span> <span>★ 2</span> <span>pushed Dec 31, 2026</span></p>
+      </article>
+
+      <article class="feat">
+        <h3><a href="https://www.npmjs.com/~costajohnt">Ink components</a></h3>
+        <p>Six terminal UI components for Ink, the React renderer for CLIs: tree view, scrollable box, combobox, file picker, JSON viewer, and timers. Published on npm and built alongside my contributions to Ink itself.</p>
+        <p class="byline">TypeScript <span>Ink</span> <span>6 packages on npm</span></p>
+      </article>
+
+      <article class="feat">
+        <h3><a href="https://github.com/costajohnt/murmur">murmur</a></h3>
+        <p>Local, offline voice dictation for macOS. Floating-button dictation with on-device speech recognition and a local LLM cleanup pass. Nothing leaves your machine.</p>
+        <p class="install">Install with <code>brew install --cask costajohnt/tap/murmur</code></p>
+        <p class="byline">Swift <span>Local AI</span> <span>pushed Dec 22, 2026</span></p>
+      </article>
+
+      <article class="feat">
+        <h3><a href="https://github.com/costajohnt/SoundCompass">SoundCompass</a></h3>
+        <p>An iOS app that helps people with single-sided deafness localize sound using the iPhone's microphone array. GCC-PHAT direction estimation with an Apple Watch companion.</p>
+        <p class="byline">Swift <span>Accessibility</span> <span>★ 2</span> <span>pushed Dec 8, 2026</span></p>
+      </article>
+
+      <aside class="letters" aria-labelledby="letters-h">
+        <h3 class="kicker" id="letters-h">From colleagues</h3>
+        <figure>
+          <blockquote>John is the kind of engineer and leader you build teams around.</blockquote>
+          <figcaption>Barry Goldberg, <span>Co-Founder, Advisor and CTO</span></figcaption>
+        </figure>
+        <figure>
+          <blockquote>If the opportunity comes along, I would absolutely hire John again.</blockquote>
+          <figcaption>David Christiansen, <span>Engineering Leader</span></figcaption>
+        </figure>
+        <p class="more"><a href="../../testimonials.html">See more testimonials</a></p>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-grid">
+    <div class="contact">
+      <h2>Let's connect</h2>
+      <p>Want to talk open source, AI-assisted development, or something I wrote? I'd like to hear from you.</p>
+      <p><a class="button" href="../../contact.html">Start a conversation</a></p>
+    </div>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="../../writing.html">Writing</a></li>
+        <li><a href="../../about.html">About</a></li>
+        <li><a href="../../now.html">Now</a></li>
+        <li><a href="../../contributions.html">Open Source</a></li>
+        <li><a href="../../testimonials.html">Testimonials</a></li>
+        <li><a href="../../consulting.html">Consulting</a></li>
+        <li><a href="../../contact.html">Contact</a></li>
+        <li><a href="https://github.com/costajohnt">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/costajohnt">LinkedIn</a></li>
+        <li><a href="../../privacy.html">Privacy</a></li>
+      </ul>
+    </nav>
+    <p class="imprint"><span class="imprint-name">John Costa</span> © 2026 John Costa. Oakland, California.</p>
+  </div>
+</footer>
+</body>
+</html>
