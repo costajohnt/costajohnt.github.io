@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 588,
+    "prsMerged": 589,
     "repos": "136+",
     "languages": 12
   },
@@ -141,15 +141,15 @@
       "stars": "82.2k"
     },
     {
-      "repo": "grafana/grafana",
-      "url": "https://github.com/grafana/grafana",
-      "stars": "78.7k"
-    },
-    {
       "repo": "longbridge/gpui-kit",
       "url": "https://github.com/longbridge/gpui-kit",
       "stars": "24.2k",
-      "prs": 10
+      "prs": 11
+    },
+    {
+      "repo": "grafana/grafana",
+      "url": "https://github.com/grafana/grafana",
+      "stars": "78.7k"
     },
     {
       "repo": "schollz/croc",
@@ -178,7 +178,7 @@
     {
       "repo": "actualbudget/actual",
       "url": "https://github.com/actualbudget/actual",
-      "stars": "31.1k",
+      "stars": "31.2k",
       "prs": 4
     },
     {
@@ -264,14 +264,14 @@
       "stars": "34.9k"
     },
     {
-      "repo": "1jehuang/jcode",
-      "url": "https://github.com/1jehuang/jcode",
+      "repo": "yorukot/superfile",
+      "url": "https://github.com/yorukot/superfile",
       "stars": "24.3k",
       "prs": 2
     },
     {
-      "repo": "yorukot/superfile",
-      "url": "https://github.com/yorukot/superfile",
+      "repo": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
       "stars": "24.3k",
       "prs": 2
     },
@@ -618,7 +618,7 @@
     {
       "repo": "cve-lite-cli",
       "url": "https://github.com/OWASP/cve-lite-cli",
-      "stars": "862"
+      "stars": "863"
     },
     {
       "repo": "WikiEduDashboard",
@@ -741,7 +741,7 @@
     {
       "repo": "safari-mcp",
       "url": "https://github.com/achiya-automation/safari-mcp",
-      "stars": "261"
+      "stars": "262"
     },
     {
       "repo": "conda-libmamba-solver",
