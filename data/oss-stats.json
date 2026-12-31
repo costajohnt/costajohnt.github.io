@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 583,
+    "prsMerged": 584,
     "repos": "136+",
     "languages": 12
   },
@@ -19,31 +19,31 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "97.9k",
+      "stars": "98.1k",
       "prs": 12
     },
     {
       "repo": "home-assistant/core",
       "url": "https://github.com/home-assistant/core",
-      "stars": "93.4k",
+      "stars": "93.5k",
       "prs": 8
     },
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "124.6k",
+      "stars": "124.7k",
       "prs": 3
     },
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "82.5k",
+      "stars": "82.6k",
       "prs": 6
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "157.6k"
+      "stars": "157.7k"
     },
     {
       "repo": "Homebrew/brew",
@@ -68,31 +68,31 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "97.9k",
+      "stars": "98.1k",
       "prs": 12
     },
     {
       "repo": "home-assistant/core",
       "url": "https://github.com/home-assistant/core",
-      "stars": "93.4k",
+      "stars": "93.5k",
       "prs": 8
     },
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "124.6k",
+      "stars": "124.7k",
       "prs": 3
     },
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "82.5k",
+      "stars": "82.6k",
       "prs": 6
     },
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "157.6k"
+      "stars": "157.7k"
     },
     {
       "repo": "Homebrew/brew",
@@ -127,7 +127,7 @@
     {
       "repo": "punkpeye/awesome-mcp-servers",
       "url": "https://github.com/punkpeye/awesome-mcp-servers",
-      "stars": "99.7k"
+      "stars": "99.8k"
     },
     {
       "repo": "uutils/coreutils",
@@ -143,7 +143,7 @@
     {
       "repo": "grafana/grafana",
       "url": "https://github.com/grafana/grafana",
-      "stars": "78.6k"
+      "stars": "78.7k"
     },
     {
       "repo": "longbridge/gpui-kit",
@@ -201,7 +201,7 @@
     {
       "repo": "apple/container",
       "url": "https://github.com/apple/container",
-      "stars": "52.8k"
+      "stars": "52.9k"
     },
     {
       "repo": "THU-MAIC/OpenMAIC",
@@ -256,7 +256,7 @@
     {
       "repo": "vorssaint/vorssaint-utils",
       "url": "https://github.com/vorssaint/vorssaint-utils",
-      "stars": "40.5k"
+      "stars": "40.6k"
     },
     {
       "repo": "Twigpine/openclaude",
@@ -462,6 +462,12 @@
       "stars": "5.7k"
     },
     {
+      "repo": "grails-core",
+      "url": "https://github.com/apache/grails-core",
+      "stars": "2.9k",
+      "prs": 3
+    },
+    {
       "repo": "kubernetes-sigs/agent-sandbox",
       "url": "https://github.com/kubernetes-sigs/agent-sandbox",
       "stars": "5k"
@@ -475,12 +481,6 @@
       "repo": "ruby_llm",
       "url": "https://github.com/crmne/ruby_llm",
       "stars": "4.6k"
-    },
-    {
-      "repo": "grails-core",
-      "url": "https://github.com/apache/grails-core",
-      "stars": "2.9k",
-      "prs": 2
     },
     {
       "repo": "Terasology",
@@ -607,7 +607,7 @@
     {
       "repo": "meshery.io",
       "url": "https://github.com/meshery/meshery.io",
-      "stars": "961"
+      "stars": "962"
     },
     {
       "repo": "live-plugin",
@@ -617,7 +617,7 @@
     {
       "repo": "cve-lite-cli",
       "url": "https://github.com/OWASP/cve-lite-cli",
-      "stars": "849"
+      "stars": "850"
     },
     {
       "repo": "WikiEduDashboard",
@@ -702,7 +702,7 @@
     {
       "repo": "egui-charts",
       "url": "https://github.com/userFRM/egui-charts",
-      "stars": "120",
+      "stars": "121",
       "prs": 12
     },
     {
