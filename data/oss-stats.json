@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 587,
+    "prsMerged": 588,
     "repos": "136+",
     "languages": 12
   },
@@ -19,7 +19,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "98.3k",
+      "stars": "98.4k",
       "prs": 12
     },
     {
@@ -31,7 +31,7 @@
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "124.7k",
+      "stars": "124.8k",
       "prs": 3
     },
     {
@@ -43,7 +43,7 @@
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "157.7k"
+      "stars": "157.8k"
     },
     {
       "repo": "Homebrew/brew",
@@ -68,7 +68,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "98.3k",
+      "stars": "98.4k",
       "prs": 12
     },
     {
@@ -80,7 +80,7 @@
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": "124.7k",
+      "stars": "124.8k",
       "prs": 3
     },
     {
@@ -92,7 +92,7 @@
     {
       "repo": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": "157.7k"
+      "stars": "157.8k"
     },
     {
       "repo": "Homebrew/brew",
@@ -115,7 +115,7 @@
     {
       "repo": "directus/directus",
       "url": "https://github.com/directus/directus",
-      "stars": "39.7k",
+      "stars": "39.8k",
       "prs": 8
     },
     {
@@ -264,14 +264,14 @@
       "stars": "34.9k"
     },
     {
-      "repo": "yorukot/superfile",
-      "url": "https://github.com/yorukot/superfile",
+      "repo": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
       "stars": "24.3k",
       "prs": 2
     },
     {
-      "repo": "1jehuang/jcode",
-      "url": "https://github.com/1jehuang/jcode",
+      "repo": "yorukot/superfile",
+      "url": "https://github.com/yorukot/superfile",
       "stars": "24.3k",
       "prs": 2
     },
@@ -442,6 +442,12 @@
       "stars": "7k"
     },
     {
+      "repo": "grails-core",
+      "url": "https://github.com/apache/grails-core",
+      "stars": "2.9k",
+      "prs": 5
+    },
+    {
       "repo": "sooperset/mcp-atlassian",
       "url": "https://github.com/sooperset/mcp-atlassian",
       "stars": "6.3k"
@@ -456,12 +462,6 @@
       "url": "https://github.com/lycheeverse/lychee",
       "stars": "4.3k",
       "prs": 2
-    },
-    {
-      "repo": "grails-core",
-      "url": "https://github.com/apache/grails-core",
-      "stars": "2.9k",
-      "prs": 4
     },
     {
       "repo": "liquibase/liquibase",
@@ -608,7 +608,7 @@
     {
       "repo": "meshery.io",
       "url": "https://github.com/meshery/meshery.io",
-      "stars": "964"
+      "stars": "965"
     },
     {
       "repo": "live-plugin",
@@ -618,7 +618,7 @@
     {
       "repo": "cve-lite-cli",
       "url": "https://github.com/OWASP/cve-lite-cli",
-      "stars": "856"
+      "stars": "862"
     },
     {
       "repo": "WikiEduDashboard",
@@ -650,7 +650,7 @@
     {
       "repo": "default",
       "url": "https://github.com/hacs/default",
-      "stars": "692"
+      "stars": "695"
     },
     {
       "repo": "fog-aws",
