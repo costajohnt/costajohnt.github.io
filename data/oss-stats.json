@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 591,
+    "prsMerged": 592,
     "repos": "136+",
     "languages": 12
   },
@@ -256,7 +256,7 @@
     {
       "repo": "vorssaint/vorssaint-utils",
       "url": "https://github.com/vorssaint/vorssaint-utils",
-      "stars": "40.6k"
+      "stars": "40.7k"
     },
     {
       "repo": "Twigpine/openclaude",
@@ -618,7 +618,7 @@
     {
       "repo": "cve-lite-cli",
       "url": "https://github.com/OWASP/cve-lite-cli",
-      "stars": "874"
+      "stars": "878"
     },
     {
       "repo": "WikiEduDashboard",
@@ -686,6 +686,12 @@
       "stars": "528"
     },
     {
+      "repo": "featurehub",
+      "url": "https://github.com/featurehub-io/featurehub",
+      "stars": "368",
+      "prs": 2
+    },
+    {
       "repo": "statewright",
       "url": "https://github.com/statewright/statewright",
       "stars": "512"
@@ -710,11 +716,6 @@
       "repo": "Gradle-License-Report",
       "url": "https://github.com/jk1/Gradle-License-Report",
       "stars": "385"
-    },
-    {
-      "repo": "featurehub",
-      "url": "https://github.com/featurehub-io/featurehub",
-      "stars": "368"
     },
     {
       "repo": "Supersymmetry",
