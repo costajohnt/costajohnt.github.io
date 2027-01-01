@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 592,
+    "prsMerged": 593,
     "repos": "136+",
     "languages": 12
   },
@@ -543,6 +543,12 @@
       "stars": "2.4k"
     },
     {
+      "repo": "javers",
+      "url": "https://github.com/javers/javers",
+      "stars": "1.6k",
+      "prs": 2
+    },
+    {
       "repo": "solr",
       "url": "https://github.com/apache/solr",
       "stars": "1.7k"
@@ -552,11 +558,6 @@
       "url": "https://github.com/openboxes/openboxes",
       "stars": "955",
       "prs": 3
-    },
-    {
-      "repo": "javers",
-      "url": "https://github.com/javers/javers",
-      "stars": "1.6k"
     },
     {
       "repo": "activist",
@@ -618,7 +619,7 @@
     {
       "repo": "cve-lite-cli",
       "url": "https://github.com/OWASP/cve-lite-cli",
-      "stars": "878"
+      "stars": "880"
     },
     {
       "repo": "WikiEduDashboard",
@@ -672,7 +673,7 @@
     {
       "repo": "8thwall",
       "url": "https://github.com/8thwall/8thwall",
-      "stars": "543"
+      "stars": "544"
     },
     {
       "repo": "limoni",
