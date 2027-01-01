@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 589,
+    "prsMerged": 590,
     "repos": "136+",
     "languages": 12
   },
@@ -14,12 +14,12 @@
       "repo": "vadimdemedes/ink",
       "url": "https://github.com/vadimdemedes/ink",
       "stars": "40.4k",
-      "prs": 97
+      "prs": 98
     },
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "98.4k",
+      "stars": "98.5k",
       "prs": 12
     },
     {
@@ -37,7 +37,7 @@
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "82.7k",
+      "stars": "82.8k",
       "prs": 6
     },
     {
@@ -63,12 +63,12 @@
       "repo": "vadimdemedes/ink",
       "url": "https://github.com/vadimdemedes/ink",
       "stars": "40.4k",
-      "prs": 97
+      "prs": 98
     },
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "98.4k",
+      "stars": "98.5k",
       "prs": 12
     },
     {
@@ -86,7 +86,7 @@
     {
       "repo": "remotion-dev/remotion",
       "url": "https://github.com/remotion-dev/remotion",
-      "stars": "82.7k",
+      "stars": "82.8k",
       "prs": 6
     },
     {
@@ -206,7 +206,7 @@
     {
       "repo": "THU-MAIC/OpenMAIC",
       "url": "https://github.com/THU-MAIC/OpenMAIC",
-      "stars": "49.8k"
+      "stars": "49.9k"
     },
     {
       "repo": "akitaonrails/ai-memory",
@@ -241,7 +241,7 @@
     {
       "repo": "tailscale/tailscale",
       "url": "https://github.com/tailscale/tailscale",
-      "stars": "42.1k"
+      "stars": "42.2k"
     },
     {
       "repo": "nushell/nushell",
@@ -264,21 +264,21 @@
       "stars": "34.9k"
     },
     {
-      "repo": "yorukot/superfile",
-      "url": "https://github.com/yorukot/superfile",
-      "stars": "24.3k",
-      "prs": 2
-    },
-    {
       "repo": "1jehuang/jcode",
       "url": "https://github.com/1jehuang/jcode",
       "stars": "24.3k",
       "prs": 2
     },
     {
+      "repo": "yorukot/superfile",
+      "url": "https://github.com/yorukot/superfile",
+      "stars": "24.3k",
+      "prs": 2
+    },
+    {
       "repo": "Automattic/harper",
       "url": "https://github.com/Automattic/harper",
-      "stars": "18.7k",
+      "stars": "18.8k",
       "prs": 3
     },
     {
@@ -342,7 +342,7 @@
     {
       "repo": "cactus-compute/cactus",
       "url": "https://github.com/cactus-compute/cactus",
-      "stars": "15.7k"
+      "stars": "15.8k"
     },
     {
       "repo": "kopia/kopia",
@@ -550,7 +550,7 @@
     {
       "repo": "openboxes",
       "url": "https://github.com/openboxes/openboxes",
-      "stars": "954",
+      "stars": "955",
       "prs": 3
     },
     {
@@ -602,7 +602,7 @@
     {
       "repo": "crossfyre-toolchain",
       "url": "https://github.com/clickswave/crossfyre-toolchain",
-      "stars": "266",
+      "stars": "267",
       "prs": 14
     },
     {
@@ -618,7 +618,7 @@
     {
       "repo": "cve-lite-cli",
       "url": "https://github.com/OWASP/cve-lite-cli",
-      "stars": "863"
+      "stars": "874"
     },
     {
       "repo": "WikiEduDashboard",
@@ -714,7 +714,7 @@
     {
       "repo": "featurehub",
       "url": "https://github.com/featurehub-io/featurehub",
-      "stars": "367"
+      "stars": "368"
     },
     {
       "repo": "Supersymmetry",
