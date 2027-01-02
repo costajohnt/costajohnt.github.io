@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 595,
+    "prsMerged": 596,
     "repos": "137+",
     "languages": 12
   },
@@ -109,7 +109,7 @@
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars": "65.1k",
+      "stars": "65.2k",
       "prs": 3
     },
     {
@@ -194,13 +194,13 @@
       "prs": 5
     },
     {
-      "repo": "prettier/prettier",
-      "url": "https://github.com/prettier/prettier",
+      "repo": "apple/container",
+      "url": "https://github.com/apple/container",
       "stars": "52.9k"
     },
     {
-      "repo": "apple/container",
-      "url": "https://github.com/apple/container",
+      "repo": "prettier/prettier",
+      "url": "https://github.com/prettier/prettier",
       "stars": "52.9k"
     },
     {
@@ -300,7 +300,7 @@
     {
       "repo": "coder/coder",
       "url": "https://github.com/coder/coder",
-      "stars": "17.7k",
+      "stars": "17.8k",
       "prs": 2
     },
     {
@@ -579,7 +579,7 @@
     {
       "repo": "jupytergis",
       "url": "https://github.com/geojupyter/jupytergis",
-      "stars": "531",
+      "stars": "532",
       "prs": 7
     },
     {
@@ -601,6 +601,12 @@
       "prs": 42
     },
     {
+      "repo": "jPOS",
+      "url": "https://github.com/jpos/jPOS",
+      "stars": "740",
+      "prs": 2
+    },
+    {
       "repo": "crossfyre-toolchain",
       "url": "https://github.com/clickswave/crossfyre-toolchain",
       "stars": "267",
@@ -609,7 +615,7 @@
     {
       "repo": "meshery.io",
       "url": "https://github.com/meshery/meshery.io",
-      "stars": "965"
+      "stars": "966"
     },
     {
       "repo": "live-plugin",
@@ -619,7 +625,7 @@
     {
       "repo": "cve-lite-cli",
       "url": "https://github.com/OWASP/cve-lite-cli",
-      "stars": "890"
+      "stars": "892"
     },
     {
       "repo": "WikiEduDashboard",
@@ -643,14 +649,9 @@
       "stars": "744"
     },
     {
-      "repo": "jPOS",
-      "url": "https://github.com/jpos/jPOS",
-      "stars": "740"
-    },
-    {
       "repo": "zanadir",
       "url": "https://github.com/MustacheCase/zanadir",
-      "stars": "219",
+      "stars": "220",
       "prs": 11
     },
     {
