@@ -5,7 +5,7 @@
     "since": "all-time"
   },
   "stats": {
-    "prsMerged": 594,
+    "prsMerged": 595,
     "repos": "137+",
     "languages": 12
   },
@@ -19,7 +19,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "98.9k",
+      "stars": "99k",
       "prs": 12
     },
     {
@@ -68,7 +68,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": "98.9k",
+      "stars": "99k",
       "prs": 12
     },
     {
@@ -138,7 +138,7 @@
     {
       "repo": "shareAI-lab/learn-claude-code",
       "url": "https://github.com/shareAI-lab/learn-claude-code",
-      "stars": "82.2k"
+      "stars": "82.3k"
     },
     {
       "repo": "longbridge/gpui-kit",
@@ -206,7 +206,7 @@
     {
       "repo": "THU-MAIC/OpenMAIC",
       "url": "https://github.com/THU-MAIC/OpenMAIC",
-      "stars": "49.9k"
+      "stars": "50k"
     },
     {
       "repo": "akitaonrails/ai-memory",
@@ -566,15 +566,15 @@
       "prs": 4
     },
     {
+      "repo": "casa",
+      "url": "https://github.com/rubyforgood/casa",
+      "stars": "389",
+      "prs": 15
+    },
+    {
       "repo": "libredb-studio",
       "url": "https://github.com/libredb/libredb-studio",
       "stars": "1.5k"
-    },
-    {
-      "repo": "casa",
-      "url": "https://github.com/rubyforgood/casa",
-      "stars": "388",
-      "prs": 14
     },
     {
       "repo": "jupytergis",
@@ -619,7 +619,7 @@
     {
       "repo": "cve-lite-cli",
       "url": "https://github.com/OWASP/cve-lite-cli",
-      "stars": "889"
+      "stars": "890"
     },
     {
       "repo": "WikiEduDashboard",
@@ -656,7 +656,7 @@
     {
       "repo": "default",
       "url": "https://github.com/hacs/default",
-      "stars": "698"
+      "stars": "700"
     },
     {
       "repo": "fog-aws",
@@ -667,7 +667,7 @@
     {
       "repo": "agent-threat-rules",
       "url": "https://github.com/Agent-Threat-Rule/agent-threat-rules",
-      "stars": "461",
+      "stars": "462",
       "prs": 2
     },
     {
